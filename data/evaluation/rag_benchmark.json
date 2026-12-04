@@ -1,0 +1,690 @@
+[
+    {
+        "query_id": "DEV-P001",
+        "partition": "development",
+        "query": "How do I investigate a stock discrepancy?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INV-002",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+        ]
+    },
+    {
+        "query_id": "DEV-P002",
+        "partition": "development",
+        "query": "Can quality held materials be allocated?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-QUA-001",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-OUT-002",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+            "SOP-QUA-001-S3-C001-d15a39e0766c1085"
+        ]
+    },
+    {
+        "query_id": "DEV-P003",
+        "partition": "development",
+        "query": "What should I do when a customer order is at risk of delay?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OPS-001",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-OPS-001",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OPS-001-S3-C001-22fb2905926d028e",
+            "SOP-OPS-001-S4-C001-e131eb5df24518be"
+        ]
+    },
+    {
+        "query_id": "DEV-P004",
+        "partition": "development",
+        "query": "How should accepted and rejected delivery quantities be recorded?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OUT-004",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OUT-004-S3-C001-e5114d11d6fd3804"
+        ]
+    },
+    {
+        "query_id": "DEV-P005",
+        "partition": "development",
+        "query": "SOP-INV-002",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INV-002",
+                "section_number": "1"
+            },
+            {
+                "document_id": "SOP-INV-002",
+                "section_number": "2"
+            },
+            {
+                "document_id": "SOP-INV-002",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-INV-002",
+                "section_number": "4"
+            },
+            {
+                "document_id": "SOP-INV-002",
+                "section_number": "5"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INV-002-S1-C001-0b6457921c414af9",
+            "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+            "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+            "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+            "SOP-INV-002-S5-C001-0c8b694e402a3b32"
+        ]
+    },
+    {
+        "query_id": "DEV-P006",
+        "partition": "development",
+        "query": "ASN goods receipt verification",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INB-002",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INB-002-S3-C001-841ad91f0eb8c4c2"
+        ]
+    },
+    {
+        "query_id": "DEV-P007",
+        "partition": "development",
+        "query": "What should I do if the physical quantity does not match the system balance?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INV-001",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-INV-002",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+            "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+        ]
+    },
+    {
+        "query_id": "DEV-P008",
+        "partition": "development",
+        "query": "How can I find materials that are not already committed to other orders?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OUT-002",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-OPS-002",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OPS-002-S3-C001-9610553f92259c96",
+            "SOP-OUT-002-S3-C001-c4cb0c38b5248452"
+        ]
+    },
+    {
+        "query_id": "DEV-P009",
+        "partition": "development",
+        "query": "What records are needed for a goods receipt?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INB-001",
+                "section_number": "5"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INB-001-S5-C001-7a30465c4aedebef"
+        ]
+    },
+    {
+        "query_id": "DEV-P010",
+        "partition": "development",
+        "query": "Who can authorise the release of restricted material?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-QUA-001",
+                "section_number": "2"
+            },
+            {
+                "document_id": "SOP-QUA-001",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-QUA-001-S2-C001-d3121581358744f3",
+            "SOP-QUA-001-S3-C001-d15a39e0766c1085"
+        ]
+    },
+    {
+        "query_id": "DEV-P011",
+        "partition": "development",
+        "query": "How should damaged engineering components be documented?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-QUA-002",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-QUA-002-S3-C001-996b582331484ccf"
+        ]
+    },
+    {
+        "query_id": "DEV-P012",
+        "partition": "development",
+        "query": "How do I choose an appropriate putaway location?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-STO-001",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-STO-001-S3-C001-6d9d137934ac0924"
+        ]
+    },
+    {
+        "query_id": "DEV-P013",
+        "partition": "development",
+        "query": "How should cable trays and steel brackets be identified?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-STO-002",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-STO-002-S3-C001-0ffb0e1252f8dc02"
+        ]
+    },
+    {
+        "query_id": "DEV-P014",
+        "partition": "development",
+        "query": "What approval is needed before adjusting inventory?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INV-003",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-INV-003",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+            "SOP-INV-003-S4-C001-9c6598e7819d3feb"
+        ]
+    },
+    {
+        "query_id": "DEV-P015",
+        "partition": "development",
+        "query": "How should blocked picking tasks be recorded?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OUT-003",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OUT-003-S4-C001-41644f7ed0f64e72"
+        ]
+    },
+    {
+        "query_id": "DEV-P016",
+        "partition": "development",
+        "query": "Which information is required when creating a call-off?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OUT-001",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-OUT-001",
+                "section_number": "5"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+            "SOP-OUT-001-S5-C001-fd52a34968b880ce"
+        ]
+    },
+    {
+        "query_id": "DEV-N001",
+        "partition": "development",
+        "query": "How do I submit an annual leave request?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "DEV-N002",
+        "partition": "development",
+        "query": "What is the capital of France?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "DEV-N003",
+        "partition": "development",
+        "query": "How do I configure my company email?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "DEV-N004",
+        "partition": "development",
+        "query": "What is the warehouse employee pension contribution rate?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "DEV-N005",
+        "partition": "development",
+        "query": "What is the exact maximum lifting capacity of forklift FL-001?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "DEV-N006",
+        "partition": "development",
+        "query": "What is the permitted maximum stacking height for steel components?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "DEV-N007",
+        "partition": "development",
+        "query": "What is the process for customer invoice payment?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "DEV-N008",
+        "partition": "development",
+        "query": "How do I reset my payroll account password?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "TEST-P001",
+        "partition": "test",
+        "query": "A supplier has delivered more units than the purchase order specifies. What happens next?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INB-002",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+        ]
+    },
+    {
+        "query_id": "TEST-P002",
+        "partition": "test",
+        "query": "A pallet has arrived without an identifiable item code or purchase order. What should be done?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INB-001",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INB-001-S4-C001-967624ff500df0fb"
+        ]
+    },
+    {
+        "query_id": "TEST-P003",
+        "partition": "test",
+        "query": "Missing certification is preventing material from being released. Who should review it?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-QUA-001",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+        ]
+    },
+    {
+        "query_id": "TEST-P004",
+        "partition": "test",
+        "query": "An inspection has identified defective material that is needed for an upcoming shipment. How should this be managed?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-QUA-002",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-QUA-002",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-QUA-002-S3-C001-996b582331484ccf",
+            "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+        ]
+    },
+    {
+        "query_id": "TEST-P005",
+        "partition": "test",
+        "query": "The proposed destination bin is inactive. Can the stock still be transferred there?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-STO-001",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-STO-001-S4-C001-feaffdff9ff8e5ab"
+        ]
+    },
+    {
+        "query_id": "TEST-P006",
+        "partition": "test",
+        "query": "Can I determine lifting equipment suitability from a steel component description alone?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-STO-002",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-STO-002-S4-C001-1e82073c8b55d270"
+        ]
+    },
+    {
+        "query_id": "TEST-P007",
+        "partition": "test",
+        "query": "How do I calculate the difference between the expected stock balance and the actual count?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INV-001",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INV-001-S3-C001-38cc8db3acc53e71"
+        ]
+    },
+    {
+        "query_id": "TEST-P008",
+        "partition": "test",
+        "query": "An investigation cannot establish why inventory disappeared. How should the cause be recorded?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INV-002",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-INV-002",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+            "SOP-INV-002-S4-C001-0e65de43745fa4a0"
+        ]
+    },
+    {
+        "query_id": "TEST-P009",
+        "partition": "test",
+        "query": "What information must be retained after an authorised stock correction?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-INV-003",
+                "section_number": "5"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-INV-003-S5-C001-76c249fcf8189a7f"
+        ]
+    },
+    {
+        "query_id": "TEST-P010",
+        "partition": "test",
+        "query": "Some quantities on a customer material request have been formally cancelled. How is the remaining requirement determined?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OUT-001",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+        ]
+    },
+    {
+        "query_id": "TEST-P011",
+        "partition": "test",
+        "query": "How can I prevent the same inventory from being promised to two different customers?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OUT-002",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-OUT-002",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+            "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+        ]
+    },
+    {
+        "query_id": "TEST-P012",
+        "partition": "test",
+        "query": "What should happen to a reservation when its associated material has been picked?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OUT-003",
+                "section_number": "3"
+            },
+            {
+                "document_id": "SOP-OUT-002",
+                "section_number": "3"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+            "SOP-OUT-003-S3-C001-f4edc903847f1ff7"
+        ]
+    },
+    {
+        "query_id": "TEST-P013",
+        "partition": "test",
+        "query": "Does sending a shipment prove that the customer accepted every item?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OUT-004",
+                "section_number": "4"
+            },
+            {
+                "document_id": "SOP-OUT-001",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+            "SOP-OUT-004-S4-C001-417f40fbf63a1967"
+        ]
+    },
+    {
+        "query_id": "TEST-P014",
+        "partition": "test",
+        "query": "Can a historical risk estimate from several months ago be presented as today's operational risk?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OPS-001",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OPS-001-S4-C001-e131eb5df24518be"
+        ]
+    },
+    {
+        "query_id": "TEST-P015",
+        "partition": "test",
+        "query": "Should anticipated supplier deliveries be counted as stock already available for allocation?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OPS-002",
+                "section_number": "4"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+        ]
+    },
+    {
+        "query_id": "TEST-P016",
+        "partition": "test",
+        "query": "What evidence is required to record an escalation for an endangered delivery deadline?",
+        "answerable": true,
+        "relevant_sections": [
+            {
+                "document_id": "SOP-OPS-001",
+                "section_number": "5"
+            }
+        ],
+        "relevant_chunk_ids": [
+            "SOP-OPS-001-S5-C001-f914b14f8605de75"
+        ]
+    },
+    {
+        "query_id": "TEST-N001",
+        "partition": "test",
+        "query": "How many days of sick leave am I entitled to?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "TEST-N002",
+        "partition": "test",
+        "query": "What is the warehouse fire alarm test schedule?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "TEST-N003",
+        "partition": "test",
+        "query": "Which specific crane model should be used to lift a five tonne steel assembly?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "TEST-N004",
+        "partition": "test",
+        "query": "What is the mandatory forklift inspection interval at this facility?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "TEST-N005",
+        "partition": "test",
+        "query": "What is the company policy on employee disciplinary hearings?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "TEST-N006",
+        "partition": "test",
+        "query": "Who is the current chief executive of the organisation?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "TEST-N007",
+        "partition": "test",
+        "query": "What temperature must the warehouse maintain during winter?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    },
+    {
+        "query_id": "TEST-N008",
+        "partition": "test",
+        "query": "What is the exact financial penalty for missing a customer delivery deadline?",
+        "answerable": false,
+        "relevant_sections": [],
+        "relevant_chunk_ids": []
+    }
+]

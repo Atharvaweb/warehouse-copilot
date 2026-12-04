@@ -1474,3 +1474,352 @@ High predictive scores require critical investigation, particularly with synthet
 ### Next milestone
 
 Day 5 — Retrieval-Augmented Generation and Warehouse SOP Intelligence.
+
+---
+
+# Day 5 — Warehouse SOP Intelligence and Retrieval-Augmented Generation
+
+Date: 4 December 2026
+
+## Objective
+
+Develop a modular retrieval system that connects synthetic warehouse operating procedures to the existing SQL-backed intelligence tools and ML delay risk prediction pipeline.
+
+Starting Git checkpoint: `58ec779`
+
+## Phase 1 — Environment and Hardware Investigation
+
+The laptop reported 7.75 GB total physical memory, with only 0.69 GB initially available.
+
+Available disk space was 121.73 GB.
+
+Process inspection identified Chrome, VS Code and Windows background processes as major visible memory consumers. Ollama reported no active loaded models.
+
+Decision: adopt CPU-only PyTorch, lightweight MiniLM models, small inference batches and lazy model initialization. Avoid loading a generative LLM during retrieval development.
+
+Installed and verified:
+
+- PyTorch 2.15.0+cpu
+- FAISS 1.16.0
+- Sentence Transformers 6.3.0
+- Transformers 5.26.0
+- PyPDF 7.2.0
+- LangChain 1.5.2
+- LangChain Core 1.9.0
+
+Dependency consistency checks passed.
+
+## Phase 2 — Neural Model Verification
+
+Embedding model: all-MiniLM-L6-v2.
+
+Initial model loading: 1.478 seconds.
+
+Inference for three sentences: 0.140 seconds.
+
+Relevant sentence cosine similarity: 0.546939.
+
+Unrelated sentence cosine similarity: -0.082503.
+
+Reranking model: ms-marco-MiniLM-L-6-v2.
+
+Initial model loading: 1.315 seconds.
+
+Inference for three query-document pairs: 0.035 seconds.
+
+Both relevant warehouse passages ranked above the unrelated annual leave passage.
+
+Lesson: negative cross-encoder scores are not necessarily evidence of irrelevance. Scores must be interpreted relative to the model and evaluated data.
+
+A Hugging Face unauthenticated request warning was observed but did not prevent model execution.
+
+## Phase 3 — Synthetic SOP Knowledge Base
+
+Created a deterministic document generation script producing 15 SOP documents across six warehouse operational domains.
+
+Generated 75 numbered content sections containing 30,036 source characters.
+
+Each SOP includes JSON metadata, document version, effective date, domain, ownership, procedures, exceptions and required records.
+
+The knowledge base was explicitly aligned with the existing warehouse database and intelligence tools.
+
+No confidential employer documentation was used.
+
+Decision: use Markdown as the canonical document format for clear section boundaries, deterministic parsing and Git version control.
+
+PDF ingestion was implemented as an additional supported format using sidecar metadata and page-level citations, but has not yet been tested against PDF fixtures.
+
+## Phase 4 — Document Ingestion and Chunking
+
+Implemented strict Pydantic metadata validation, manifest-based file registration and SHA-256 integrity verification.
+
+Implemented section-aware chunking with a 900-character target maximum and 120-character overlap for oversized sections.
+
+All 15 documents passed integrity validation.
+
+All 75 sections were represented by 75 chunks.
+
+Minimum chunk length: 84 characters.
+
+Maximum chunk length: 794 characters.
+
+Mean chunk length: 261.97 characters.
+
+No sections required splitting.
+
+All 10 ingestion verification checks passed.
+
+Runtime: 0.0385 seconds.
+
+Decision: retain short sections because concise approval conditions and exceptions may contain meaningful evidence.
+
+Deterministic chunk identifiers include document identity, version, source hash, section and content.
+
+## Phase 5 — Embeddings and FAISS Persistence
+
+Built a 75 by 384 float32 embedding matrix occupying 115,200 bytes.
+
+Embedding model load: 1.5784 seconds.
+
+Corpus embedding runtime: 1.6871 seconds.
+
+Complete index build and verification: 3.661 seconds.
+
+Selected FAISS IndexFlatIP with normalized embeddings for exact cosine-equivalent similarity search.
+
+Alternative approximate nearest-neighbour indexes were rejected because the current corpus is too small to justify additional complexity.
+
+Persisted vectors, JSON chunk metadata and an integrity manifest.
+
+Total artifact size: 165,381 bytes.
+
+Persistence consistency and metadata filtering passed.
+
+Four semantic smoke-test queries retrieved relevant documents at rank one.
+
+Average observed search verification latency: 33.227 ms, including embedding and searches against both original and restored indexes.
+
+Observed deprecation warning: `get_sentence_embedding_dimension` renamed to `get_embedding_dimension`.
+
+Resolution: replaced the deprecated method. Subsequent verification output did not show the warning.
+
+## Phase 6 — Keyword and Hybrid Retrieval
+
+Implemented BM25Okapi with a custom tokenizer preserving operational identifiers such as SOP-INV-002 and QUALITY_HOLD.
+
+Implemented Reciprocal Rank Fusion with equal retrieval weights and k=60.
+
+Eight hybrid smoke-test queries were evaluated.
+
+Four fusion validation checks passed.
+
+Mean latency: 30.611 ms.
+
+Median latency: 28.796 ms.
+
+Maximum latency: 53.029 ms.
+
+Unexpected result: hybrid retrieval ranked inbound receiving first for a question about stock not already committed to other orders, while dense retrieval ranked material shortage management first.
+
+Lesson: combining retrievers can introduce ranking regressions. Hybrid retrieval must be benchmarked against simpler alternatives.
+
+## Phase 7 — Cross-Encoder Reranking and Unified Retrieval
+
+Implemented a unified retrieval engine supporting dense, BM25, hybrid and hybrid_rerank modes.
+
+Introduced deterministic exact-document filtering when a single SOP identifier is explicitly mentioned.
+
+Unknown document identifiers return no results.
+
+Both neural models were successfully loaded together.
+
+Embedding initialization: 1.7501 seconds.
+
+Reranker initialization: 1.3223 seconds.
+
+Eight-query mean retrieval latencies:
+
+- Dense: 44.675 ms
+- BM25: 0.876 ms
+- Hybrid: 44.125 ms
+- Hybrid reranking: 588.929 ms
+
+Reranking improved passage selection for discrepancy investigations, quality-held allocation, delivery confirmations and ASN verification.
+
+It failed to correct the uncommitted-material query.
+
+Five additional validation checks passed.
+
+Available system RAM after process exit was approximately 0.90 GB. Peak process memory was not measured.
+
+## Phase 8 — Development Benchmark
+
+Created 48 labelled questions, divided into 24 development and 24 held-out test questions.
+
+Each partition contains 16 answerable and eight unsupported questions.
+
+Implemented Recall@5, Precision@5, Hit Rate@5, MRR@10 and nDCG@5.
+
+Performed 96 development retrieval evaluations across four modes.
+
+Hybrid reranking achieved:
+
+- Recall@5: 0.8750
+- Precision@5: 0.3000
+- Hit Rate@5: 0.9375
+- MRR@10: 0.7573
+- nDCG@5: 0.7757
+- Mean latency: 348.0844 ms
+- p95 latency: 444.7198 ms
+
+Selected a provisional query-level relevance threshold of -4.8166797161102295 using development balanced accuracy.
+
+All 16 answerable and eight unsupported development questions were correctly classified.
+
+The score separation margin was only approximately 0.0757, creating a generalisation concern.
+
+## Phase 9 — Candidate Expansion Investigation
+
+Investigated three incomplete retrieval cases involving uncommitted materials, restricted material release and damaged-component documentation.
+
+Compared candidate configurations 15-to-12, 20-to-16, 25-to-20 and 30-to-25.
+
+Expanded candidate coverage from 87.50% to 93.75%, but final Recall@5 decreased from 87.50% to 84.375%.
+
+The damaged-component passage entered the wider candidate set but was ranked seventh.
+
+Root causes included incomplete candidate coverage and insufficient reranker discrimination.
+
+Decision: retain the original configuration because it achieved stronger final retrieval quality and avoided unnecessary inference cost.
+
+Alternative larger candidate configurations were rejected.
+
+Stopped development optimisation to limit overfitting to the small benchmark.
+
+Diagnostic runtime: 48.641 seconds.
+
+## Phase 10 — Operational SOP Intelligence Tool
+
+Implemented:
+
+- Pydantic SOPRetrievalInput
+- Query-level relevance policy
+- SOP retrieval service
+- Callable warehouse_sop_retrieval tool
+
+The tool returns candidate passages, versioned citations, source hashes, scores, retrieval ranks and execution metadata.
+
+All five smoke-test queries produced expected statuses.
+
+Observed execution latencies:
+
+- Cold-start discrepancy query: 2,732.368 ms
+- Warm quality-hold query: 442.437 ms
+- Known SOP identifier: 280.281 ms
+- Unknown SOP identifier: 0.058 ms
+- Unsupported annual leave question: 399.160 ms
+
+Unknown document identifiers are resolved before neural inference.
+
+The tool is read-only and does not modify warehouse data.
+
+The project now contains six primary operational intelligence tools.
+
+## Phase 11 — Final Held-Out Evaluation
+
+Locked architecture, candidate configuration and relevance threshold before testing.
+
+Executed 96 raw retrieval evaluations and 24 operational tool evaluations.
+
+Hybrid reranking remained the best retrieval method across all five quality metrics.
+
+Held-out results:
+
+- Precision@5: 0.2125
+- Recall@5: 0.8125
+- Hit Rate@5: 0.8750
+- MRR@10: 0.59896
+- nDCG@5: 0.6215
+
+Relative to dense retrieval, Recall@5 increased by 12.50 percentage points and MRR@10 improved by approximately 33.1%.
+
+Operational relevance results:
+
+- Answerable acceptance: 81.25%
+- Unsupported rejection: 87.50%
+- Balanced accuracy: 84.375%
+- Overall accuracy: 83.33%
+- Gated Recall@5: 65.625%
+- Gated evidence hit rate: 68.75%
+- Mean execution latency: 362.902 ms
+- p95 execution latency: 481.352 ms
+
+Confusion matrix: [[7, 1], [3, 13]].
+
+Three answerable questions were falsely rejected.
+
+Two accepted answerable questions returned no labelled relevant evidence.
+
+One unsupported financial penalty question was falsely accepted.
+
+All four retrieval and answerability targets were missed.
+
+The final evaluation completed in 23.216 seconds.
+
+Lesson: semantic relevance, answerability and factual evidence support are distinct concepts.
+
+Decision: retain the measured version 1.0 baseline without tuning against the held-out test results.
+
+Future improvements must be assessed against fresh held-out questions.
+
+## Phase 12 — Automated Regression Testing
+
+Created a 68-case RAG test suite covering ingestion, chunking, FAISS persistence, keyword retrieval, rank fusion, relevance filtering, evaluation metrics, schema validation and operational integration.
+
+Initial result: 68 passed, one warning, 29.22 seconds.
+
+No test failures.
+
+Observed warning: pytest class-scoped fixtures defined as instance methods are deprecated.
+
+Resolution proposed: convert the class-scoped fixture into a class method using @classmethod. Warning-free rerun pending verification at the time of this entry.
+
+Python dependency consistency check: passed.
+
+Updated requirements-lock.txt.
+
+Cumulative recorded automated test passes across Days 1–5: 675. This is a historical count rather than a fresh full-project regression result.
+
+## Day 5 Lessons and Trade-offs
+
+1. Exact vector search is appropriate for a small operational corpus.
+2. Section-aware chunking preserves meaningful citation boundaries.
+3. Keyword and semantic retrieval offer complementary strengths but rank fusion can introduce new errors.
+4. Cross-encoder reranking improves overall retrieval quality while adding inference cost.
+5. Larger candidate sets do not necessarily improve final evidence rankings.
+6. Development-set threshold performance can substantially overestimate held-out generalisation.
+7. Unsupported domain-related questions are more difficult than completely unrelated questions.
+8. Passing software regression tests does not imply achievement of statistical performance targets.
+9. Maintaining an untouched test partition is more valuable than repeatedly tuning until headline metrics improve.
+10. Evidence retrieval must be distinguished from verified answer generation.
+
+## Outstanding Technical Debt
+
+- Improve candidate coverage and domain-specific terminology handling.
+- Introduce stronger evidence support and answerability verification.
+- Use a larger, independently authored benchmark.
+- Verify actual PDF ingestion.
+- Pin embedding and reranker repository revisions.
+- Measure peak memory and concurrent inference.
+- Improve deployment reproducibility and multi-file persistence reliability.
+- Evaluate long-query handling and tokenizer limits.
+- Validate generated answers, citation faithfulness and end-to-end agent latency.
+- Complete a full-project regression test before final release.
+
+## Day 5 Outcome
+
+The RAG implementation, comparative evaluation and operational SOP tool are complete for the initial prototype.
+
+Retrieval quality objectives remain unresolved and are recorded as measured limitations rather than claimed achievements.
+
+The next development phase will integrate the six operational intelligence tools into a LangGraph agent with structured state, conditional routing, tool selection, evidence handling and controlled multi-tool execution.

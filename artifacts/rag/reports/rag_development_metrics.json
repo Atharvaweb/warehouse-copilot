@@ -1,0 +1,2406 @@
+{
+    "partition": "development",
+    "total_queries": 24,
+    "answerable_queries": 16,
+    "unsupported_queries": 8,
+    "results": {
+        "dense": {
+            "summary": {
+                "precision_at_5": 0.275,
+                "recall_at_5": 0.8125,
+                "hit_rate_at_5": 0.875,
+                "mrr_at_10": 0.6614583333333333,
+                "ndcg_at_5": 0.6713526089538838,
+                "mean_latency_ms": 32.747166666666665,
+                "p95_latency_ms": 45.10989999999999
+            },
+            "relevance_gate": {
+                "threshold": 0.34918326139450073,
+                "answerable_recall": 1.0,
+                "rejection_recall": 0.875,
+                "balanced_accuracy": 0.9375,
+                "confusion_matrix": [
+                    [
+                        7,
+                        1
+                    ],
+                    [
+                        0,
+                        16
+                    ]
+                ]
+            },
+            "queries": [
+                {
+                    "query_id": "DEV-P001",
+                    "query": "How do I investigate a stock discrepancy?",
+                    "answerable": true,
+                    "top_score": 0.6418414115905762,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-QUA-002-S5-C001-061bceb082a65b7c",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 34.256
+                },
+                {
+                    "query_id": "DEV-P002",
+                    "query": "Can quality held materials be allocated?",
+                    "answerable": true,
+                    "top_score": 0.5649837255477905,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-002-S1-C001-5745da5717f69885",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.6131471927654584
+                    },
+                    "latency_ms": 32.904
+                },
+                {
+                    "query_id": "DEV-P003",
+                    "query": "What should I do when a customer order is at risk of delay?",
+                    "answerable": true,
+                    "top_score": 0.5724553465843201,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S1-C001-de6e68cb479da915",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.9197207891481876
+                    },
+                    "latency_ms": 40.712
+                },
+                {
+                    "query_id": "DEV-P004",
+                    "query": "How should accepted and rejected delivery quantities be recorded?",
+                    "answerable": true,
+                    "top_score": 0.556083619594574,
+                    "retrieved_ids": [
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-OUT-004-S1-C001-be41364abfa2d08f",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 29.518
+                },
+                {
+                    "query_id": "DEV-P005",
+                    "query": "SOP-INV-002",
+                    "answerable": true,
+                    "top_score": 0.5552369952201843,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 1.0,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 30.955
+                },
+                {
+                    "query_id": "DEV-P006",
+                    "query": "ASN goods receipt verification",
+                    "answerable": true,
+                    "top_score": 0.7780545949935913,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 37.866
+                },
+                {
+                    "query_id": "DEV-P007",
+                    "query": "What should I do if the physical quantity does not match the system balance?",
+                    "answerable": true,
+                    "top_score": 0.40652137994766235,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-001-S1-C001-ae31a3153301563c",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.5012658353418871
+                    },
+                    "latency_ms": 45.886
+                },
+                {
+                    "query_id": "DEV-P008",
+                    "query": "How can I find materials that are not already committed to other orders?",
+                    "answerable": true,
+                    "top_score": 0.4344900846481323,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-002-S1-C001-5745da5717f69885",
+                        "SOP-STO-001-S5-C001-248831a67f1feefb",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.6131471927654584
+                    },
+                    "latency_ms": 47.633
+                },
+                {
+                    "query_id": "DEV-P009",
+                    "query": "What records are needed for a goods receipt?",
+                    "answerable": true,
+                    "top_score": 0.5987431406974792,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 40.477
+                },
+                {
+                    "query_id": "DEV-P010",
+                    "query": "Who can authorise the release of restricted material?",
+                    "answerable": true,
+                    "top_score": 0.43620550632476807,
+                    "retrieved_ids": [
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-QUA-002-S5-C001-061bceb082a65b7c",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 32.736
+                },
+                {
+                    "query_id": "DEV-P011",
+                    "query": "How should damaged engineering components be documented?",
+                    "answerable": true,
+                    "top_score": 0.41712695360183716,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 26.578
+                },
+                {
+                    "query_id": "DEV-P012",
+                    "query": "How do I choose an appropriate putaway location?",
+                    "answerable": true,
+                    "top_score": 0.34985658526420593,
+                    "retrieved_ids": [
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-STO-001-S1-C001-8355d08227334059",
+                        "SOP-STO-001-S5-C001-248831a67f1feefb",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 31.744
+                },
+                {
+                    "query_id": "DEV-P013",
+                    "query": "How should cable trays and steel brackets be identified?",
+                    "answerable": true,
+                    "top_score": 0.6108365058898926,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 32.517
+                },
+                {
+                    "query_id": "DEV-P014",
+                    "query": "What approval is needed before adjusting inventory?",
+                    "answerable": true,
+                    "top_score": 0.7074936628341675,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-QUA-002-S5-C001-061bceb082a65b7c",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5706417189553201
+                    },
+                    "latency_ms": 27.017
+                },
+                {
+                    "query_id": "DEV-P015",
+                    "query": "How should blocked picking tasks be recorded?",
+                    "answerable": true,
+                    "top_score": 0.43759387731552124,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INB-001-S2-C001-078021a6a422720a",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 31.571
+                },
+                {
+                    "query_id": "DEV-P016",
+                    "query": "Which information is required when creating a call-off?",
+                    "answerable": true,
+                    "top_score": 0.5612572431564331,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-004-S1-C001-be41364abfa2d08f",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 36.025
+                },
+                {
+                    "query_id": "DEV-N001",
+                    "query": "How do I submit an annual leave request?",
+                    "answerable": false,
+                    "top_score": 0.25784823298454285,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 28.322
+                },
+                {
+                    "query_id": "DEV-N002",
+                    "query": "What is the capital of France?",
+                    "answerable": false,
+                    "top_score": 0.011558746919035912,
+                    "retrieved_ids": [
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 27.584
+                },
+                {
+                    "query_id": "DEV-N003",
+                    "query": "How do I configure my company email?",
+                    "answerable": false,
+                    "top_score": 0.14130739867687225,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 22.928
+                },
+                {
+                    "query_id": "DEV-N004",
+                    "query": "What is the warehouse employee pension contribution rate?",
+                    "answerable": false,
+                    "top_score": 0.304191529750824,
+                    "retrieved_ids": [
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 28.178
+                },
+                {
+                    "query_id": "DEV-N005",
+                    "query": "What is the exact maximum lifting capacity of forklift FL-001?",
+                    "answerable": false,
+                    "top_score": 0.3419231176376343,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-INV-001-S5-C001-820af1dd414565b3",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 33.255
+                },
+                {
+                    "query_id": "DEV-N006",
+                    "query": "What is the permitted maximum stacking height for steel components?",
+                    "answerable": false,
+                    "top_score": 0.34850993752479553,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 29.129
+                },
+                {
+                    "query_id": "DEV-N007",
+                    "query": "What is the process for customer invoice payment?",
+                    "answerable": false,
+                    "top_score": 0.4339596629142761,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 27.788
+                },
+                {
+                    "query_id": "DEV-N008",
+                    "query": "How do I reset my payroll account password?",
+                    "answerable": false,
+                    "top_score": 0.12783068418502808,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 30.353
+                }
+            ]
+        },
+        "bm25": {
+            "summary": {
+                "precision_at_5": 0.2625,
+                "recall_at_5": 0.78125,
+                "hit_rate_at_5": 0.875,
+                "mrr_at_10": 0.496875,
+                "ndcg_at_5": 0.5494571268323006,
+                "mean_latency_ms": 0.5355416666666667,
+                "p95_latency_ms": 0.84415
+            },
+            "relevance_gate": {
+                "threshold": 5.3884161813554,
+                "answerable_recall": 0.9375,
+                "rejection_recall": 0.75,
+                "balanced_accuracy": 0.84375,
+                "confusion_matrix": [
+                    [
+                        6,
+                        2
+                    ],
+                    [
+                        1,
+                        15
+                    ]
+                ]
+            },
+            "queries": [
+                {
+                    "query_id": "DEV-P001",
+                    "query": "How do I investigate a stock discrepancy?",
+                    "answerable": true,
+                    "top_score": 6.897737053862056,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.43067655807339306
+                    },
+                    "latency_ms": 0.727
+                },
+                {
+                    "query_id": "DEV-P002",
+                    "query": "Can quality held materials be allocated?",
+                    "answerable": true,
+                    "top_score": 7.619803132941803,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 0.427
+                },
+                {
+                    "query_id": "DEV-P003",
+                    "query": "What should I do when a customer order is at risk of delay?",
+                    "answerable": true,
+                    "top_score": 9.382813926139008,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OPS-001-S1-C001-de6e68cb479da915"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 0.85
+                },
+                {
+                    "query_id": "DEV-P004",
+                    "query": "How should accepted and rejected delivery quantities be recorded?",
+                    "answerable": true,
+                    "top_score": 10.926648337906386,
+                    "retrieved_ids": [
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-INV-001-S1-C001-ae31a3153301563c",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5
+                    },
+                    "latency_ms": 0.654
+                },
+                {
+                    "query_id": "DEV-P005",
+                    "query": "SOP-INV-002",
+                    "answerable": true,
+                    "top_score": 6.479305970833308,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 1.0,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 0.551
+                },
+                {
+                    "query_id": "DEV-P006",
+                    "query": "ASN goods receipt verification",
+                    "answerable": true,
+                    "top_score": 12.466876106892396,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.2,
+                        "ndcg_at_5": 0.38685280723454163
+                    },
+                    "latency_ms": 0.334
+                },
+                {
+                    "query_id": "DEV-P007",
+                    "query": "What should I do if the physical quantity does not match the system balance?",
+                    "answerable": true,
+                    "top_score": 9.669283879045718,
+                    "retrieved_ids": [
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.2640681225725909
+                    },
+                    "latency_ms": 0.863
+                },
+                {
+                    "query_id": "DEV-P008",
+                    "query": "How can I find materials that are not already committed to other orders?",
+                    "answerable": true,
+                    "top_score": 6.682146470061931,
+                    "retrieved_ids": [
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 0.811
+                },
+                {
+                    "query_id": "DEV-P009",
+                    "query": "What records are needed for a goods receipt?",
+                    "answerable": true,
+                    "top_score": 8.736499220450149,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5
+                    },
+                    "latency_ms": 0.516
+                },
+                {
+                    "query_id": "DEV-P010",
+                    "query": "Who can authorise the release of restricted material?",
+                    "answerable": true,
+                    "top_score": 7.560591264290603,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.3065735963827292
+                    },
+                    "latency_ms": 0.498
+                },
+                {
+                    "query_id": "DEV-P011",
+                    "query": "How should damaged engineering components be documented?",
+                    "answerable": true,
+                    "top_score": 7.483225044763849,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 0.368
+                },
+                {
+                    "query_id": "DEV-P012",
+                    "query": "How do I choose an appropriate putaway location?",
+                    "answerable": true,
+                    "top_score": 5.393343251117031,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 0.451
+                },
+                {
+                    "query_id": "DEV-P013",
+                    "query": "How should cable trays and steel brackets be identified?",
+                    "answerable": true,
+                    "top_score": 15.375165669854615,
+                    "retrieved_ids": [
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 0.532
+                },
+                {
+                    "query_id": "DEV-P014",
+                    "query": "What approval is needed before adjusting inventory?",
+                    "answerable": true,
+                    "top_score": 4.681197873137377,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.8772153153380493
+                    },
+                    "latency_ms": 0.418
+                },
+                {
+                    "query_id": "DEV-P015",
+                    "query": "How should blocked picking tasks be recorded?",
+                    "answerable": true,
+                    "top_score": 8.577723089500298,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-INV-001-S1-C001-ae31a3153301563c",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 0.391
+                },
+                {
+                    "query_id": "DEV-P016",
+                    "query": "Which information is required when creating a call-off?",
+                    "answerable": true,
+                    "top_score": 11.414481495947928,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.2640681225725909
+                    },
+                    "latency_ms": 0.578
+                },
+                {
+                    "query_id": "DEV-N001",
+                    "query": "How do I submit an annual leave request?",
+                    "answerable": false,
+                    "top_score": 4.015296505652931,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 0.482
+                },
+                {
+                    "query_id": "DEV-N002",
+                    "query": "What is the capital of France?",
+                    "answerable": false,
+                    "top_score": 4.269645240976797,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 0.424
+                },
+                {
+                    "query_id": "DEV-N003",
+                    "query": "How do I configure my company email?",
+                    "answerable": false,
+                    "top_score": 2.2967665777547865,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 0.434
+                },
+                {
+                    "query_id": "DEV-N004",
+                    "query": "What is the warehouse employee pension contribution rate?",
+                    "answerable": false,
+                    "top_score": 5.38348911159377,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 0.456
+                },
+                {
+                    "query_id": "DEV-N005",
+                    "query": "What is the exact maximum lifting capacity of forklift FL-001?",
+                    "answerable": false,
+                    "top_score": 8.405825271582394,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 0.643
+                },
+                {
+                    "query_id": "DEV-N006",
+                    "query": "What is the permitted maximum stacking height for steel components?",
+                    "answerable": false,
+                    "top_score": 8.855585782991977,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 0.545
+                },
+                {
+                    "query_id": "DEV-N007",
+                    "query": "What is the process for customer invoice payment?",
+                    "answerable": false,
+                    "top_score": 4.867431346364807,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 0.452
+                },
+                {
+                    "query_id": "DEV-N008",
+                    "query": "How do I reset my payroll account password?",
+                    "answerable": false,
+                    "top_score": 2.2967665777547865,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 0.448
+                }
+            ]
+        },
+        "hybrid": {
+            "summary": {
+                "precision_at_5": 0.275,
+                "recall_at_5": 0.8125,
+                "hit_rate_at_5": 0.875,
+                "mrr_at_10": 0.6599702380952381,
+                "ndcg_at_5": 0.6643398331615296,
+                "mean_latency_ms": 25.706666666666667,
+                "p95_latency_ms": 32.90749999999999
+            },
+            "relevance_gate": {
+                "threshold": 0.03152930270857294,
+                "answerable_recall": 1.0,
+                "rejection_recall": 0.625,
+                "balanced_accuracy": 0.8125,
+                "confusion_matrix": [
+                    [
+                        5,
+                        3
+                    ],
+                    [
+                        0,
+                        16
+                    ]
+                ]
+            },
+            "queries": [
+                {
+                    "query_id": "DEV-P001",
+                    "query": "How do I investigate a stock discrepancy?",
+                    "answerable": true,
+                    "top_score": 0.03225806451612903,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 25.543
+                },
+                {
+                    "query_id": "DEV-P002",
+                    "query": "Can quality held materials be allocated?",
+                    "answerable": true,
+                    "top_score": 0.03278688524590164,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-002-S1-C001-5745da5717f69885",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.9197207891481876
+                    },
+                    "latency_ms": 23.849
+                },
+                {
+                    "query_id": "DEV-P003",
+                    "query": "What should I do when a customer order is at risk of delay?",
+                    "answerable": true,
+                    "top_score": 0.03252247488101534,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OPS-001-S1-C001-de6e68cb479da915",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 29.948
+                },
+                {
+                    "query_id": "DEV-P004",
+                    "query": "How should accepted and rejected delivery quantities be recorded?",
+                    "answerable": true,
+                    "top_score": 0.03278688524590164,
+                    "retrieved_ids": [
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-004-S1-C001-be41364abfa2d08f",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5
+                    },
+                    "latency_ms": 28.605
+                },
+                {
+                    "query_id": "DEV-P005",
+                    "query": "SOP-INV-002",
+                    "answerable": true,
+                    "top_score": 0.03252247488101534,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 1.0,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 29.362
+                },
+                {
+                    "query_id": "DEV-P006",
+                    "query": "ASN goods receipt verification",
+                    "answerable": true,
+                    "top_score": 0.03252247488101534,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5
+                    },
+                    "latency_ms": 24.206
+                },
+                {
+                    "query_id": "DEV-P007",
+                    "query": "What should I do if the physical quantity does not match the system balance?",
+                    "answerable": true,
+                    "top_score": 0.031544957774465976,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.38685280723454163
+                    },
+                    "latency_ms": 33.251
+                },
+                {
+                    "query_id": "DEV-P008",
+                    "query": "How can I find materials that are not already committed to other orders?",
+                    "answerable": true,
+                    "top_score": 0.032018442622950824,
+                    "retrieved_ids": [
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.14285714285714285,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 34.997
+                },
+                {
+                    "query_id": "DEV-P009",
+                    "query": "What records are needed for a goods receipt?",
+                    "answerable": true,
+                    "top_score": 0.03252247488101534,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 28.238
+                },
+                {
+                    "query_id": "DEV-P010",
+                    "query": "Who can authorise the release of restricted material?",
+                    "answerable": true,
+                    "top_score": 0.032266458495966696,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.2640681225725909
+                    },
+                    "latency_ms": 29.539
+                },
+                {
+                    "query_id": "DEV-P011",
+                    "query": "How should damaged engineering components be documented?",
+                    "answerable": true,
+                    "top_score": 0.03252247488101534,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 24.358
+                },
+                {
+                    "query_id": "DEV-P012",
+                    "query": "How do I choose an appropriate putaway location?",
+                    "answerable": true,
+                    "top_score": 0.03225806451612903,
+                    "retrieved_ids": [
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-STO-001-S1-C001-8355d08227334059",
+                        "SOP-STO-001-S5-C001-248831a67f1feefb",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 20.963
+                },
+                {
+                    "query_id": "DEV-P013",
+                    "query": "How should cable trays and steel brackets be identified?",
+                    "answerable": true,
+                    "top_score": 0.03252247488101534,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 27.553
+                },
+                {
+                    "query_id": "DEV-P014",
+                    "query": "What approval is needed before adjusting inventory?",
+                    "answerable": true,
+                    "top_score": 0.032266458495966696,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.8772153153380493
+                    },
+                    "latency_ms": 25.97
+                },
+                {
+                    "query_id": "DEV-P015",
+                    "query": "How should blocked picking tasks be recorded?",
+                    "answerable": true,
+                    "top_score": 0.03278688524590164,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-INV-001-S1-C001-ae31a3153301563c",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 18.587
+                },
+                {
+                    "query_id": "DEV-P016",
+                    "query": "Which information is required when creating a call-off?",
+                    "answerable": true,
+                    "top_score": 0.032018442622950824,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.9197207891481876
+                    },
+                    "latency_ms": 19.931
+                },
+                {
+                    "query_id": "DEV-N001",
+                    "query": "How do I submit an annual leave request?",
+                    "answerable": false,
+                    "top_score": 0.01639344262295082,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 20.292
+                },
+                {
+                    "query_id": "DEV-N002",
+                    "query": "What is the capital of France?",
+                    "answerable": false,
+                    "top_score": 0.029906956136464335,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 22.891
+                },
+                {
+                    "query_id": "DEV-N003",
+                    "query": "How do I configure my company email?",
+                    "answerable": false,
+                    "top_score": 0.028790389395194696,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 30.961
+                },
+                {
+                    "query_id": "DEV-N004",
+                    "query": "What is the warehouse employee pension contribution rate?",
+                    "answerable": false,
+                    "top_score": 0.03225806451612903,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 22.133
+                },
+                {
+                    "query_id": "DEV-N005",
+                    "query": "What is the exact maximum lifting capacity of forklift FL-001?",
+                    "answerable": false,
+                    "top_score": 0.03278688524590164,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 23.855
+                },
+                {
+                    "query_id": "DEV-N006",
+                    "query": "What is the permitted maximum stacking height for steel components?",
+                    "answerable": false,
+                    "top_score": 0.032266458495966696,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 21.701
+                },
+                {
+                    "query_id": "DEV-N007",
+                    "query": "What is the process for customer invoice payment?",
+                    "answerable": false,
+                    "top_score": 0.0315136476426799,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 22.246
+                },
+                {
+                    "query_id": "DEV-N008",
+                    "query": "How do I reset my payroll account password?",
+                    "answerable": false,
+                    "top_score": 0.028577260665441927,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 27.981
+                }
+            ]
+        },
+        "hybrid_rerank": {
+            "summary": {
+                "precision_at_5": 0.3,
+                "recall_at_5": 0.875,
+                "hit_rate_at_5": 0.9375,
+                "mrr_at_10": 0.7572916666666667,
+                "ndcg_at_5": 0.7757093207870989,
+                "mean_latency_ms": 348.08441666666664,
+                "p95_latency_ms": 444.71984999999995
+            },
+            "relevance_gate": {
+                "threshold": -4.8166797161102295,
+                "answerable_recall": 1.0,
+                "rejection_recall": 1.0,
+                "balanced_accuracy": 1.0,
+                "confusion_matrix": [
+                    [
+                        8,
+                        0
+                    ],
+                    [
+                        0,
+                        16
+                    ]
+                ]
+            },
+            "queries": [
+                {
+                    "query_id": "DEV-P001",
+                    "query": "How do I investigate a stock discrepancy?",
+                    "answerable": true,
+                    "top_score": 8.557043075561523,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 499.503
+                },
+                {
+                    "query_id": "DEV-P002",
+                    "query": "Can quality held materials be allocated?",
+                    "answerable": true,
+                    "top_score": 6.448737144470215,
+                    "retrieved_ids": [
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OPS-002-S1-C001-5745da5717f69885",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 360.977
+                },
+                {
+                    "query_id": "DEV-P003",
+                    "query": "What should I do when a customer order is at risk of delay?",
+                    "answerable": true,
+                    "top_score": 4.653740406036377,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S1-C001-de6e68cb479da915",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 432.011
+                },
+                {
+                    "query_id": "DEV-P004",
+                    "query": "How should accepted and rejected delivery quantities be recorded?",
+                    "answerable": true,
+                    "top_score": 6.1047282218933105,
+                    "retrieved_ids": [
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S1-C001-be41364abfa2d08f",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 409.932
+                },
+                {
+                    "query_id": "DEV-P005",
+                    "query": "SOP-INV-002",
+                    "answerable": true,
+                    "top_score": 8.648816108703613,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 1.0,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 257.946
+                },
+                {
+                    "query_id": "DEV-P006",
+                    "query": "ASN goods receipt verification",
+                    "answerable": true,
+                    "top_score": 9.18612003326416,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 376.116
+                },
+                {
+                    "query_id": "DEV-P007",
+                    "query": "What should I do if the physical quantity does not match the system balance?",
+                    "answerable": true,
+                    "top_score": -2.267693042755127,
+                    "retrieved_ids": [
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-001-S1-C001-ae31a3153301563c",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5706417189553201
+                    },
+                    "latency_ms": 445.443
+                },
+                {
+                    "query_id": "DEV-P008",
+                    "query": "How can I find materials that are not already committed to other orders?",
+                    "answerable": true,
+                    "top_score": -4.7788286209106445,
+                    "retrieved_ids": [
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.2,
+                        "ndcg_at_5": 0.23719771276929622
+                    },
+                    "latency_ms": 440.622
+                },
+                {
+                    "query_id": "DEV-P009",
+                    "query": "What records are needed for a goods receipt?",
+                    "answerable": true,
+                    "top_score": 7.077986717224121,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5
+                    },
+                    "latency_ms": 387.765
+                },
+                {
+                    "query_id": "DEV-P010",
+                    "query": "Who can authorise the release of restricted material?",
+                    "answerable": true,
+                    "top_score": 2.6067841053009033,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.2640681225725909
+                    },
+                    "latency_ms": 381.055
+                },
+                {
+                    "query_id": "DEV-P011",
+                    "query": "How should damaged engineering components be documented?",
+                    "answerable": true,
+                    "top_score": -1.6611833572387695,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 365.879
+                },
+                {
+                    "query_id": "DEV-P012",
+                    "query": "How do I choose an appropriate putaway location?",
+                    "answerable": true,
+                    "top_score": 0.6970608234405518,
+                    "retrieved_ids": [
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-STO-001-S1-C001-8355d08227334059",
+                        "SOP-STO-001-S5-C001-248831a67f1feefb",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 363.595
+                },
+                {
+                    "query_id": "DEV-P013",
+                    "query": "How should cable trays and steel brackets be identified?",
+                    "answerable": true,
+                    "top_score": 6.46844482421875,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 275.146
+                },
+                {
+                    "query_id": "DEV-P014",
+                    "query": "What approval is needed before adjusting inventory?",
+                    "answerable": true,
+                    "top_score": 5.715295791625977,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.9197207891481876
+                    },
+                    "latency_ms": 320.493
+                },
+                {
+                    "query_id": "DEV-P015",
+                    "query": "How should blocked picking tasks be recorded?",
+                    "answerable": true,
+                    "top_score": 6.241690158843994,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INV-001-S1-C001-ae31a3153301563c",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 259.01
+                },
+                {
+                    "query_id": "DEV-P016",
+                    "query": "Which information is required when creating a call-off?",
+                    "answerable": true,
+                    "top_score": 3.7883870601654053,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e"
+                    ],
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.9197207891481876
+                    },
+                    "latency_ms": 287.018
+                },
+                {
+                    "query_id": "DEV-N001",
+                    "query": "How do I submit an annual leave request?",
+                    "answerable": false,
+                    "top_score": -9.916440963745117,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 350.587
+                },
+                {
+                    "query_id": "DEV-N002",
+                    "query": "What is the capital of France?",
+                    "answerable": false,
+                    "top_score": -11.131698608398438,
+                    "retrieved_ids": [
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 267.841
+                },
+                {
+                    "query_id": "DEV-N003",
+                    "query": "How do I configure my company email?",
+                    "answerable": false,
+                    "top_score": -10.50187873840332,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 308.925
+                },
+                {
+                    "query_id": "DEV-N004",
+                    "query": "What is the warehouse employee pension contribution rate?",
+                    "answerable": false,
+                    "top_score": -8.792938232421875,
+                    "retrieved_ids": [
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 271.959
+                },
+                {
+                    "query_id": "DEV-N005",
+                    "query": "What is the exact maximum lifting capacity of forklift FL-001?",
+                    "answerable": false,
+                    "top_score": -7.332489967346191,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 336.959
+                },
+                {
+                    "query_id": "DEV-N006",
+                    "query": "What is the permitted maximum stacking height for steel components?",
+                    "answerable": false,
+                    "top_score": -6.045814037322998,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 297.427
+                },
+                {
+                    "query_id": "DEV-N007",
+                    "query": "What is the process for customer invoice payment?",
+                    "answerable": false,
+                    "top_score": -4.8545308113098145,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 336.005
+                },
+                {
+                    "query_id": "DEV-N008",
+                    "query": "How do I reset my payroll account password?",
+                    "answerable": false,
+                    "top_score": -10.39919662475586,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "metrics": null,
+                    "latency_ms": 321.812
+                }
+            ]
+        }
+    },
+    "test_evaluated": false,
+    "runtime_seconds": 13.406922900001518
+}

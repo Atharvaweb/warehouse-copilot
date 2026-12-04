@@ -1,0 +1,450 @@
+{
+    "queries": [
+        {
+            "query": "How do I investigate a stock discrepancy?",
+            "dense_top_5": [
+                "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                "SOP-INV-002-S1-C001-0b6457921c414af9",
+                "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                "SOP-INV-002-S4-C001-0e65de43745fa4a0"
+            ],
+            "bm25_top_5": [
+                "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                "SOP-INV-002-S1-C001-0b6457921c414af9",
+                "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+            ],
+            "hybrid_top_5": [
+                {
+                    "chunk_id": "SOP-INV-002-S1-C001-0b6457921c414af9",
+                    "citation": "[SOP-INV-002 v1.0, Section 1: Purpose and Scope]",
+                    "dense_rank": 2,
+                    "bm25_rank": 2,
+                    "rrf_score": 0.03225806451612903
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                    "citation": "[SOP-INV-002 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 1,
+                    "bm25_rank": 4,
+                    "rrf_score": 0.032018442622950824
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                    "citation": "[SOP-INV-002 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 5,
+                    "bm25_rank": 1,
+                    "rrf_score": 0.03177805800756621
+                },
+                {
+                    "chunk_id": "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                    "citation": "[SOP-INV-003 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 7,
+                    "bm25_rank": 9,
+                    "rrf_score": 0.029418126757516764
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                    "citation": "[SOP-INV-002 v1.0, Section 5: Required Records]",
+                    "dense_rank": 3,
+                    "bm25_rank": 14,
+                    "rrf_score": 0.029386529386529386
+                }
+            ],
+            "latency_ms": 21.476399968378246
+        },
+        {
+            "query": "Can quality held materials be allocated?",
+            "dense_top_5": [
+                "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                "SOP-OPS-002-S1-C001-5745da5717f69885",
+                "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                "SOP-OPS-002-S3-C001-9610553f92259c96"
+            ],
+            "bm25_top_5": [
+                "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                "SOP-QUA-001-S2-C001-d3121581358744f3",
+                "SOP-INB-001-S1-C001-7f66a7d404171860"
+            ],
+            "hybrid_top_5": [
+                {
+                    "chunk_id": "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                    "citation": "[SOP-QUA-001 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 1,
+                    "bm25_rank": 1,
+                    "rrf_score": 0.03278688524590164
+                },
+                {
+                    "chunk_id": "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                    "citation": "[SOP-OPS-002 v1.0, Section 2: Responsibilities]",
+                    "dense_rank": 3,
+                    "bm25_rank": 3,
+                    "rrf_score": 0.031746031746031744
+                },
+                {
+                    "chunk_id": "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                    "citation": "[SOP-OUT-002 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 7,
+                    "bm25_rank": 2,
+                    "rrf_score": 0.031054405392392875
+                },
+                {
+                    "chunk_id": "SOP-QUA-001-S2-C001-d3121581358744f3",
+                    "citation": "[SOP-QUA-001 v1.0, Section 2: Responsibilities]",
+                    "dense_rank": 6,
+                    "bm25_rank": 4,
+                    "rrf_score": 0.030776515151515152
+                },
+                {
+                    "chunk_id": "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                    "citation": "[SOP-QUA-001 v1.0, Section 1: Purpose and Scope]",
+                    "dense_rank": 4,
+                    "bm25_rank": 11,
+                    "rrf_score": 0.029709507042253523
+                }
+            ],
+            "latency_ms": 19.23699991311878
+        },
+        {
+            "query": "What should I do when a customer order is at risk of delay?",
+            "dense_top_5": [
+                "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                "SOP-OPS-001-S1-C001-de6e68cb479da915"
+            ],
+            "bm25_top_5": [
+                "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+            ],
+            "hybrid_top_5": [
+                {
+                    "chunk_id": "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                    "citation": "[SOP-OPS-001 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 1,
+                    "bm25_rank": 2,
+                    "rrf_score": 0.03252247488101534
+                },
+                {
+                    "chunk_id": "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                    "citation": "[SOP-OPS-001 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 3,
+                    "bm25_rank": 1,
+                    "rrf_score": 0.032266458495966696
+                },
+                {
+                    "chunk_id": "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                    "citation": "[SOP-OPS-001 v1.0, Section 5: Required Records]",
+                    "dense_rank": 4,
+                    "bm25_rank": 3,
+                    "rrf_score": 0.03149801587301587
+                },
+                {
+                    "chunk_id": "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                    "citation": "[SOP-OUT-001 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 6,
+                    "bm25_rank": 4,
+                    "rrf_score": 0.030776515151515152
+                },
+                {
+                    "chunk_id": "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                    "citation": "[SOP-OPS-001 v1.0, Section 2: Responsibilities]",
+                    "dense_rank": 2,
+                    "bm25_rank": 9,
+                    "rrf_score": 0.030621785881252923
+                }
+            ],
+            "latency_ms": 29.638999956659973
+        },
+        {
+            "query": "How should accepted and rejected delivery quantities be recorded?",
+            "dense_top_5": [
+                "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                "SOP-INB-002-S3-C001-841ad91f0eb8c4c2"
+            ],
+            "bm25_top_5": [
+                "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                "SOP-OUT-004-S4-C001-417f40fbf63a1967"
+            ],
+            "hybrid_top_5": [
+                {
+                    "chunk_id": "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                    "citation": "[SOP-OUT-004 v1.0, Section 5: Required Records]",
+                    "dense_rank": 1,
+                    "bm25_rank": 1,
+                    "rrf_score": 0.03278688524590164
+                },
+                {
+                    "chunk_id": "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                    "citation": "[SOP-OUT-004 v1.0, Section 2: Responsibilities]",
+                    "dense_rank": 3,
+                    "bm25_rank": 2,
+                    "rrf_score": 0.03200204813108039
+                },
+                {
+                    "chunk_id": "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                    "citation": "[SOP-OUT-004 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 2,
+                    "bm25_rank": 3,
+                    "rrf_score": 0.03200204813108039
+                },
+                {
+                    "chunk_id": "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                    "citation": "[SOP-OUT-004 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 4,
+                    "bm25_rank": 5,
+                    "rrf_score": 0.031009615384615385
+                },
+                {
+                    "chunk_id": "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                    "citation": "[SOP-OUT-001 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 10,
+                    "bm25_rank": 4,
+                    "rrf_score": 0.029910714285714284
+                }
+            ],
+            "latency_ms": 23.925299989059567
+        },
+        {
+            "query": "SOP-INV-002",
+            "dense_top_5": [
+                "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                "SOP-OUT-002-S1-C001-14d3bb1a11dc2275"
+            ],
+            "bm25_top_5": [
+                "SOP-INV-002-S1-C001-0b6457921c414af9",
+                "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+            ],
+            "hybrid_top_5": [
+                {
+                    "chunk_id": "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                    "citation": "[SOP-INV-002 v1.0, Section 2: Responsibilities]",
+                    "dense_rank": 1,
+                    "bm25_rank": 2,
+                    "rrf_score": 0.03252247488101534
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                    "citation": "[SOP-INV-002 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 4,
+                    "bm25_rank": 4,
+                    "rrf_score": 0.03125
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                    "citation": "[SOP-INV-002 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 6,
+                    "bm25_rank": 5,
+                    "rrf_score": 0.030536130536130537
+                },
+                {
+                    "chunk_id": "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                    "citation": "[SOP-INV-003 v1.0, Section 2: Responsibilities]",
+                    "dense_rank": 7,
+                    "bm25_rank": 10,
+                    "rrf_score": 0.029211087420042643
+                },
+                {
+                    "chunk_id": "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                    "citation": "[SOP-INV-001 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 8,
+                    "bm25_rank": 12,
+                    "rrf_score": 0.028594771241830064
+                }
+            ],
+            "latency_ms": 27.952900039963424
+        },
+        {
+            "query": "ASN goods receipt verification",
+            "dense_top_5": [
+                "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                "SOP-INB-002-S2-C001-861668de63ebb34b",
+                "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+            ],
+            "bm25_top_5": [
+                "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                "SOP-INB-002-S2-C001-861668de63ebb34b",
+                "SOP-INB-002-S3-C001-841ad91f0eb8c4c2"
+            ],
+            "hybrid_top_5": [
+                {
+                    "chunk_id": "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                    "citation": "[SOP-INB-002 v1.0, Section 1: Purpose and Scope]",
+                    "dense_rank": 1,
+                    "bm25_rank": 2,
+                    "rrf_score": 0.03252247488101534
+                },
+                {
+                    "chunk_id": "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                    "citation": "[SOP-INB-002 v1.0, Section 5: Required Records]",
+                    "dense_rank": 3,
+                    "bm25_rank": 1,
+                    "rrf_score": 0.032266458495966696
+                },
+                {
+                    "chunk_id": "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                    "citation": "[SOP-INB-002 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 2,
+                    "bm25_rank": 5,
+                    "rrf_score": 0.0315136476426799
+                },
+                {
+                    "chunk_id": "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                    "citation": "[SOP-INB-002 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 5,
+                    "bm25_rank": 3,
+                    "rrf_score": 0.03125763125763126
+                },
+                {
+                    "chunk_id": "SOP-INB-002-S2-C001-861668de63ebb34b",
+                    "citation": "[SOP-INB-002 v1.0, Section 2: Responsibilities]",
+                    "dense_rank": 4,
+                    "bm25_rank": 4,
+                    "rrf_score": 0.03125
+                }
+            ],
+            "latency_ms": 31.09300008509308
+        },
+        {
+            "query": "What should I do if the physical quantity does not match the system balance?",
+            "dense_top_5": [
+                "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                "SOP-INV-001-S3-C001-38cc8db3acc53e71"
+            ],
+            "bm25_top_5": [
+                "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                "SOP-INV-002-S1-C001-0b6457921c414af9",
+                "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+            ],
+            "hybrid_top_5": [
+                {
+                    "chunk_id": "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                    "citation": "[SOP-INV-003 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 1,
+                    "bm25_rank": 6,
+                    "rrf_score": 0.031544957774465976
+                },
+                {
+                    "chunk_id": "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                    "citation": "[SOP-INV-001 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 5,
+                    "bm25_rank": 4,
+                    "rrf_score": 0.031009615384615385
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S1-C001-0b6457921c414af9",
+                    "citation": "[SOP-INV-002 v1.0, Section 1: Purpose and Scope]",
+                    "dense_rank": 9,
+                    "bm25_rank": 2,
+                    "rrf_score": 0.030621785881252923
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                    "citation": "[SOP-INV-002 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 8,
+                    "bm25_rank": 3,
+                    "rrf_score": 0.03057889822595705
+                },
+                {
+                    "chunk_id": "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                    "citation": "[SOP-INV-003 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 6,
+                    "bm25_rank": 7,
+                    "rrf_score": 0.03007688828584351
+                }
+            ],
+            "latency_ms": 38.538599968887866
+        },
+        {
+            "query": "How can I find materials that are not already committed to other orders?",
+            "dense_top_5": [
+                "SOP-OPS-002-S3-C001-9610553f92259c96",
+                "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                "SOP-INB-001-S3-C001-774da420d53c77b1",
+                "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+            ],
+            "bm25_top_5": [
+                "SOP-INB-001-S3-C001-774da420d53c77b1",
+                "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                "SOP-QUA-002-S3-C001-996b582331484ccf"
+            ],
+            "hybrid_top_5": [
+                {
+                    "chunk_id": "SOP-INB-001-S3-C001-774da420d53c77b1",
+                    "citation": "[SOP-INB-001 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 4,
+                    "bm25_rank": 1,
+                    "rrf_score": 0.032018442622950824
+                },
+                {
+                    "chunk_id": "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                    "citation": "[SOP-QUA-001 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 7,
+                    "bm25_rank": 2,
+                    "rrf_score": 0.031054405392392875
+                },
+                {
+                    "chunk_id": "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                    "citation": "[SOP-OPS-002 v1.0, Section 2: Responsibilities]",
+                    "dense_rank": 2,
+                    "bm25_rank": 9,
+                    "rrf_score": 0.030621785881252923
+                },
+                {
+                    "chunk_id": "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                    "citation": "[SOP-OPS-002 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_rank": 5,
+                    "bm25_rank": 7,
+                    "rrf_score": 0.030309988518943745
+                },
+                {
+                    "chunk_id": "SOP-QUA-002-S3-C001-996b582331484ccf",
+                    "citation": "[SOP-QUA-002 v1.0, Section 3: Operational Procedure]",
+                    "dense_rank": 12,
+                    "bm25_rank": 5,
+                    "rrf_score": 0.029273504273504274
+                }
+            ],
+            "latency_ms": 53.02860005758703
+        }
+    ],
+    "total_queries": 8,
+    "mean_latency_ms": 30.611349997343495,
+    "median_latency_ms": 28.7959499983117,
+    "maximum_latency_ms": 53.02860005758703,
+    "validation_passed": true,
+    "total_runtime_seconds": 1.782571000047028
+}

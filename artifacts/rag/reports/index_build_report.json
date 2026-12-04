@@ -1,0 +1,158 @@
+{
+    "documents": 15,
+    "chunks": 75,
+    "embedding_shape": [
+        75,
+        384
+    ],
+    "embedding_memory_bytes": 115200,
+    "model_load_seconds": 1.5783670999808237,
+    "embedding_seconds": 1.6870659000705928,
+    "index_build_seconds": 0.05507239990402013,
+    "index_manifest": {
+        "index_version": "1.0",
+        "index_type": "IndexFlatIP",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_dimension": 384,
+        "normalized_embeddings": true,
+        "chunk_size": 900,
+        "chunk_overlap": 120,
+        "total_chunks": 75,
+        "total_vectors": 75,
+        "corpus_sha256": "8f2c50a1d999df4fbbbfa12e381a22783a5b3fd567decaa11a2b02ed1e1cdfcc",
+        "vectors_sha256": "db2d7cc4c99f8ef3c5f3bd2f7679c3e232dcec332eba0db1676e14e9b615dc2f",
+        "chunks_sha256": "8f2c50a1d999df4fbbbfa12e381a22783a5b3fd567decaa11a2b02ed1e1cdfcc"
+    },
+    "search_verification": [
+        {
+            "query": "How do I investigate a stock discrepancy?",
+            "persistence_match": true,
+            "top_results": [
+                {
+                    "chunk_id": "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                    "citation": "[SOP-INV-002 v1.0, Section 3: Operational Procedure]",
+                    "dense_score": 0.6418414115905762
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S1-C001-0b6457921c414af9",
+                    "citation": "[SOP-INV-002 v1.0, Section 1: Purpose and Scope]",
+                    "dense_score": 0.6373625993728638
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                    "citation": "[SOP-INV-002 v1.0, Section 5: Required Records]",
+                    "dense_score": 0.6165392398834229
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                    "citation": "[SOP-INV-002 v1.0, Section 2: Responsibilities]",
+                    "dense_score": 0.5819587111473083
+                },
+                {
+                    "chunk_id": "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                    "citation": "[SOP-INV-002 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_score": 0.5492857694625854
+                }
+            ],
+            "verification_latency_ms": 21.86550002079457
+        },
+        {
+            "query": "Can quality held materials be allocated?",
+            "persistence_match": true,
+            "top_results": [
+                {
+                    "chunk_id": "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                    "citation": "[SOP-QUA-001 v1.0, Section 3: Operational Procedure]",
+                    "dense_score": 0.5649837255477905
+                },
+                {
+                    "chunk_id": "SOP-OPS-002-S1-C001-5745da5717f69885",
+                    "citation": "[SOP-OPS-002 v1.0, Section 1: Purpose and Scope]",
+                    "dense_score": 0.492289274930954
+                },
+                {
+                    "chunk_id": "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                    "citation": "[SOP-OPS-002 v1.0, Section 2: Responsibilities]",
+                    "dense_score": 0.47516068816185
+                },
+                {
+                    "chunk_id": "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                    "citation": "[SOP-QUA-001 v1.0, Section 1: Purpose and Scope]",
+                    "dense_score": 0.44910728931427
+                },
+                {
+                    "chunk_id": "SOP-OPS-002-S3-C001-9610553f92259c96",
+                    "citation": "[SOP-OPS-002 v1.0, Section 3: Operational Procedure]",
+                    "dense_score": 0.447265625
+                }
+            ],
+            "verification_latency_ms": 33.67339994292706
+        },
+        {
+            "query": "What should I do when a customer order is at risk of delay?",
+            "persistence_match": true,
+            "top_results": [
+                {
+                    "chunk_id": "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                    "citation": "[SOP-OPS-001 v1.0, Section 3: Operational Procedure]",
+                    "dense_score": 0.5724553465843201
+                },
+                {
+                    "chunk_id": "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                    "citation": "[SOP-OPS-001 v1.0, Section 2: Responsibilities]",
+                    "dense_score": 0.4790463149547577
+                },
+                {
+                    "chunk_id": "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                    "citation": "[SOP-OPS-001 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_score": 0.46448683738708496
+                },
+                {
+                    "chunk_id": "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                    "citation": "[SOP-OPS-001 v1.0, Section 5: Required Records]",
+                    "dense_score": 0.44244372844696045
+                },
+                {
+                    "chunk_id": "SOP-OPS-001-S1-C001-de6e68cb479da915",
+                    "citation": "[SOP-OPS-001 v1.0, Section 1: Purpose and Scope]",
+                    "dense_score": 0.4140213131904602
+                }
+            ],
+            "verification_latency_ms": 46.94749996997416
+        },
+        {
+            "query": "How should accepted and rejected delivery quantities be recorded?",
+            "persistence_match": true,
+            "top_results": [
+                {
+                    "chunk_id": "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                    "citation": "[SOP-OUT-004 v1.0, Section 5: Required Records]",
+                    "dense_score": 0.556083619594574
+                },
+                {
+                    "chunk_id": "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                    "citation": "[SOP-OUT-004 v1.0, Section 3: Operational Procedure]",
+                    "dense_score": 0.5532082319259644
+                },
+                {
+                    "chunk_id": "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                    "citation": "[SOP-OUT-004 v1.0, Section 2: Responsibilities]",
+                    "dense_score": 0.5472766160964966
+                },
+                {
+                    "chunk_id": "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                    "citation": "[SOP-OUT-004 v1.0, Section 4: Exception Handling and Escalation]",
+                    "dense_score": 0.5184422731399536
+                },
+                {
+                    "chunk_id": "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                    "citation": "[SOP-INB-002 v1.0, Section 3: Operational Procedure]",
+                    "dense_score": 0.48223328590393066
+                }
+            ],
+            "verification_latency_ms": 30.42329999152571
+        }
+    ],
+    "metadata_filtering_passed": true,
+    "total_runtime_seconds": 3.660891899955459
+}

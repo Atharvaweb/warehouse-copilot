@@ -1,0 +1,26 @@
+{
+    "documents": 15,
+    "sections": 75,
+    "chunk_profile": {
+        "total_chunks": 75,
+        "unique_documents": 15,
+        "minimum_characters": 84,
+        "maximum_characters": 794,
+        "mean_characters": 261.97,
+        "short_chunks": 0,
+        "oversized_chunks": 0
+    },
+    "validation": {
+        "documents_loaded": true,
+        "all_sections_represented": true,
+        "unique_chunk_ids": true,
+        "maximum_chunk_size": true,
+        "no_empty_chunks": true,
+        "deterministic_chunks": true,
+        "source_traceability": true,
+        "synthetic_only": true,
+        "citation_available": true,
+        "source_text_preserved": true
+    },
+    "runtime_seconds": 0.0385
+}

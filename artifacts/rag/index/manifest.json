@@ -1,0 +1,14 @@
+{
+    "index_version": "1.0",
+    "index_type": "IndexFlatIP",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "normalized_embeddings": true,
+    "chunk_size": 900,
+    "chunk_overlap": 120,
+    "total_chunks": 75,
+    "total_vectors": 75,
+    "corpus_sha256": "8f2c50a1d999df4fbbbfa12e381a22783a5b3fd567decaa11a2b02ed1e1cdfcc",
+    "vectors_sha256": "db2d7cc4c99f8ef3c5f3bd2f7679c3e232dcec332eba0db1676e14e9b615dc2f",
+    "chunks_sha256": "8f2c50a1d999df4fbbbfa12e381a22783a5b3fd567decaa11a2b02ed1e1cdfcc"
+}

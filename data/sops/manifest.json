@@ -1,0 +1,137 @@
+[
+  {
+    "document_id": "SOP-INB-001",
+    "title": "Inbound Material Receiving",
+    "version": "1.0",
+    "filename": "SOP-INB-001.md",
+    "sha256": "383c6bbd1105fa8228bac8a216d8889934b314b6ab69e1292f46b8d35ec49fbc",
+    "characters": 2136,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-INB-002",
+    "title": "ASN and Goods Receipt Verification",
+    "version": "1.0",
+    "filename": "SOP-INB-002.md",
+    "sha256": "bacbde1ba35fc474006de22bffda49c73c8f615ae18116672098d89347b7b7fe",
+    "characters": 1989,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-QUA-001",
+    "title": "Material Inspection and Quality Hold",
+    "version": "1.0",
+    "filename": "SOP-QUA-001.md",
+    "sha256": "9fc9a2ee6cdf169da9b92fe27feee7a471b1a74a78d7694d40de76da9045e9f9",
+    "characters": 1966,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-QUA-002",
+    "title": "Non-Conformance Management",
+    "version": "1.0",
+    "filename": "SOP-QUA-002.md",
+    "sha256": "cf7c0ee9f31e6e056939fb3b4de7fdbd783a4838ac5e1aea89b0a6a02b169290",
+    "characters": 1875,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-STO-001",
+    "title": "Material Putaway and Storage",
+    "version": "1.0",
+    "filename": "SOP-STO-001.md",
+    "sha256": "6f5fced4b4473aab4b8ad598827224da939ea682d7b95f0dd6774d8e152d03d5",
+    "characters": 1843,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-STO-002",
+    "title": "Cable Tray and Steel Component Handling",
+    "version": "1.0",
+    "filename": "SOP-STO-002.md",
+    "sha256": "3266a635f568cac85a83ea3a73545a6c4f66dad9b0b38c3d5cf03c8c3322f568",
+    "characters": 1974,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-INV-001",
+    "title": "Cycle Counting",
+    "version": "1.0",
+    "filename": "SOP-INV-001.md",
+    "sha256": "90566dbc3ebb0f0433c47331f4f24124846ec1281587ac29dba18de328ce347c",
+    "characters": 1848,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-INV-002",
+    "title": "Stock Discrepancy Investigation",
+    "version": "1.0",
+    "filename": "SOP-INV-002.md",
+    "sha256": "f9e687702cce6c1ea11b4265bd3bbb87fcdc109e575331acd501e0c9d4dddb5c",
+    "characters": 2199,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-INV-003",
+    "title": "Inventory Adjustment and Approval",
+    "version": "1.0",
+    "filename": "SOP-INV-003.md",
+    "sha256": "7bd20edaf676ec0226fbf386a6109e99bcda184361da6a980eac9626a0b0b6c4",
+    "characters": 1982,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-OUT-001",
+    "title": "Customer Call-Off Processing",
+    "version": "1.0",
+    "filename": "SOP-OUT-001.md",
+    "sha256": "e54dba1ea511be85ffe253f08d4f0423e1066f4542e52b583a7b5abe5f4f5708",
+    "characters": 1948,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-OUT-002",
+    "title": "Material Reservation and Allocation",
+    "version": "1.0",
+    "filename": "SOP-OUT-002.md",
+    "sha256": "69f98bfe21ea0d9020739435fedb0e6302514a6e1771d78e14f5c79514e9c8b2",
+    "characters": 1977,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-OUT-003",
+    "title": "Picking and Dispatch",
+    "version": "1.0",
+    "filename": "SOP-OUT-003.md",
+    "sha256": "4e8f5632f41016780b590908144a3e3a8c2890ff9965773bae304ba2d659aa31",
+    "characters": 1940,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-OUT-004",
+    "title": "Delivery Confirmation",
+    "version": "1.0",
+    "filename": "SOP-OUT-004.md",
+    "sha256": "90732f3bfc649b2c8d1553af3cdeb515c0f30ffd0585d980d5bd0746a789c70b",
+    "characters": 1962,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-OPS-001",
+    "title": "Order Delay Escalation",
+    "version": "1.0",
+    "filename": "SOP-OPS-001.md",
+    "sha256": "330fc9b836faae7b0688e0d428c58ffdc1d5813b308939311ebf8270ce76d8e8",
+    "characters": 2309,
+    "synthetic": true
+  },
+  {
+    "document_id": "SOP-OPS-002",
+    "title": "Material Shortage Management",
+    "version": "1.0",
+    "filename": "SOP-OPS-002.md",
+    "sha256": "2285701349039e42b77265275534fc3b5851ef2f90d211ae710fc69c3f5d0420",
+    "characters": 2088,
+    "synthetic": true
+  }
+]
