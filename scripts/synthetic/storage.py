@@ -488,7 +488,168 @@ class StorageAllocator:
         )
 
         return code
+        # ----------------------------------------------
+    # Resize an existing storage allocation
+    # ----------------------------------------------
 
+    def resize_allocation(
+        self,
+        lpn: str,
+        new_demand: StorageDemand,
+        dry_run: bool = False,
+    ) -> AllocationResult:
+
+        if lpn not in self.allocations:
+
+            raise KeyError(
+                f"Handling unit not allocated: {lpn}"
+            )
+
+        code, old_demand = self.allocations[lpn]
+
+        location = self.locations[code]
+
+        occupied = self.occupancy[code]
+
+        # Preserve physical and operational identity.
+
+        for field in (
+            "lpn",
+            "warehouse_code",
+            "category",
+            "unit_type",
+            "stock_status",
+            "storage_slots",
+        ):
+
+            if getattr(old_demand, field) != getattr(
+                new_demand, field
+            ):
+
+                raise ValueError(
+                    f"Allocation identity mismatch: {field}"
+                )
+
+        # Validate the replacement demand.
+
+        for value in (
+            new_demand.quantity,
+            new_demand.gross_weight_kg,
+            new_demand.volume_m3,
+        ):
+
+            if not value.is_finite() or value <= ZERO:
+
+                raise ValueError(
+                    "Invalid resized storage demand"
+                )
+
+        # Calculate net occupancy rather than
+        # adding the new demand to existing usage.
+
+        new_weight = (
+            occupied.used_weight_kg
+            - old_demand.gross_weight_kg
+            + new_demand.gross_weight_kg
+        )
+
+        new_volume = (
+            occupied.used_volume_m3
+            - old_demand.volume_m3
+            + new_demand.volume_m3
+        )
+
+        new_slots = (
+            occupied.used_slots
+            - old_demand.storage_slots
+            + new_demand.storage_slots
+        )
+
+        if min(
+            new_weight,
+            new_volume,
+            new_slots,
+        ) < 0:
+
+            raise RuntimeError(
+                "Invalid existing storage occupancy"
+            )
+
+        maximum_weight = location["max_weight_kg"]
+
+        maximum_volume = location["max_volume_m3"]
+
+        maximum_slots = location["max_pallets"]
+
+        if (
+            maximum_weight is None
+            or maximum_volume is None
+            or maximum_slots is None
+        ):
+
+            return AllocationResult(
+                success=False,
+                lpn=lpn,
+                location_code=code,
+                reason="MISSING_CAPACITY_DATA",
+            )
+
+        # Prevent increases in incompatible
+        # or blocked storage locations.
+
+        increasing_capacity = (
+            new_weight > occupied.used_weight_kg
+            or new_volume > occupied.used_volume_m3
+            or new_slots > occupied.used_slots
+        )
+
+        if increasing_capacity and not self.is_compatible(
+            location,
+            new_demand,
+        ):
+
+            return AllocationResult(
+                success=False,
+                lpn=lpn,
+                location_code=code,
+                reason="NO_COMPATIBLE_LOCATION",
+            )
+
+        if (
+            new_weight > maximum_weight
+            or new_volume > maximum_volume
+            or new_slots > maximum_slots
+        ):
+
+            return AllocationResult(
+                success=False,
+                lpn=lpn,
+                location_code=code,
+                reason="INSUFFICIENT_STORAGE_CAPACITY",
+            )
+
+        # Dry-run mode validates feasibility
+        # without modifying operational state.
+
+        if not dry_run:
+
+            occupied.used_weight_kg = new_weight
+
+            occupied.used_volume_m3 = new_volume
+
+            occupied.used_slots = new_slots
+
+            self.allocations[lpn] = (
+                code,
+                new_demand,
+            )
+
+        return AllocationResult(
+            success=True,
+            lpn=lpn,
+            location_code=code,
+            reason=None,
+        )
     # ----------------------------------------------
     # Validate all location occupancy
     # ----------------------------------------------

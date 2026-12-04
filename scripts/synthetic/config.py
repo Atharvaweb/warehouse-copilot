@@ -68,7 +68,6 @@ class SimulationConfig:
             "customers",
             "workers",
             "purchase_orders",
-            "call_offs",
             "history_days",
             "batch_size",
         )
@@ -78,6 +77,11 @@ class SimulationConfig:
                 raise ValueError(
                     f"{field} must be positive"
                 )
+
+        if self.call_offs < 0:
+            raise ValueError(
+                "call_offs cannot be negative"
+            )
 
         probability_fields = (
             "supplier_delay_probability",

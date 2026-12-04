@@ -1,9 +1,31 @@
 from collections import Counter, defaultdict
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timedelta
 from decimal import Decimal
 
 from scripts.synthetic.config import SimulationConfig
+
+from scripts.synthetic.outbound_coordinator import (
+    OutboundCoordinator,
+)
+
+from scripts.synthetic.count_coordinator import (
+    CycleCountCoordinator,
+)
+
+from scripts.synthetic.putaway import (
+    PutawayResult,
+    execute_putaway,
+)
+
+from scripts.synthetic.quality import (
+    plan_quality_segregation,
+)
+
+from scripts.synthetic.repacking import (
+    RepackingResult,
+    execute_quality_repacking,
+)
 
 from scripts.synthetic.events import (
     EventScheduler,
@@ -76,6 +98,8 @@ class WarehouseSimulation:
         inbound_data: dict,
         batch_result: BatchGenerationResult,
         handling_result: HandlingUnitGenerationResult,
+        enable_cycle_counts: bool = False,
+        outbound_demand: dict | None = None,
     ):
 
         self.config = config
@@ -178,6 +202,42 @@ class WarehouseSimulation:
 
         self.receipt_positions = defaultdict(list)
 
+        self.repacking_results: dict[
+            tuple[str, int],
+            RepackingResult,
+        ] = {}
+
+                # Put-away operational state
+
+        self.putaway_results: dict[
+            str, PutawayResult
+        ] = {}
+
+        self.putaway_backlog: dict[
+            str, dict
+        ] = {}
+
+        self.scheduled_putaway_lpns = set()
+
+        self.deferred_putaway_lpns = set()
+
+        self.putaway_allocations = {}
+
+        self.pending_retry_lpns = set()
+
+        self.putaway_attempt_history = defaultdict(list)
+
+        self.putaway_retry_delay = timedelta(minutes=15)
+        # Deterministic processing delays
+
+        self.accepted_putaway_delay = (
+            timedelta(minutes=30)
+        )
+
+        self.restricted_putaway_delay = (
+            timedelta(minutes=15)
+        )
+        
         self.metrics = Counter()
 
         self.started = False
@@ -201,6 +261,38 @@ class WarehouseSimulation:
             self.handle_receipt_posting,
         )
 
+        self.scheduler.register_handler(
+            "PUTAWAY",
+            self.handle_putaway,
+        )
+
+        self.scheduler.register_handler(
+            "RETRY_PUTAWAY",
+            self.handle_putaway,
+        )
+
+        self.enable_cycle_counts = enable_cycle_counts
+
+        self.cycle_count_coordinator = (
+
+            CycleCountCoordinator(self)
+
+            if enable_cycle_counts
+
+            else None
+        )
+
+        self.outbound_coordinator = (
+
+            OutboundCoordinator(
+                self,
+                outbound_demand,
+            )
+
+            if outbound_demand is not None
+
+            else None
+        )
     # ----------------------------------------------
     # Physical goods receipt processing
     # ----------------------------------------------
@@ -492,7 +584,107 @@ class WarehouseSimulation:
             raise ValueError(
                 "Inspector warehouse mismatch"
             )
+        # ------------------------------------------
+        # Generate physical quality segregation plan
+        # ------------------------------------------
 
+        original_allocations = (
+            self.handling_result
+            .receipt_line_allocations[
+                receipt_key
+            ]
+        )
+
+        segregation_plan = (
+            plan_quality_segregation(
+
+                handling_allocations=(
+                    original_allocations
+                ),
+
+                accepted_quantity=accepted,
+
+                held_quantity=held,
+
+                rejected_quantity=rejected,
+            )
+        )
+
+        # Resolve original inventory positions
+        # belonging to this receipt line.
+
+        source_positions = {
+
+            position.lpn: position
+
+            for position in self.receipt_positions[
+                receipt_key
+            ]
+        }
+
+        # ------------------------------------------
+        # Execute physical repacking
+        # ------------------------------------------
+
+        repacking_result = (
+            execute_quality_repacking(
+
+                ledger=self.ledger,
+
+                plan=segregation_plan,
+
+                handling_units=self.handling_units,
+
+                source_positions=source_positions,
+
+                items=self.items,
+
+                receipt_line_key=receipt_key,
+
+                worker_code=inspector,
+
+                performed_at=event.scheduled_at,
+            )
+        )
+
+        self.repacking_results[
+            receipt_key
+        ] = repacking_result
+
+        # ------------------------------------------
+        # Record operational metrics
+        # ------------------------------------------
+
+        self.metrics[
+            "segregated_receipt_lines"
+        ] += 1
+
+        self.metrics[
+            "new_repacked_handling_units"
+        ] += len(
+            repacking_result.new_handling_units
+        )
+
+        self.metrics[
+            "repack_movements"
+        ] += len(
+            repacking_result.movement_references
+        )
+
+        if repacking_result.new_handling_units:
+
+            self.metrics[
+                "receipt_lines_requiring_repack"
+            ] += 1
+
+        for allocation in (
+            repacking_result.allocations
+        ):
+
+            self.metrics[
+                f"hu_disposition_"
+                f"{allocation.disposition.lower()}"
+            ] += 1
         # Apply quality outcomes only when the
         # historical inspection event occurs.
 
@@ -522,10 +714,25 @@ class WarehouseSimulation:
             f"inspection_{inspection_status.lower()}"
         ] += 1
 
-        # Physical inventory remains at receiving
-        # under QUALITY_HOLD until subsequent
-        # segregation and put-away events.
+            # ------------------------------------------
+        # Schedule restricted material segregation
+        # after the completed inspection.
+        # ------------------------------------------
 
+        for allocation in repacking_result.allocations:
+
+            if allocation.disposition != "ACCEPTED":
+
+                self.schedule_handling_unit_putaway(
+
+                    receipt_key=receipt_key,
+
+                    allocation=allocation,
+
+                    scheduler=scheduler,
+
+                    eligible_at=event.scheduled_at,
+                )
     # ----------------------------------------------
     # Administrative receipt posting
     # ----------------------------------------------
@@ -600,9 +807,475 @@ class WarehouseSimulation:
 
         self.metrics["posted_receipts"] += 1
 
-        # Posting alone does not make stock
-        # available. Put-away is still required.
+                # ------------------------------------------
+        # Schedule accepted handling units only
+        # after administrative posting.
+        # ------------------------------------------
 
+        for line in self.lines_by_receipt[grn_number]:
+
+            receipt_key = (
+
+                grn_number,
+
+                line["line_number"],
+            )
+
+            repacking_result = (
+                self.repacking_results.get(
+                    receipt_key
+                )
+            )
+
+            if repacking_result is None:
+
+                continue
+
+            for allocation in (
+                repacking_result.allocations
+            ):
+
+                if allocation.disposition == "ACCEPTED":
+
+                    self.schedule_handling_unit_putaway(
+
+                        receipt_key=receipt_key,
+
+                        allocation=allocation,
+
+                        scheduler=scheduler,
+
+                        eligible_at=event.scheduled_at,
+                    )
+        # ----------------------------------------------
+    # Schedule an individual handling unit
+    # for physical put-away
+    # ----------------------------------------------
+
+    def schedule_handling_unit_putaway(
+        self,
+        receipt_key: tuple[str, int],
+        allocation,
+        scheduler: EventScheduler,
+        eligible_at: datetime,
+    ) -> None:
+
+        lpn = allocation.lpn
+
+        if lpn in self.scheduled_putaway_lpns:
+
+            return
+
+        if lpn in self.deferred_putaway_lpns:
+
+            return
+
+        if lpn in self.putaway_results:
+
+            return
+
+        state = self.runtime_lines[
+            receipt_key
+        ]
+
+        if not state.inspection_completed:
+
+            raise ValueError(
+                "Cannot schedule uninspected stock"
+            )
+
+        # Accepted stock must wait for posting.
+
+        if allocation.disposition == "ACCEPTED":
+
+            if state.posted_at is None:
+
+                return
+
+            if state.posted_at > eligible_at:
+
+                raise ValueError(
+                    "Future posting state encountered"
+                )
+
+            delay = self.accepted_putaway_delay
+
+        else:
+
+            # Held and rejected materials can
+            # be segregated before posting.
+
+            delay = self.restricted_putaway_delay
+
+        scheduled_at = eligible_at + delay
+
+        self.putaway_allocations[lpn] = (
+            receipt_key,
+            allocation,
+        )
+
+        event = scheduler.schedule(
+
+            event_type="PUTAWAY",
+
+            scheduled_at=scheduled_at,
+
+            payload={
+                "lpn": lpn,
+            },
+        )
+
+        if event is None:
+
+            self.deferred_putaway_lpns.add(lpn)
+
+            self.metrics[
+                "putaway_beyond_cutoff"
+            ] += 1
+
+            return
+
+        self.scheduled_putaway_lpns.add(lpn)
+
+        self.metrics[
+            "putaway_events_scheduled"
+        ] += 1
+
+    # ----------------------------------------------
+    # Execute capacity-aware put-away event
+    # ----------------------------------------------
+
+    def handle_putaway(
+        self,
+        event: OperationalEvent,
+        scheduler: EventScheduler,
+    ) -> None:
+
+        lpn = event.payload["lpn"]
+
+        previous_result = self.putaway_results.get(lpn)
+
+        if event.event_type == "RETRY_PUTAWAY":
+
+            if lpn not in self.pending_retry_lpns:
+
+                raise ValueError(
+                    f"Unscheduled put-away retry: {lpn}"
+                )
+
+            self.pending_retry_lpns.remove(lpn)
+
+            if lpn not in self.putaway_backlog:
+
+                raise ValueError(
+                    f"Handling unit is not in backlog: {lpn}"
+                )
+
+            if previous_result is None or previous_result.success:
+
+                raise ValueError(
+                    "Retry requires a failed previous attempt"
+                )
+
+            self.metrics["putaway_retries"] += 1
+
+        elif previous_result is not None:
+
+            raise ValueError(
+                f"Duplicate initial put-away event: {lpn}"
+            )
+
+        receipt_key, allocation = (
+            self.putaway_allocations[lpn]
+        )
+
+        state = self.runtime_lines[
+            receipt_key
+        ]
+
+        if not state.inspection_completed:
+
+            raise ValueError(
+                "Put-away before inspection"
+            )
+
+        if state.inspected_at > event.scheduled_at:
+
+            raise ValueError(
+                "Put-away chronology violation"
+            )
+
+        receipt = self.receipts[
+            receipt_key[0]
+        ]
+
+        receipt_line = self.receipt_lines[
+            receipt_key
+        ]
+
+        item = self.items[
+            allocation.inventory_key.sku
+        ]
+
+        handling_unit = self.handling_units[lpn]
+
+        receiving_location = self.locations[
+            allocation.inventory_key.location_code
+        ]
+
+        warehouse_code = receiving_location[
+            "warehouse_code"
+        ]
+
+        # Resolve material batch metadata.
+
+        batch_number = (
+            allocation.inventory_key.batch_number
+        )
+
+        batch = (
+            self.batches[batch_number]
+
+            if batch_number is not None
+
+            else None
+        )
+
+        # Initially reuse the receiving worker
+        # for put-away operations.
+
+        worker_code = receipt[
+            "received_by_worker_code"
+        ]
+
+        worker = self.workers[worker_code]
+
+        if worker["warehouse_code"] != warehouse_code:
+
+            raise ValueError(
+                "Put-away worker warehouse mismatch"
+            )
+
+        # ------------------------------------------
+        # Execute physical storage allocation
+        # ------------------------------------------
+
+        result = execute_putaway(
+
+            ledger=self.ledger,
+
+            allocator=self.storage_allocator,
+
+            allocation=allocation,
+
+            handling_unit=handling_unit,
+
+            item=item,
+
+            warehouse_code=warehouse_code,
+
+            receipt_line_key=receipt_key,
+
+            receipt_line=receipt_line,
+
+            batch=batch,
+
+            posted_at=state.posted_at,
+
+            worker_code=worker_code,
+
+            performed_at=event.scheduled_at,
+        )
+
+        self.putaway_results[lpn] = result
+
+        self.putaway_attempt_history[lpn].append(result)
+
+        self.metrics[
+            "putaway_attempts"
+        ] += 1
+
+        # ------------------------------------------
+        # Record successful storage operations
+        # ------------------------------------------
+
+        if result.success:
+
+            self.metrics[
+                "putaway_successful"
+            ] += 1
+
+            self.metrics[
+                f"putaway_status_"
+                f"{result.final_stock_status.lower()}"
+            ] += 1
+
+            self.putaway_backlog.pop(
+                lpn,
+                None,
+            )
+
+        # ------------------------------------------
+        # Preserve unsuccessful allocations
+        # ------------------------------------------
+
+        else:
+
+            self.metrics[
+                "putaway_unsuccessful"
+            ] += 1
+
+            self.metrics[
+                f"putaway_failure_"
+                f"{result.reason.lower()}"
+            ] += 1
+
+            previous_backlog = self.putaway_backlog.get(lpn)
+
+            first_attempt_at = (
+                previous_backlog["first_attempt_at"]
+                if previous_backlog is not None
+                else event.scheduled_at
+            )
+
+            attempt_count = (
+                previous_backlog["attempt_count"] + 1
+                if previous_backlog is not None
+                else 1
+            )
+
+            self.putaway_backlog[lpn] = {
+
+                "lpn": lpn,
+
+                "receipt_line_key": receipt_key,
+
+                "sku": allocation.inventory_key.sku,
+
+                "batch_number": allocation.inventory_key.batch_number,
+
+                "warehouse_code": warehouse_code,
+
+                "quantity": allocation.quantity,
+
+                "disposition": allocation.disposition,
+
+                "reason": result.reason,
+
+                "first_attempt_at": first_attempt_at,
+
+                "last_attempt_at": event.scheduled_at,
+
+                "attempt_count": attempt_count,
+            }
+        # ------------------------------------------
+        # Reconcile completion at receipt-line level
+        # ------------------------------------------
+
+        repacking = self.repacking_results[
+            receipt_key
+        ]
+
+        state.putaway_completed = all(
+
+            part.lpn in self.putaway_results
+
+            and self.putaway_results[
+                part.lpn
+            ].success
+
+            for part in repacking.allocations
+        )
+
+        # ----------------------------------------------
+        # Schedule backlog retries after capacity release
+        # ----------------------------------------------
+
+    def schedule_backlog_retries(
+        self,
+        warehouse_code: str,
+        released_at: datetime,
+        max_retries: int = 100,
+    ) -> int:
+
+        if max_retries <= 0:
+
+            raise ValueError(
+                "Maximum retries must be positive"
+            )
+
+        self.scheduler._validate_timestamp(released_at)
+
+        if released_at < self.scheduler.current_time:
+
+            raise ValueError(
+                "Capacity release timestamp is in the past"
+            )
+
+        # Oldest outstanding handling units first.
+
+        candidates = sorted(
+
+            (
+
+                entry
+
+                for entry
+                in self.putaway_backlog.values()
+
+                if entry["warehouse_code"]
+                == warehouse_code
+
+                and entry["reason"]
+                == "INSUFFICIENT_STORAGE_CAPACITY"
+
+                and entry["lpn"]
+                not in self.pending_retry_lpns
+            ),
+
+            key=lambda entry: (
+                entry["first_attempt_at"],
+                entry["lpn"],
+            ),
+        )
+
+        scheduled_count = 0
+
+        for entry in candidates[:max_retries]:
+
+            lpn = entry["lpn"]
+
+            event = self.scheduler.schedule(
+
+                event_type="RETRY_PUTAWAY",
+
+                scheduled_at=(
+                    released_at
+                    + self.putaway_retry_delay
+                ),
+
+                payload={
+                    "lpn": lpn,
+                },
+            )
+
+            if event is None:
+
+                self.metrics[
+                    "retry_beyond_cutoff"
+                ] += 1
+
+                continue
+
+            self.pending_retry_lpns.add(lpn)
+
+            scheduled_count += 1
+
+            self.metrics[
+                "putaway_retries_scheduled"
+            ] += 1
+
+        return scheduled_count
     # ----------------------------------------------
     # Execute the inbound simulation
     # ----------------------------------------------
@@ -621,6 +1294,22 @@ class WarehouseSimulation:
             self.scheduler,
             self.inbound_data,
         )
+        scheduled_cycle_counts = 0
+
+        if self.cycle_count_coordinator is not None:
+
+            scheduled_cycle_counts = (
+                self.cycle_count_coordinator
+                .schedule_events()
+            )
+
+        scheduled_outbound_events = 0
+
+        if self.outbound_coordinator is not None:
+
+            scheduled_outbound_events = (
+                self.outbound_coordinator.schedule_events()
+            )
 
         processed = self.scheduler.run()
 
@@ -629,9 +1318,36 @@ class WarehouseSimulation:
             raise RuntimeError(
                 "Stock ledger reconciliation failed"
             )
+        if not self.storage_allocator.validate_capacity():
 
+            raise RuntimeError(
+                "Storage capacity validation failed"
+            )
+                
+        if self.cycle_count_coordinator is not None:
+
+            if not (
+                self.cycle_count_coordinator
+                .registry.validate_state()
+            ):
+
+                raise RuntimeError(
+                    "Discrepancy registry validation failed"
+                )
+            
         return {
             "scheduled_events": scheduled,
+
+            "scheduled_cycle_count_events": (
+                scheduled_cycle_counts
+            ),
+
+            "cycle_counting": (
+                self.cycle_count_coordinator.summary()
+                if self.cycle_count_coordinator is not None
+                else None
+            ),
+
             "processed_events": processed,
             "metrics": dict(self.metrics),
             "inventory_positions": len(
@@ -639,6 +1355,58 @@ class WarehouseSimulation:
             ),
             "stock_movements": len(
                 self.ledger.movements
+            ),
+
+            "handling_units": len(
+                self.handling_units
+            ),
+
+            "repacked_receipt_lines": sum(
+                bool(result.new_handling_units)
+
+                for result
+                in self.repacking_results.values()
+            ),
+
+            "quality_segregation_results": len(
+                self.repacking_results
+            ),
+
+            "putaway_attempts": sum(
+                len(attempts)
+
+                for attempts
+                in self.putaway_attempt_history.values()
+            ),
+
+            "unique_putaway_handling_units": len(
+                self.putaway_results
+            ),
+
+            "successful_putaways": sum(
+                result.success
+
+                for result
+                in self.putaway_results.values()
+            ),
+
+            "putaway_backlog": len(
+                self.putaway_backlog
+            ),
+
+            "deferred_putaways": len(
+                self.deferred_putaway_lpns
+            ),
+
+            "occupied_storage_locations": sum(
+                occupancy.used_weight_kg > ZERO
+
+                for occupancy
+                in self.storage_allocator.occupancy.values()
+            ),
+
+            "storage_capacity_valid": (
+                self.storage_allocator.validate_capacity()
             ),
             "scheduler": self.scheduler.summary(),
         }

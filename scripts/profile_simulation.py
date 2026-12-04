@@ -174,8 +174,9 @@ def main():
         ),
     )
 
-    # ----------------------------------------------
+        # ----------------------------------------------
     # Verify handling unit stock balances
+    # including repacking lineage
     # ----------------------------------------------
 
     allocation_lookup = {
@@ -196,16 +197,285 @@ def main():
             record["lpn"]
         ] += record["on_hand_quantity"]
 
+    # Map every handling unit back to the
+    # original physical receipt handling unit.
+
+    original_lpn_by_target = {
+
+        lpn: lpn
+
+        for lpn in allocation_lookup
+    }
+
+    for result in (
+        simulation.repacking_results.values()
+    ):
+
+        for allocation in result.allocations:
+
+            original_lpn_by_target[
+                allocation.lpn
+            ] = allocation.source_lpn
+
+    balances_by_original_lpn = (
+        defaultdict(Decimal)
+    )
+
+    for lpn, quantity in (
+        balances_by_lpn.items()
+    ):
+
+        original_lpn = (
+            original_lpn_by_target[lpn]
+        )
+
+        balances_by_original_lpn[
+            original_lpn
+        ] += quantity
+
     print(
-        "Handling unit balances valid:",
-        set(balances_by_lpn) == set(allocation_lookup)
+        "Handling unit lineage balances valid:",
+
+        set(balances_by_original_lpn)
+        == set(allocation_lookup)
+
         and all(
-            balances_by_lpn[lpn] == allocation["quantity"]
+
+            balances_by_original_lpn[lpn]
+            == allocation["quantity"]
+
             for lpn, allocation
             in allocation_lookup.items()
         ),
     )
 
+    print(
+        "All inventory LPNs registered:",
+
+        set(balances_by_lpn)
+        == set(simulation.handling_units),
+    )
+
+    # ----------------------------------------------
+    # Verify repacked inventory balances
+    # ----------------------------------------------
+
+    print(
+        "Repacked inventory balances valid:",
+
+        all(
+
+            simulation.ledger.get_balance(
+                allocation.inventory_key
+            ) == allocation.quantity
+
+            for result
+            in simulation.repacking_results.values()
+
+            for allocation
+            in result.allocations
+        ),
+    )
+
+    print(
+        "Repacking quantity conservation:",
+
+        all(
+
+            sum(
+                (
+                    allocation.quantity
+
+                    for allocation
+                    in result.allocations
+                ),
+                Decimal("0.000"),
+            )
+
+            == simulation.runtime_lines[
+                receipt_key
+            ].received_quantity
+
+            for receipt_key, result
+            in simulation.repacking_results.items()
+        ),
+    )
+
+    print(
+        "Repacking quality dispositions valid:",
+
+        all(
+
+            all(
+
+                sum(
+                    (
+                        allocation.quantity
+
+                        for allocation
+                        in result.allocations
+
+                        if allocation.disposition
+                        == disposition
+                    ),
+                    Decimal("0.000"),
+                ) == expected
+
+                for disposition, expected in (
+
+                    (
+                        "ACCEPTED",
+                        simulation.runtime_lines[
+                            receipt_key
+                        ].accepted_quantity,
+                    ),
+
+                    (
+                        "HELD",
+                        simulation.runtime_lines[
+                            receipt_key
+                        ].hold_quantity,
+                    ),
+
+                    (
+                        "REJECTED",
+                        simulation.runtime_lines[
+                            receipt_key
+                        ].rejected_quantity,
+                    ),
+                )
+            )
+
+            for receipt_key, result
+            in simulation.repacking_results.items()
+        ),
+    )
+
+    # ----------------------------------------------
+    # Verify repacking chronology and traceability
+    # ----------------------------------------------
+
+    print(
+        "Repacking chronology valid:",
+
+        all(
+
+            movement["performed_at"]
+
+            == simulation.runtime_lines[
+                movement["goods_receipt_line_key"]
+            ].inspected_at
+
+            for movement in movements
+
+            if movement["movement_type"]
+            == "REPACK"
+        ),
+    )
+
+    print(
+        "Pending inspections not repacked:",
+
+        all(
+
+            state.inspection_completed
+
+            or key not in (
+                simulation.repacking_results
+            )
+
+            for key, state
+            in simulation.runtime_lines.items()
+        ),
+    )
+
+    print(
+        "Completed inspections segregated:",
+
+        set(simulation.repacking_results)
+
+        == {
+
+            key
+
+            for key, state
+            in simulation.runtime_lines.items()
+
+            if state.inspection_completed
+        },
+    )
+
+    print(
+        "Repack movements match new HUs:",
+
+        sum(
+
+            movement["movement_type"]
+            == "REPACK"
+
+            for movement in movements
+        )
+
+        == len(simulation.handling_units)
+        - len(handling.handling_units),
+    )
+
+    # ----------------------------------------------
+    # Verify recalculated payload capacities
+    # ----------------------------------------------
+
+    print(
+        "Repacked payload capacities valid:",
+
+        all(
+
+            allocation.payload_weight_kg
+
+            <= simulation.handling_units[
+                allocation.lpn
+            ]["max_payload_kg"]
+
+            for result
+            in simulation.repacking_results.values()
+
+            for allocation
+            in result.allocations
+        ),
+    )
+
+    disposition_counts = Counter(
+
+        allocation.disposition
+
+        for result
+        in simulation.repacking_results.values()
+
+        for allocation
+        in result.allocations
+    )
+
+    print(
+        "Handling unit quality dispositions:",
+        dict(disposition_counts),
+    )
+
+    print(
+        "Original handling units:",
+        len(handling.handling_units),
+    )
+
+    print(
+        "Final handling units:",
+        len(simulation.handling_units),
+    )
+
+    print(
+        "Additional repacked handling units:",
+
+        len(simulation.handling_units)
+        - len(handling.handling_units),
+    )
+    
     # ----------------------------------------------
     # Verify runtime inspection outcomes
     # ----------------------------------------------
