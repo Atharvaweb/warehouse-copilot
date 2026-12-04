@@ -1,0 +1,216 @@
+{
+    "evaluation_partition": "validation",
+    "selected_model": "gradient_boosting_order_weighted",
+    "prediction_horizons": [
+        {
+            "scenario": "All validation snapshots",
+            "snapshots": 2539,
+            "orders": 918,
+            "delay_AP": 0.9995731567216986,
+            "on_time_AP": 0.9569408143386753,
+            "ROC_AUC": 0.9960483557823336,
+            "balanced_accuracy": 0.9829650397969625,
+            "delay_recall": 0.9879081015719458,
+            "on_time_recall": 0.978021978021978,
+            "Brier": 0.012005403151903597
+        },
+        {
+            "scenario": "More than 72 hours",
+            "snapshots": 1009,
+            "orders": 555,
+            "delay_AP": 0.999281931974688,
+            "on_time_AP": 0.9409795521788628,
+            "ROC_AUC": 0.9938770554360646,
+            "balanced_accuracy": 0.977728439603136,
+            "delay_recall": 0.9899396378269618,
+            "on_time_recall": 0.9655172413793104,
+            "Brier": 0.012868462930439176
+        },
+        {
+            "scenario": "24 to 72 hours",
+            "snapshots": 401,
+            "orders": 257,
+            "delay_AP": 0.999704081839912,
+            "on_time_AP": 0.9689813991712442,
+            "ROC_AUC": 0.9969342251950948,
+            "balanced_accuracy": 0.9914529914529915,
+            "delay_recall": 0.9829059829059829,
+            "on_time_recall": 1.0,
+            "Brier": 0.012055348685399586
+        },
+        {
+            "scenario": "6 to 24 hours",
+            "snapshots": 251,
+            "orders": 186,
+            "delay_AP": 0.9993071641775336,
+            "on_time_AP": 0.76901507309116,
+            "ROC_AUC": 0.9874999999999999,
+            "balanced_accuracy": 0.9758522727272727,
+            "delay_recall": 0.9517045454545454,
+            "on_time_recall": 1.0,
+            "Brier": 0.02431321485735055
+        },
+        {
+            "scenario": "Within 6 hours",
+            "snapshots": 878,
+            "orders": 829,
+            "delay_AP": 0.9999985413874033,
+            "on_time_AP": 0.7333333333333334,
+            "ROC_AUC": 0.9993954050785974,
+            "balanced_accuracy": 0.9996977025392987,
+            "delay_recall": 0.9993954050785974,
+            "on_time_recall": 1.0,
+            "Brier": 0.0012301366815750821
+        },
+        {
+            "scenario": "First snapshot per order",
+            "snapshots": 918,
+            "orders": 918,
+            "delay_AP": 0.9992364394110519,
+            "on_time_AP": 0.9227256776036,
+            "ROC_AUC": 0.9929773974513999,
+            "balanced_accuracy": 0.9775236855043384,
+            "delay_recall": 0.9770253929866989,
+            "on_time_recall": 0.978021978021978,
+            "Brier": 0.017195969006663165
+        }
+    ],
+    "heuristic_baseline": {
+        "threshold": 0.03,
+        "delay_prevalence": 0.900871459694989,
+        "accuracy": 0.9774872912127813,
+        "balanced_accuracy": 0.9777252171448063,
+        "roc_auc": 0.9780529828897415,
+        "average_precision_delay": 0.9948701204968842,
+        "average_precision_on_time": 0.8149179313292849,
+        "precision_delay": 0.997531879884821,
+        "recall_delay": 0.9774284562676322,
+        "f1_delay": 0.9873778501628655,
+        "precision_on_time": 0.8266253869969048,
+        "recall_on_time": 0.978021978021978,
+        "f1_on_time": 0.8959731543624166,
+        "macro_f1": 0.9416755022626411,
+        "brier_score": 0.17335894747573566,
+        "log_loss": 1.1939664235953455,
+        "weighted_confusion_matrix": [
+            [
+                88.99999999999999,
+                2.0
+            ],
+            [
+                18.666666666666668,
+                808.3333333333537
+            ]
+        ],
+        "raw_confusion_matrix": [
+            [
+                108,
+                4
+            ],
+            [
+                51,
+                2376
+            ]
+        ]
+    },
+    "feature_ablation": [
+        {
+            "scenario": "Without acceptance ratio",
+            "ROC_AUC": 0.996183817526018,
+            "delay_AP": 0.9995886699434937,
+            "on_time_AP": 0.9579767865580264,
+            "balanced_accuracy": 0.9823604448755598,
+            "delay_recall": 0.9866989117291404,
+            "on_time_recall": 0.978021978021978
+        },
+        {
+            "scenario": "Without delivery progress",
+            "ROC_AUC": 0.9958767216929246,
+            "delay_AP": 0.9995536517303658,
+            "on_time_AP": 0.9571327307980123,
+            "balanced_accuracy": 0.9822596790553262,
+            "delay_recall": 0.9864973800886728,
+            "on_time_recall": 0.978021978021978
+        },
+        {
+            "scenario": "Without fulfilment progress",
+            "ROC_AUC": 0.9960321151373143,
+            "delay_AP": 0.9995726814550461,
+            "on_time_AP": 0.9549336502443786,
+            "balanced_accuracy": 0.9823604448755598,
+            "delay_recall": 0.9866989117291405,
+            "on_time_recall": 0.978021978021978
+        },
+        {
+            "scenario": "Without progress and stock coverage",
+            "ROC_AUC": 0.9721742384982993,
+            "delay_AP": 0.9967475870691549,
+            "on_time_AP": 0.848136379189594,
+            "balanced_accuracy": 0.9149226428549289,
+            "delay_recall": 0.9195888754534396,
+            "on_time_recall": 0.9102564102564104
+        }
+    ],
+    "calibration": [
+        {
+            "probability_bin": "(-0.001, 0.1]",
+            "snapshots": 78,
+            "mean_prediction": 0.029234755804423973,
+            "observed_delay_rate": 0.0443864229765013
+        },
+        {
+            "probability_bin": "(0.1, 0.2]",
+            "snapshots": 16,
+            "mean_prediction": 0.13815564516769382,
+            "observed_delay_rate": 0.08
+        },
+        {
+            "probability_bin": "(0.2, 0.3]",
+            "snapshots": 13,
+            "mean_prediction": 0.24694141861132102,
+            "observed_delay_rate": 0.25
+        },
+        {
+            "probability_bin": "(0.3, 0.4]",
+            "snapshots": 7,
+            "mean_prediction": 0.34446561001076753,
+            "observed_delay_rate": 0.3
+        },
+        {
+            "probability_bin": "(0.4, 0.5]",
+            "snapshots": 10,
+            "mean_prediction": 0.4668415668919759,
+            "observed_delay_rate": 0.27586206896551724
+        },
+        {
+            "probability_bin": "(0.5, 0.6]",
+            "snapshots": 10,
+            "mean_prediction": 0.5463057102933805,
+            "observed_delay_rate": 0.3548387096774193
+        },
+        {
+            "probability_bin": "(0.6, 0.7]",
+            "snapshots": 2,
+            "mean_prediction": 0.644077583527558,
+            "observed_delay_rate": 0.0
+        },
+        {
+            "probability_bin": "(0.7, 0.8]",
+            "snapshots": 4,
+            "mean_prediction": 0.7416746387085142,
+            "observed_delay_rate": 1.0
+        },
+        {
+            "probability_bin": "(0.8, 0.9]",
+            "snapshots": 10,
+            "mean_prediction": 0.8444076195355711,
+            "observed_delay_rate": 1.0
+        },
+        {
+            "probability_bin": "(0.9, 1.0]",
+            "snapshots": 2389,
+            "mean_prediction": 0.9965678588512025,
+            "observed_delay_rate": 0.9975419909873003
+        }
+    ]
+}

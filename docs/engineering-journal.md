@@ -1326,3 +1326,151 @@ Database-level safeguards complement application validation. SQL query structure
 
 ### Next milestone
 Machine learning order delay classification using temporally separated training, validation and test datasets.
+
+## Day 4 — Machine Learning Predictive Intelligence
+
+**Date:** 4 December 2026
+
+### Objective
+
+Develop, evaluate and integrate an order delay risk classification model using historical operational feature snapshots.
+
+### Implementation
+
+- PostgreSQL-backed training dataset extraction.
+- Delivery confirmation-based binary label generation.
+- Explicit feature allowlist.
+- Order-grouped chronological dataset splitting.
+- Training-only preprocessing.
+- Inverse snapshot-count sample weighting.
+- Constant feature removal.
+- Dummy and operational heuristic baselines.
+- Six candidate model experiments.
+- Validation-based threshold optimisation.
+- Feature ablation and prediction horizon diagnostics.
+- Sigmoid calibration experiment.
+- Locked held-out model evaluation.
+- Permutation feature importance.
+- Model artifact persistence and integrity verification.
+- Historical order risk prediction service.
+- Automated ML pipeline and feature leakage tests.
+
+### Key discoveries and decisions
+
+**1. Severe class imbalance**
+
+The original dataset contained 92.42% delayed or incomplete orders. Snapshot-level prevalence increased to 96.62% because delayed orders generally remained active for longer.
+
+Implemented inverse snapshot-count weighting to prevent orders with multiple snapshots from receiving disproportionately large training influence.
+
+**2. Temporal distribution shift**
+
+Monthly delay prevalence decreased from 99.45% in December 2025 to 88.70% in November 2026.
+
+Retained chronological evaluation rather than random splitting.
+
+Excluded 145 orders and 412 snapshots crossing partition boundaries to prevent unavailable labels entering earlier development periods.
+
+**3. Constant feature**
+
+Blocked picking tasks contained no variation in the eligible historical dataset.
+
+Retained the original feature schema but removed the constant feature through training-only variance filtering.
+
+**4. Model selection**
+
+Compared logistic regression, random forest and histogram gradient boosting using both order-weighted and class-balanced training.
+
+Order-weighted histogram gradient boosting achieved the highest validation balanced accuracy of 98.30%.
+
+Selected a decision threshold of 0.67.
+
+**5. Unexpectedly high validation performance**
+
+Investigated potential leakage using prediction horizon analysis, feature ablation, an operational heuristic baseline and a source-code audit.
+
+Reviewed historical snapshot scheduling, inventory timestamp protection, stock coverage calculation and incremental inventory indexing.
+
+No direct future inventory leakage was identified in the inspected code.
+
+Five targeted feature-generation tests subsequently passed.
+
+**6. Strong operational heuristic**
+
+The allocation-based heuristic performed competitively with the trained ML model.
+
+On the held-out dataset, the heuristic achieved 98.37% balanced accuracy compared with 97.72% for the selected model.
+
+The ML model nevertheless demonstrated better ROC-AUC, minority-class average precision, delay recall and Macro F1.
+
+Retained the ML model for probability-based risk scoring while documenting the heuristic as a meaningful alternative.
+
+**7. Calibration trade-off**
+
+Sigmoid calibration slightly improved validation Brier score from 0.015447 to 0.015178 but worsened log loss from 0.056064 to 0.056414.
+
+Retained the uncalibrated model according to predefined selection criteria.
+
+**8. Near-deadline limitation**
+
+Held-out balanced accuracy within six hours of the deadline fell to 50%, with 100% delay recall and 0% on-time recall.
+
+Preserved the locked decision threshold rather than optimising it using test outcomes.
+
+### Final held-out results
+
+- Test orders: 931
+- Test snapshots: 2,579
+- Delay average precision: 0.9995
+- On-time average precision: 0.9522
+- ROC-AUC: 0.9953
+- Balanced accuracy: 97.72%
+- Delay recall: 98.67%
+- On-time recall: 96.77%
+- Macro F1: 0.9593
+- Brier score: 0.0134
+- First-snapshot balanced accuracy: 98.21%
+- More-than-72-hour balanced accuracy: 98.50%
+
+Both original ML performance targets were achieved on the synthetic held-out dataset.
+
+### Measured performance
+
+- Dataset extraction and profiling: 1.899 seconds
+- Dataset memory usage: 5.832 MB
+- Six-candidate experiment: 27.009 seconds
+- Selected model training: 1.086 seconds
+- Batch inference for 2,579 test snapshots: 265.085 ms
+- Final evaluation runtime: 4.771 seconds
+- Fastest observed risk tool execution: 20.402 ms
+- Fastest observed single-request inference: 12.096 ms
+
+These are individual measurements rather than formal p95 latency benchmarks.
+
+### Verification
+
+- Dataset validation: 21/21 checks passed.
+- Temporal validation: 17/17 checks passed.
+- ML integration tests: 58 passed in 9.90 seconds.
+- Feature leakage tests: 5 passed in 0.28 seconds.
+- Total new automated tests: 63 passed.
+- Model persistence and restored prediction consistency verified.
+- Historical snapshot retrieval and evidence traceability verified.
+
+### Remaining technical considerations
+
+- Independent real-world validation.
+- Complete end-to-end temporal replay audit.
+- Improved near-deadline prediction performance.
+- Probability calibration under operational distribution changes.
+- Formal end-to-end latency benchmarking.
+- Prediction persistence and model lifecycle management.
+- Dedicated restricted database credentials for deployment.
+
+### Lessons learned
+
+High predictive scores require critical investigation, particularly with synthetic and imbalanced datasets. A strong domain-specific heuristic can provide a more meaningful baseline than a dummy classifier. Temporal label availability and order-level grouping are essential for realistic evaluation. Model ranking, classification performance and probability quality should be evaluated separately.
+
+### Next milestone
+
+Day 5 — Retrieval-Augmented Generation and Warehouse SOP Intelligence.

@@ -1,0 +1,86 @@
+{
+    "calibration_orders": 411,
+    "selection_orders": 449,
+    "excluded_snapshots": 168,
+    "selected_method": "uncalibrated",
+    "decision_threshold": 0.67,
+    "candidate_metrics": {
+        "uncalibrated": {
+            "threshold": 0.67,
+            "delay_prevalence": 0.8953229398663697,
+            "accuracy": 0.9844097995545655,
+            "balanced_accuracy": 0.9818990155604953,
+            "roc_auc": 0.9943853427895982,
+            "average_precision_delay": 0.9993678842479496,
+            "average_precision_on_time": 0.9346039274491134,
+            "precision_delay": 0.9974811083123425,
+            "recall_delay": 0.9850746268656723,
+            "f1_delay": 0.9912390488110141,
+            "precision_on_time": 0.8846153846153845,
+            "recall_on_time": 0.9787234042553191,
+            "f1_on_time": 0.9292929292929292,
+            "macro_f1": 0.9602659890519716,
+            "brier_score": 0.015446686597072077,
+            "log_loss": 0.05606367629187853,
+            "weighted_confusion_matrix": [
+                [
+                    46.00000000000001,
+                    1.0
+                ],
+                [
+                    5.999999999999999,
+                    395.9999999999956
+                ]
+            ],
+            "raw_confusion_matrix": [
+                [
+                    59,
+                    2
+                ],
+                [
+                    17,
+                    1156
+                ]
+            ]
+        },
+        "sigmoid_calibrated": {
+            "threshold": 0.63,
+            "delay_prevalence": 0.8953229398663697,
+            "accuracy": 0.9844097995545655,
+            "balanced_accuracy": 0.9818990155604953,
+            "roc_auc": 0.9943853427895982,
+            "average_precision_delay": 0.9993678842479496,
+            "average_precision_on_time": 0.9346039274491134,
+            "precision_delay": 0.9974811083123425,
+            "recall_delay": 0.9850746268656723,
+            "f1_delay": 0.9912390488110141,
+            "precision_on_time": 0.8846153846153845,
+            "recall_on_time": 0.9787234042553191,
+            "f1_on_time": 0.9292929292929292,
+            "macro_f1": 0.9602659890519716,
+            "brier_score": 0.015177725526103605,
+            "log_loss": 0.05641400618765236,
+            "weighted_confusion_matrix": [
+                [
+                    46.00000000000001,
+                    1.0
+                ],
+                [
+                    5.999999999999999,
+                    395.9999999999956
+                ]
+            ],
+            "raw_confusion_matrix": [
+                [
+                    59,
+                    2
+                ],
+                [
+                    17,
+                    1156
+                ]
+            ]
+        }
+    },
+    "test_evaluated": false
+}

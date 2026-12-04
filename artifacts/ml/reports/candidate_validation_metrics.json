@@ -1,0 +1,507 @@
+{
+    "evaluation_partition": "validation",
+    "candidate_count": 6,
+    "selection_metric": "balanced_accuracy",
+    "minimum_delay_recall": 0.75,
+    "selected_candidate": "gradient_boosting_order_weighted",
+    "ranked_results": [
+        {
+            "model_name": "gradient_boosting_order_weighted",
+            "model_family": "gradient_boosting",
+            "weighting_strategy": "order_weighted",
+            "training_seconds": 1.086,
+            "validation_inference_ms": 15.546,
+            "default_metrics": {
+                "threshold": 0.5,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.983841684822077,
+                "balanced_accuracy": 0.9584324381785084,
+                "roc_auc": 0.9960483557823336,
+                "average_precision_delay": 0.9995731567216986,
+                "average_precision_on_time": 0.9569408143386753,
+                "precision_delay": 0.9919240864122748,
+                "recall_delay": 0.9901249496170891,
+                "f1_delay": 0.99102370146243,
+                "precision_on_time": 0.9117117117117118,
+                "recall_on_time": 0.9267399267399268,
+                "f1_on_time": 0.9191643960036332,
+                "macro_f1": 0.9550940487330316,
+                "brier_score": 0.012005403151903597,
+                "log_loss": 0.04438341371455796,
+                "weighted_confusion_matrix": [
+                    [
+                        84.33333333333333,
+                        6.666666666666666
+                    ],
+                    [
+                        8.166666666666664,
+                        818.8333333333549
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        101,
+                        11
+                    ],
+                    [
+                        23,
+                        2404
+                    ]
+                ]
+            },
+            "optimised_metrics": {
+                "threshold": 0.67,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.9869281045751634,
+                "balanced_accuracy": 0.9829650397969625,
+                "roc_auc": 0.9960483557823336,
+                "average_precision_delay": 0.9995731567216986,
+                "average_precision_on_time": 0.9569408143386753,
+                "precision_delay": 0.9975579975579975,
+                "recall_delay": 0.9879081015719458,
+                "f1_delay": 0.9927095990279461,
+                "precision_on_time": 0.8989898989898993,
+                "recall_on_time": 0.978021978021978,
+                "f1_on_time": 0.936842105263158,
+                "macro_f1": 0.9647758521455521,
+                "brier_score": 0.012005403151903597,
+                "log_loss": 0.04438341371455796,
+                "weighted_confusion_matrix": [
+                    [
+                        88.99999999999999,
+                        2.0
+                    ],
+                    [
+                        10.0,
+                        817.0000000000213
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        108,
+                        4
+                    ],
+                    [
+                        28,
+                        2399
+                    ]
+                ]
+            }
+        },
+        {
+            "model_name": "gradient_boosting_class_balanced",
+            "model_family": "gradient_boosting",
+            "weighting_strategy": "class_balanced",
+            "training_seconds": 1.001,
+            "validation_inference_ms": 15.67,
+            "default_metrics": {
+                "threshold": 0.5,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.9802106027596225,
+                "balanced_accuracy": 0.9792367044483129,
+                "roc_auc": 0.9954267820047743,
+                "average_precision_delay": 0.9994979188365709,
+                "average_precision_on_time": 0.9580672645245929,
+                "precision_delay": 0.997539470986262,
+                "recall_delay": 0.9804514308746457,
+                "f1_delay": 0.988921638377883,
+                "precision_on_time": 0.8462757527733762,
+                "recall_on_time": 0.978021978021978,
+                "f1_on_time": 0.9073916737468142,
+                "macro_f1": 0.9481566560623487,
+                "brier_score": 0.017253155677148326,
+                "log_loss": 0.07107293893999202,
+                "weighted_confusion_matrix": [
+                    [
+                        88.99999999999999,
+                        2.0
+                    ],
+                    [
+                        16.166666666666675,
+                        810.833333333354
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        108,
+                        4
+                    ],
+                    [
+                        45,
+                        2382
+                    ]
+                ]
+            },
+            "optimised_metrics": {
+                "threshold": 0.29000000000000004,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.9840232389251997,
+                "balanced_accuracy": 0.9813527866732221,
+                "roc_auc": 0.9954267820047743,
+                "average_precision_delay": 0.9994979188365709,
+                "average_precision_on_time": 0.9580672645245929,
+                "precision_delay": 0.9975500204164964,
+                "recall_delay": 0.9846835953244647,
+                "f1_delay": 0.9910750507099385,
+                "precision_on_time": 0.8754098360655742,
+                "recall_on_time": 0.978021978021978,
+                "f1_on_time": 0.9238754325259518,
+                "macro_f1": 0.9574752416179452,
+                "brier_score": 0.017253155677148326,
+                "log_loss": 0.07107293893999202,
+                "weighted_confusion_matrix": [
+                    [
+                        88.99999999999999,
+                        2.0
+                    ],
+                    [
+                        12.66666666666667,
+                        814.3333333333544
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        108,
+                        4
+                    ],
+                    [
+                        35,
+                        2392
+                    ]
+                ]
+            }
+        },
+        {
+            "model_name": "random_forest_class_balanced",
+            "model_family": "random_forest",
+            "weighting_strategy": "class_balanced",
+            "training_seconds": 0.697,
+            "validation_inference_ms": 81.336,
+            "default_metrics": {
+                "threshold": 0.5,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.9783950617283952,
+                "balanced_accuracy": 0.9733391356728722,
+                "roc_auc": 0.9965115832709542,
+                "average_precision_delay": 0.9996218916565325,
+                "average_precision_on_time": 0.9646158356266692,
+                "precision_delay": 0.9963107194097149,
+                "recall_delay": 0.9796453043127755,
+                "f1_delay": 0.9879077329539672,
+                "precision_on_time": 0.8394276629570754,
+                "recall_on_time": 0.967032967032967,
+                "f1_on_time": 0.8987234042553196,
+                "macro_f1": 0.9433155686046434,
+                "brier_score": 0.01871063726015129,
+                "log_loss": 0.07575511598340146,
+                "weighted_confusion_matrix": [
+                    [
+                        87.99999999999999,
+                        3.0
+                    ],
+                    [
+                        16.83333333333334,
+                        810.1666666666873
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        106,
+                        6
+                    ],
+                    [
+                        46,
+                        2381
+                    ]
+                ]
+            },
+            "optimised_metrics": {
+                "threshold": 0.22,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.985838779956427,
+                "balanced_accuracy": 0.977470534302457,
+                "roc_auc": 0.9965115832709542,
+                "average_precision_delay": 0.9996218916565325,
+                "average_precision_on_time": 0.9646158356266692,
+                "precision_delay": 0.9963414634146338,
+                "recall_delay": 0.9879081015719458,
+                "f1_delay": 0.9921068609593192,
+                "precision_on_time": 0.8979591836734696,
+                "recall_on_time": 0.967032967032967,
+                "f1_on_time": 0.9312169312169314,
+                "macro_f1": 0.9616618960881254,
+                "brier_score": 0.01871063726015129,
+                "log_loss": 0.07575511598340146,
+                "weighted_confusion_matrix": [
+                    [
+                        87.99999999999999,
+                        3.0
+                    ],
+                    [
+                        10.0,
+                        817.0000000000213
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        106,
+                        6
+                    ],
+                    [
+                        28,
+                        2399
+                    ]
+                ]
+            }
+        },
+        {
+            "model_name": "random_forest_order_weighted",
+            "model_family": "random_forest",
+            "weighting_strategy": "order_weighted",
+            "training_seconds": 0.704,
+            "validation_inference_ms": 60.021,
+            "default_metrics": {
+                "threshold": 0.5,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.985838779956427,
+                "balanced_accuracy": 0.9693206833472856,
+                "roc_auc": 0.9958497769864151,
+                "average_precision_delay": 0.9995428321752529,
+                "average_precision_on_time": 0.9623382682938388,
+                "precision_delay": 0.9943319838056677,
+                "recall_delay": 0.9899234179766214,
+                "f1_delay": 0.992122803474045,
+                "precision_on_time": 0.9119718309859157,
+                "recall_on_time": 0.9487179487179488,
+                "f1_on_time": 0.9299820466786357,
+                "macro_f1": 0.9610524250763404,
+                "brier_score": 0.012446385528041476,
+                "log_loss": 0.04683049341759157,
+                "weighted_confusion_matrix": [
+                    [
+                        86.33333333333333,
+                        4.666666666666666
+                    ],
+                    [
+                        8.33333333333333,
+                        818.6666666666881
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        102,
+                        10
+                    ],
+                    [
+                        23,
+                        2404
+                    ]
+                ]
+            },
+            "optimised_metrics": {
+                "threshold": 0.9400000000000001,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.9727668845315904,
+                "balanced_accuracy": 0.9751053058187281,
+                "roc_auc": 0.9958497769864151,
+                "average_precision_delay": 0.9995428321752529,
+                "average_precision_on_time": 0.9623382682938388,
+                "precision_delay": 0.9975186104218361,
+                "recall_delay": 0.9721886336154754,
+                "f1_delay": 0.9846907532149407,
+                "precision_on_time": 0.794642857142858,
+                "recall_on_time": 0.978021978021978,
+                "f1_on_time": 0.8768472906403947,
+                "macro_f1": 0.9307690219276676,
+                "brier_score": 0.012446385528041476,
+                "log_loss": 0.04683049341759157,
+                "weighted_confusion_matrix": [
+                    [
+                        88.99999999999999,
+                        2.0
+                    ],
+                    [
+                        22.99999999999999,
+                        804.0000000000199
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        108,
+                        4
+                    ],
+                    [
+                        64,
+                        2363
+                    ]
+                ]
+            }
+        },
+        {
+            "model_name": "logistic_regression_order_weighted",
+            "model_family": "logistic_regression",
+            "weighting_strategy": "order_weighted",
+            "training_seconds": 0.107,
+            "validation_inference_ms": 7.754,
+            "default_metrics": {
+                "threshold": 0.5,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.9807552650689907,
+                "balanced_accuracy": 0.9550894490435,
+                "roc_auc": 0.9904667413736332,
+                "average_precision_delay": 0.9987467527460816,
+                "average_precision_on_time": 0.9506210059909675,
+                "precision_delay": 0.9914979757085015,
+                "recall_delay": 0.9871019750100758,
+                "f1_delay": 0.9892950919006256,
+                "precision_on_time": 0.8873239436619721,
+                "recall_on_time": 0.9230769230769232,
+                "f1_on_time": 0.9048473967684023,
+                "macro_f1": 0.947071244334514,
+                "brier_score": 0.015160007373172047,
+                "log_loss": 0.058864096466268195,
+                "weighted_confusion_matrix": [
+                    [
+                        84.0,
+                        6.999999999999999
+                    ],
+                    [
+                        10.666666666666666,
+                        816.3333333333547
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        97,
+                        15
+                    ],
+                    [
+                        29,
+                        2398
+                    ]
+                ]
+            },
+            "optimised_metrics": {
+                "threshold": 0.9,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.9662309368191722,
+                "balanced_accuracy": 0.9714777362903122,
+                "roc_auc": 0.9904667413736332,
+                "average_precision_delay": 0.9987467527460816,
+                "average_precision_on_time": 0.9506210059909675,
+                "precision_delay": 0.9974999999999998,
+                "recall_delay": 0.964933494558643,
+                "f1_delay": 0.9809465273509512,
+                "precision_on_time": 0.7542372881355939,
+                "recall_on_time": 0.978021978021978,
+                "f1_on_time": 0.8516746411483258,
+                "macro_f1": 0.9163105842496385,
+                "brier_score": 0.015160007373172047,
+                "log_loss": 0.058864096466268195,
+                "weighted_confusion_matrix": [
+                    [
+                        88.99999999999999,
+                        2.0
+                    ],
+                    [
+                        28.999999999999968,
+                        798.0000000000193
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        108,
+                        4
+                    ],
+                    [
+                        82,
+                        2345
+                    ]
+                ]
+            }
+        },
+        {
+            "model_name": "logistic_regression_class_balanced",
+            "model_family": "logistic_regression",
+            "weighting_strategy": "class_balanced",
+            "training_seconds": 0.075,
+            "validation_inference_ms": 7.256,
+            "default_metrics": {
+                "threshold": 0.5,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.9527959331880901,
+                "balanced_accuracy": 0.9640210655930128,
+                "roc_auc": 0.9911842825990341,
+                "average_precision_delay": 0.9989424899119728,
+                "average_precision_on_time": 0.9431525862784709,
+                "precision_delay": 0.9974608548455351,
+                "recall_delay": 0.9500201531640426,
+                "f1_delay": 0.973162675474812,
+                "precision_on_time": 0.6828644501278778,
+                "recall_on_time": 0.978021978021978,
+                "f1_on_time": 0.8042168674698799,
+                "macro_f1": 0.8886897714723458,
+                "brier_score": 0.03806848053141526,
+                "log_loss": 0.13760188642321713,
+                "weighted_confusion_matrix": [
+                    [
+                        88.99999999999999,
+                        2.0
+                    ],
+                    [
+                        41.333333333333336,
+                        785.6666666666846
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        108,
+                        4
+                    ],
+                    [
+                        119,
+                        2308
+                    ]
+                ]
+            },
+            "optimised_metrics": {
+                "threshold": 0.45,
+                "delay_prevalence": 0.900871459694989,
+                "accuracy": 0.9615105301379812,
+                "balanced_accuracy": 0.9688578249642341,
+                "roc_auc": 0.9911842825990341,
+                "average_precision_delay": 0.9989424899119728,
+                "average_precision_on_time": 0.9431525862784709,
+                "precision_delay": 0.9974863845831584,
+                "recall_delay": 0.9596936719064861,
+                "f1_delay": 0.9782251437962183,
+                "precision_on_time": 0.7275204359673032,
+                "recall_on_time": 0.978021978021978,
+                "f1_on_time": 0.8343750000000005,
+                "macro_f1": 0.9063000718981093,
+                "brier_score": 0.03806848053141526,
+                "log_loss": 0.13760188642321713,
+                "weighted_confusion_matrix": [
+                    [
+                        88.99999999999999,
+                        2.0
+                    ],
+                    [
+                        33.3333333333333,
+                        793.6666666666855
+                    ]
+                ],
+                "raw_confusion_matrix": [
+                    [
+                        108,
+                        4
+                    ],
+                    [
+                        95,
+                        2332
+                    ]
+                ]
+            }
+        }
+    ]
+}

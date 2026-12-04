@@ -1,0 +1,78 @@
+{
+    "most_frequent": {
+        "threshold": 0.5,
+        "delay_prevalence": 0.900871459694989,
+        "accuracy": 0.900871459694989,
+        "balanced_accuracy": 0.5,
+        "roc_auc": 0.5,
+        "average_precision_delay": 0.9008714596949915,
+        "average_precision_on_time": 0.09912854030500846,
+        "precision_delay": 0.9008714596949862,
+        "recall_delay": 1.0,
+        "f1_delay": 0.9478510028653279,
+        "precision_on_time": 0.0,
+        "recall_on_time": 0.0,
+        "f1_on_time": 0.0,
+        "macro_f1": 0.47392550143266393,
+        "brier_score": 0.09912854030501089,
+        "log_loss": 3.5729547477229424,
+        "weighted_confusion_matrix": [
+            [
+                0.0,
+                90.99999999999999
+            ],
+            [
+                0.0,
+                827.0000000000224
+            ]
+        ],
+        "raw_confusion_matrix": [
+            [
+                0,
+                112
+            ],
+            [
+                0,
+                2427
+            ]
+        ]
+    },
+    "prior": {
+        "threshold": 0.5,
+        "delay_prevalence": 0.900871459694989,
+        "accuracy": 0.900871459694989,
+        "balanced_accuracy": 0.5,
+        "roc_auc": 0.5,
+        "average_precision_delay": 0.9008714596949915,
+        "average_precision_on_time": 0.09912854030500846,
+        "precision_delay": 0.9008714596949862,
+        "recall_delay": 1.0,
+        "f1_delay": 0.9478510028653279,
+        "precision_on_time": 0.0,
+        "recall_on_time": 0.0,
+        "f1_on_time": 0.0,
+        "macro_f1": 0.47392550143266393,
+        "brier_score": 0.09052277139860809,
+        "log_loss": 0.3319641595616335,
+        "weighted_confusion_matrix": [
+            [
+                0.0,
+                90.99999999999999
+            ],
+            [
+                0.0,
+                827.0000000000224
+            ]
+        ],
+        "raw_confusion_matrix": [
+            [
+                0,
+                112
+            ],
+            [
+                0,
+                2427
+            ]
+        ]
+    }
+}

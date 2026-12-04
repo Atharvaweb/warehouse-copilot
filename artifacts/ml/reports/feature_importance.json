@@ -1,0 +1,73 @@
+{
+    "method": "permutation_importance",
+    "evaluation_partition": "validation",
+    "scoring": "roc_auc",
+    "repeats": 10,
+    "features": [
+        {
+            "feature": "stock_coverage_ratio",
+            "importance_mean": 0.08084976960431044,
+            "importance_std": 0.0036644023492150564
+        },
+        {
+            "feature": "hours_until_deadline",
+            "importance_mean": 0.014801760781205365,
+            "importance_std": 0.001288365562710141
+        },
+        {
+            "feature": "active_line_count",
+            "importance_mean": 0.006072303351626262,
+            "importance_std": 0.0018794543870549604
+        },
+        {
+            "feature": "allocation_ratio",
+            "importance_mean": 0.001957034635390187,
+            "importance_std": 0.0008401133747993267
+        },
+        {
+            "feature": "priority",
+            "importance_mean": 0.00020079342933020382,
+            "importance_std": 0.00017177651300421935
+        },
+        {
+            "feature": "pending_picking_tasks",
+            "importance_mean": 0.00013103247686071517,
+            "importance_std": 0.00015372872505731305
+        },
+        {
+            "feature": "dispatch_ratio",
+            "importance_mean": 9.032013264169692e-05,
+            "importance_std": 0.00011182900394211073
+        },
+        {
+            "feature": "picking_ratio",
+            "importance_mean": 4.9829251763855444e-05,
+            "importance_std": 0.00016691597001014817
+        },
+        {
+            "feature": "acceptance_ratio",
+            "importance_mean": 2.4434788642679895e-05,
+            "importance_std": 0.00021131651945807136
+        },
+        {
+            "feature": "overdue_picking_tasks",
+            "importance_mean": 0.0,
+            "importance_std": 0.0
+        },
+        {
+            "feature": "blocked_picking_tasks",
+            "importance_mean": 0.0,
+            "importance_std": 0.0
+        },
+        {
+            "feature": "warehouse_task_backlog",
+            "importance_mean": -2.5948121474195228e-05,
+            "importance_std": 0.00022040066193542267
+        },
+        {
+            "feature": "quality_hold_line_count",
+            "importance_mean": -0.0001511856409076251,
+            "importance_std": 6.468604313085003e-05
+        }
+    ]
+}
