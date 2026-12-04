@@ -1231,3 +1231,98 @@ Verify file paths, saved content and Git status
 before creating an engineering checkpoint.
 
 Status: Resolved.
+
+## Day 3 — Operational Intelligence and Secure SQL Tools
+**Date:** 4 December 2026
+
+### Objectives
+Implement secure, deterministic SQL-backed warehouse intelligence tools and operational dashboard services.
+
+### Components implemented
+- Read-only PostgreSQL transaction layer.
+- Pydantic input validation.
+- Inventory lookup and stock availability analysis.
+- Stock movement history and reconciliation.
+- Stock discrepancy investigation.
+- Customer call-off and fulfilment investigation.
+- Warehouse-level operational dashboard.
+- Shared historical dataset cutoff configuration.
+- Automated integration test suite.
+
+### Architecture decisions
+- Separated input schemas, business services and callable tools.
+- Used parameterised SQL instead of unrestricted LLM-generated SQL.
+- Enforced PostgreSQL read-only transactions with repeatable-read isolation.
+- Retained a 3-second statement timeout and 1-second lock timeout.
+- Aggregated order lifecycle tables independently to prevent SQL join fan-out.
+- Preserved exact decimal quantities during JSON serialisation.
+- Calculated fulfilment ratios per material line to avoid combining incompatible units.
+- Distinguished observed operational bottlenecks from established root causes.
+
+### Problems encountered and resolutions
+
+**1. Untracked synthetic test files**
+
+Identified 15 previously untracked test files. Added them to version control to preserve earlier simulation testing.
+
+**2. PowerShell quotation incompatibility**
+
+Nested escaped quotation marks caused PowerShell to interpret SQL identifiers as commands. Replaced the command with a PowerShell here-string piped into Python.
+
+**3. Dashboard SQL timeout**
+
+The original movement-count query used a correlated EXISTS subquery with an OR condition. Both network-wide and warehouse-filtered dashboard queries exceeded the 3-second statement timeout.
+
+Replaced the correlated condition with separate equality-based source and destination joins combined using UNION. UNION prevents duplicate movement counting.
+
+The optimisation resolved both timeouts without increasing the database statement timeout.
+
+**4. Historical observation cutoff inconsistency**
+
+Initially used the latest feature snapshot as the observation watermark. This incorrectly excluded one additional matured order from the dashboard.
+
+Introduced a shared exclusive dataset cutoff of 1 December 2026, 00:00 UTC.
+
+Corrected delivery outcomes:
+- Matured orders: 5,951
+- On-time orders: 451
+- Late or incomplete orders: 5,500
+- Right-censored orders: 49
+
+### Measured performance
+- Inventory nonexistent-SKU query: 188.694 ms.
+- Material movement analysis: 268.313 ms.
+- Negative adjustment analysis: 397.244 ms.
+- Exact discrepancy investigation: 476.740 ms.
+- Critical discrepancy repeat query: 238.297 ms.
+- Order investigation: 346.244 ms.
+- Nonexistent order investigation: 70.414 ms.
+- Optimised network dashboard: 966.033 ms.
+- Optimised Bridgwater dashboard: 486.100 ms.
+
+These measurements represent individual executions, not formal p95 latency benchmarks.
+
+### Verification results
+- PostgreSQL rejected unauthorised writes with SQLSTATE 25006.
+- Database connection recovered after rejected write.
+- All 57,180 inventory positions preserved.
+- Cross-tool inventory reconciliation confirmed 243 units with zero difference.
+- Discrepancy investigations correctly linked authorised adjustment movements.
+- All four observed order lifecycle states verified.
+- Dashboard counts reconciled with the seeded dataset.
+- 50 automated SQL integration tests passed in 5.23 seconds.
+- Two pytest fixture deprecation warnings identified.
+
+### Remaining technical considerations
+- Dedicated restricted PostgreSQL credentials before deployment.
+- LLM-facing response payload optimisation.
+- Formal latency benchmarking.
+- Isolated database for full repository regression testing.
+- Independent temporal data leakage tests.
+- Severe delay-label class imbalance in the synthetic dataset.
+
+### Lessons learned
+Database-level safeguards complement application validation. SQL query structure can have a substantial effect on execution performance. Cross-tool reconciliation provides stronger correctness evidence than testing individual components alone. Historical observation boundaries must remain consistent across reporting and machine learning.
+
+### Next milestone
+Machine learning order delay classification using temporally separated training, validation and test datasets.
