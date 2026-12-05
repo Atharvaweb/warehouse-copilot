@@ -2007,3 +2007,332 @@ LangSmith tracing, API integration, frontend integration, persistent session man
 The core agentic orchestration, controlled intelligence integration, grounded response layer and bounded conversation functionality have been implemented and passed their development regression tests.
 
 The application is ready for API integration, subject to the documented limitations.
+
+
+---
+
+# Day 7 — FastAPI Backend Integration
+
+Date: 2026-12-05
+
+## Entry 216 — Environment Verification
+
+Verified nine required backend packages:
+
+- FastAPI 0.165.0
+- Uvicorn 0.55.0
+- Pydantic 2.14.4
+- Pydantic Settings 2.16.3
+- HTTPX 0.29.0
+- Starlette 1.10.0
+- SQLAlchemy 2.1.9
+- LangGraph 1.2.25
+- LangSmith 0.16.8
+
+No broken package requirements.
+
+Physical RAM: 7.75 GB.
+Available RAM: 0.74 GB.
+
+No existing FastAPI entry point was present.
+
+Decision:
+Create separate API configuration and reuse existing
+database, ML, RAG and agent infrastructure.
+
+## Entry 217 — API Foundation
+
+Implemented:
+
+- API configuration.
+- Application lifespan.
+- Structured JSON logging.
+- HTTP request tracking.
+- Local CORS configuration.
+- Root and health endpoints.
+
+Observed error:
+Initial curl command returned HTTP 404.
+
+Root cause:
+The health URL and Conda activation command were
+accidentally combined into one terminal command.
+
+Resolution:
+Execute curl independently in a second terminal
+while Uvicorn continues running in the first.
+
+Verified:
+HTTP 200, request identifier and response timing.
+
+Measured health request duration: 1.410 ms.
+
+Lesson:
+Distinguish command-line invocation errors from
+application implementation defects.
+
+## Entry 218 — Conversation Session Management
+
+Implemented Pydantic API schemas and central
+conversation manager.
+
+Design:
+
+- Independent conversation sessions.
+- UUID-based identification.
+- Bounded session capacity.
+- Inactivity-based expiration.
+- Per-conversation locks.
+- Global investigation semaphore.
+- Exception-safe resource release.
+
+Default limits:
+
+- 50 conversations.
+- 120-minute inactivity expiration.
+- One simultaneous investigation.
+
+Initial manager verification: 10/10 checks passed.
+
+Alternative:
+Persistent sessions using Redis or PostgreSQL.
+
+Decision:
+Use in-memory sessions for the local prototype.
+
+Trade-off:
+Conversations disappear after process restart.
+
+## Entry 219 — HTTP Agent Integration
+
+Implemented conversation creation, listing,
+retrieval, deletion and chat API routes.
+
+Verified actual PostgreSQL-backed investigations
+through independent HTTP requests.
+
+Initial query:
+Show inventory for SYN-CT-00176.
+
+Result:
+495 EA physical stock.
+158 EA available stock.
+337 EA restricted stock.
+
+Agent execution: 513.091 ms.
+Inventory tool execution: 484.864 ms.
+
+Follow-up query:
+Show its movement history.
+
+Resolved query:
+Show historical stock movements for SKU SYN-CT-00176.
+
+Result:
+40 stock movements.
+
+Context usage: True.
+Agent execution: 89.763 ms.
+
+Mean of the two investigations: 301.427 ms.
+
+Verified supporting evidence, source citations,
+tool activity and two retained conversation turns.
+
+Limitation:
+Both investigations used deterministic routing.
+These results do not benchmark LLM planning.
+
+## Entry 220 — Operational Dashboard Integration
+
+Exposed operational dashboard and metadata routes.
+
+Network dashboard verified:
+
+- 3 warehouses.
+- 800 material SKUs.
+- 1200 locations.
+- 6000 orders.
+- 57180 inventory positions.
+- 69238 stock movements.
+- 916 stock discrepancies.
+- 191 unresolved discrepancies.
+- 14 unresolved critical discrepancies.
+
+Network dashboard execution: 2355.128 ms.
+
+Bridgwater dashboard:
+
+- 1 warehouse.
+- 767 material SKUs.
+- 400 locations.
+- 2077 orders.
+- 17799 inventory positions.
+- 21623 movements.
+- 66 unresolved discrepancies.
+- 7 critical unresolved discrepancies.
+
+Filtered dashboard execution: 472.091 ms.
+
+Registered intelligence tools: 6/6.
+
+System metadata endpoint verified.
+
+Observed expected session reset after server restart.
+
+Decision:
+Reuse existing dashboard service instead of duplicating
+SQL calculations inside the API layer.
+
+## Entry 221 — Error Handling
+
+Implemented standardised validation and HTTP error
+handlers.
+
+Verification: 12/12 checks passed.
+
+Covered:
+
+- Missing resources.
+- Invalid UUIDs.
+- Empty messages.
+- Whitespace-only messages.
+- Oversized messages.
+- Unexpected fields.
+- Missing fields.
+- Unsupported HTTP methods.
+- Request identifier correlation.
+
+Observed 404, 405 and 422 responses were intentional
+test outcomes, not implementation failures.
+
+Decision:
+Exclude raw invalid input and internal exception
+messages from standard validation error responses.
+
+## Entry 222 — Dependency Readiness
+
+Implemented lightweight checks for:
+
+- PostgreSQL.
+- Agent tool registry.
+- ML model artifact.
+- RAG index artifacts.
+- Ollama availability.
+
+Defined ready, degraded and not_ready states.
+
+Required dependencies:
+PostgreSQL and agent tool registry.
+
+Optional dependencies:
+ML, RAG and Ollama.
+
+Alternative:
+Execute full model inference during readiness probes.
+
+Decision:
+Avoid inference probes due to hardware constraints
+and unnecessary startup costs.
+
+Trade-off:
+Artifact availability is not equivalent to successful
+model execution.
+
+## Entry 223 — Automated API Regression Suite
+
+Created tests/test_api_pipeline.py.
+
+Recorded result:
+
+33 passed in 23.81 seconds.
+
+No failures or warnings reported.
+
+Verified:
+
+- System endpoints.
+- Conversation endpoints.
+- Request validation.
+- CORS restrictions.
+- Conversation capacity.
+- Session expiration.
+- Concurrent investigation protection.
+- Lock recovery following exceptions.
+- Actual operational chat integration.
+- HTTP conversational memory.
+- Clarification responses.
+- Simulated readiness failures.
+
+Concurrency tests used controlled threads and events
+instead of expensive simultaneous model inference.
+
+Cumulative recorded test passes: 780.
+
+This is a historical cumulative count, not the number
+of unique tests or a fresh full-suite result.
+
+## Entry 224 — Final Live Readiness Verification
+
+All five dependency checks passed.
+
+PostgreSQL: 122.796 ms.
+Agent registry: 20.464 ms.
+ML artifact: 0.357 ms.
+RAG artifacts: 0.452 ms.
+Ollama: 127.929 ms.
+
+Total readiness execution: 272.063 ms.
+
+Overall status: ready.
+
+Confirmed ML artifact:
+delay_model_candidate.joblib
+Size: 120671 bytes.
+
+Confirmed RAG artifacts:
+chunks.json: 49562 bytes.
+manifest.json: 574 bytes.
+vectors.faiss: 115245 bytes.
+
+Total RAG index size: 165381 bytes.
+
+Configured LLM:
+llama3.2:3b.
+
+No broken package requirements.
+
+Twelve new backend and test files identified before
+documentation and Git staging.
+
+## Day 7 Summary
+
+Delivered a working REST API for the existing warehouse
+intelligence engine.
+
+The backend supports conversational investigations,
+context-aware follow-ups, evidence collection,
+operational dashboards, tool discovery, application
+metadata and dependency monitoring.
+
+Key engineering trade-offs:
+
+- Local single-process deployment.
+- In-memory instead of persistent sessions.
+- Synchronous operational service execution.
+- Bounded concurrent investigations.
+- Structured instead of streaming responses.
+- Lightweight instead of inference-based readiness.
+
+Known limitations:
+
+- No authentication or durable sessions.
+- No production load testing.
+- General LLM planning reliability remains unverified
+  following the latest argument normalisation fixes.
+- Full agent evaluation targets remain unverified.
+- CORS is not an authentication mechanism.
+- Readiness checks do not establish artifact integrity.
+
+Next phase:
+Day 8 — React and Tailwind CSS frontend development.
