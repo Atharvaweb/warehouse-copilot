@@ -1,0 +1,139 @@
+{
+  "response_strategy": "structured",
+  "total_scenarios": 6,
+  "passed": 6,
+  "checks_passed": 42,
+  "total_checks": 42,
+  "scenarios": [
+    {
+      "scenario": 1,
+      "query": "Show inventory for SYN-CT-00176.",
+      "status": "completed",
+      "answer": "Here are the findings from the warehouse investigation.\n\n### Inventory availability\n\n**SYN-CT-00176**\nMaterial: Perforated cable tray 450x75x2000 mm - 2.0 mm\nWarehouse: Westbridge Logistics Centre\n\n- Physical stock: 243 EA\n- Reserved stock: 0 EA\n- Restricted stock: 85 EA\n- Available to pick: 158 EA\n- Inventory positions: 8\n\n**SYN-CT-00176**\nMaterial: Perforated cable tray 450x75x2000 mm - 2.0 mm\nWarehouse: Northfield Engineering Warehouse\n\n- Physical stock: 72 EA\n- Reserved stock: 0 EA\n- Restricted stock: 72 EA\n- Available to pick: 0 EA\n- Inventory positions: 2\n\n**SYN-CT-00176**\nMaterial: Perforated cable tray 450x75x2000 mm - 2.0 mm\nWarehouse: Severn Materials Distribution Centre\n\n- Physical stock: 180 EA\n- Reserved stock: 0 EA\n- Restricted stock: 180 EA\n- Available to pick: 0 EA\n- Inventory positions: 3\n\n### Supporting evidence\n- [E001] SYN-CT-00176\n\nBased on synthetic historical warehouse data. Not live operational information.",
+      "citations": [
+        "[E001] SYN-CT-00176"
+      ],
+      "tool_count": 1,
+      "latency_ms": 330.97619999989547,
+      "checks": {
+        "completed": true,
+        "answer_not_empty": true,
+        "expected_evidence_values": true,
+        "supporting_citations": true,
+        "synthetic_disclaimer": true,
+        "assistant_message_added": true,
+        "no_execution_errors": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": 2,
+      "query": "Show historical stock movements for SKU SYN-CT-00176.",
+      "status": "completed",
+      "answer": "Here are the findings from the warehouse investigation.\n\n### Stock movement investigation\n\n- Total movements: 40\n- First movement: 2026-01-02T05:28:09.677635+00:00\n- Latest movement: 2026-11-01T03:27:23.419388+00:00\n\n**Movement breakdown**\n- SYN-CT-00176 | RECEIPT: 14 transactions, 562 EA moved, net change 562 EA\n- SYN-CT-00176 | PUTAWAY: 7 transactions, 225 EA moved, net change 0 EA\n- SYN-CT-00176 | QUALITY RELEASE: 7 transactions, 225 EA moved, net change 0 EA\n- SYN-CT-00176 | DISPATCH: 5 transactions, 73 EA moved, net change -73 EA\n- SYN-CT-00176 | PICK: 5 transactions, 73 EA moved, net change 0 EA\n- SYN-CT-00176 | ADJUSTMENT IN: 1 transactions, 6 EA moved, net change 6 EA\n- SYN-CT-00176 | REPACK: 1 transactions, 11 EA moved, net change 0 EA\n\n**Examples from the returned transactions**\n- SYN-MOV-000063364: RECEIPT, 49 EA, 2026-11-01T03:27:23.419388+00:00\n- SYN-MOV-000061384: RECEIPT, 42 EA, 2026-10-21T14:53:25.352054+00:00\n- SYN-MOV-000061065: RECEIPT, 29 EA, 2026-10-19T01:20:11.936352+00:00\n\nReturned transaction records: 20 of 40.\nFurther transaction records are available.\n\n### Supporting evidence\n- [E001] SYN-CT-00176\n\nBased on synthetic historical warehouse data. Not live operational information.",
+      "citations": [
+        "[E001] SYN-CT-00176"
+      ],
+      "tool_count": 1,
+      "latency_ms": 52.82309999984136,
+      "checks": {
+        "completed": true,
+        "answer_not_empty": true,
+        "expected_evidence_values": true,
+        "supporting_citations": true,
+        "synthetic_disclaimer": true,
+        "assistant_message_added": true,
+        "no_execution_errors": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": 3,
+      "query": "Investigate unresolved critical warehouse stock discrepancies.",
+      "status": "completed",
+      "answer": "Here are the findings from the warehouse investigation.\n\n### Stock discrepancy investigation\n\n- Total discrepancies: 14\n- Unresolved: 14\n- Resolved: 0\n- Critical: 14\n\n**Recorded investigation statuses**\n- CRITICAL: AWAITING APPROVAL — 14 cases\n\n**Recorded root causes**\n- NOT ESTABLISHED: 14 cases\n\n**Example discrepancy records**\n\nReference: SYN-DISC-SYN-CC-00001462-016\n- SKU: SYN-FT-00047\n- System count: 102\n- Physical count: 124\n- Variance: 22\n- Status: AWAITING APPROVAL\n\nReference: SYN-DISC-SYN-CC-00001352-024\n- SKU: SYN-FT-00023\n- System count: 14\n- Physical count: 18\n- Variance: 4\n- Status: AWAITING APPROVAL\n\nReference: SYN-DISC-SYN-CC-00001315-018\n- SKU: SYN-FT-00027\n- System count: 33\n- Physical count: 38\n- Variance: 5\n- Status: AWAITING APPROVAL\n\nRecorded root causes are not independently verified causal conclusions.\nDisplayed discrepancy records are examples, not necessarily the complete investigation history.\n\n### Supporting evidence\n- [E001] discrepancy_investigation\n\nBased on synthetic historical warehouse data. Not live operational information.",
+      "citations": [
+        "[E001] discrepancy_investigation"
+      ],
+      "tool_count": 1,
+      "latency_ms": 60.54020000010496,
+      "checks": {
+        "completed": true,
+        "answer_not_empty": true,
+        "expected_evidence_values": true,
+        "supporting_citations": true,
+        "synthetic_disclaimer": true,
+        "assistant_message_added": true,
+        "no_execution_errors": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": 4,
+      "query": "Track order SYN-CO-00000214.",
+      "status": "completed",
+      "answer": "Here are the findings from the warehouse investigation.\n\n### Order fulfilment investigation\n\n**Order: SYN-CO-00000214**\n\n- Recorded status: DELIVERED\n- Warehouse: Westbridge Logistics Centre\n- Priority: NORMAL\n- Required delivery: 2025-12-15T09:27:00+00:00\n- Deadline outcome: LATE OR INCOMPLETE\n- Active material lines: 1\n\n**Fulfilment progress**\n\n- Allocation: 100.00%\n- Picking: 100.00%\n- Dispatch: 100.00%\n- Acceptance: 100.00%\n\n**Material-line details**\n\nSKU: SYN-CT-00145\n- Required: 22 EA\n- Allocated: 22 EA\n- Picked: 22 EA\n- Dispatched: 22 EA\n- Accepted: 22 EA\n- Accepted by deadline: 0 EA\n\nProgress percentages represent averages of individual material-line ratios.\n\n### Supporting evidence\n- [E001] SYN-CO-00000214\n\nBased on synthetic historical warehouse data. Not live operational information.",
+      "citations": [
+        "[E001] SYN-CO-00000214"
+      ],
+      "tool_count": 1,
+      "latency_ms": 74.84159999967233,
+      "checks": {
+        "completed": true,
+        "answer_not_empty": true,
+        "expected_evidence_values": true,
+        "supporting_citations": true,
+        "synthetic_disclaimer": true,
+        "assistant_message_added": true,
+        "no_execution_errors": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": 5,
+      "query": "Predict delay risk for order SYN-CO-00005021.",
+      "status": "completed",
+      "answer": "Here are the findings from the warehouse investigation.\n\n### Historical order delay risk assessment\n\n**Order: SYN-CO-00005021**\n\n- Model-estimated delay score: 99.99%\n- Risk level: CRITICAL\n- Classification: DELAY RISK\n- Decision threshold: 67.00%\n- Assessment timestamp: 2026-10-06T21:02:27+00:00\n- Required delivery: 2026-10-06T23:02:27+00:00\n- Hours until deadline at assessment: 2\n\n**Operational snapshot**\n\n- Allocation progress: 27.58%\n- Picking progress: 27.58%\n- Dispatch progress: 27.58%\n- Stock coverage: 27.58%\n- Quality-held material lines: 2\n- Blocked picking tasks: 0\n- Warehouse task backlog: 6\n\n**Observed risk indicators**\n- INCOMPLETE ALLOCATION\n- INSUFFICIENT STOCK COVERAGE\n- QUALITY HELD MATERIAL\n- IMMINENT DEADLINE\n\nModel version: 1.0.0.\nCalibration: uncalibrated.\n\nThis is a retrospective estimate from a historical snapshot, not a live prediction or a confirmed delivery outcome.\n\nRisk indicators are not independently verified causes of delay. The model score is not a calibrated guarantee.\n\n### Supporting evidence\n- [E001] SYN-CO-00005021\n\nBased on synthetic historical warehouse data. Not live operational information.",
+      "citations": [
+        "[E001] SYN-CO-00005021"
+      ],
+      "tool_count": 1,
+      "latency_ms": 346.44029999981285,
+      "checks": {
+        "completed": true,
+        "answer_not_empty": true,
+        "expected_evidence_values": true,
+        "supporting_citations": true,
+        "synthetic_disclaimer": true,
+        "assistant_message_added": true,
+        "no_execution_errors": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": 6,
+      "query": "Explain SOP-INV-002",
+      "status": "completed",
+      "answer": "Here are the findings from the warehouse investigation.\n\n### Retrieved warehouse procedure evidence\n\nThe following excerpts were retrieved from synthetic operating procedures. Their relevance does not guarantee that they fully answer your question.\n\n**Stock Discrepancy Investigation**\n\nSection: Exception Handling and Escalation\n\n- Escalate critical discrepancies and unresolved material shortages to inventory control supervision.\n- Restrict affected stock from unrestricted allocation where an unresolved discrepancy makes the balance unreliable.\n- Do not invent a root cause or close a discrepancy without adequate evidence.\n\n[SOP-INV-002 v1.0, Section 4: Exception Handling and Escalation]\n\n**Stock Discrepancy Investigation**\n\nSection: Purpose and Scope\n\nInvestigate differences between physical stock and system inventory while preserving an audit trail.\n\n[SOP-INV-002 v1.0, Section 1: Purpose and Scope]\n\n**Stock Discrepancy Investigation**\n\nSection: Responsibilities\n\n- The inventory controller investigates count variances.\n- Warehouse personnel assist with physical verification.\n- The authorised supervisor approves any required correction.\n\n[SOP-INV-002 v1.0, Section 2: Responsibilities]\n\n**Stock Discrepancy Investigation**\n\nSection: Operational Procedure\n\n1. Retrieve the stock discrepancy and associated cycle count line.\n2. Verify the expected quantity, counted quantity and recorded variance.\n3. Check SKU, location, batch, handling unit and stock status.\n4. Review inbound receipts, putaway, transfers, picking, dispatch and inventory adjustment movements.\n5. Investigate transactions around the original count timestamp.\n6. Arrange a recount where the physical quantity remains uncertain.\n7. Record the supported root cause or retain an unknown root cause when evidence is insufficient.\n8. Submit any required inventory adjustment through the authorised approval process.\n9. Verify the adjustment movement and retain the investigation evidence before resolution.\n\n[SOP-INV-002 v1.0, Section 3: Operational Procedure]\n\n**Stock Discrepancy Investigation**\n\nSection: Required Records\n\n- Stock discrepancy reference\n- Associated cycle count line\n- Original and recounted quantities\n- Related stock movement references\n- Root cause classification\n- Investigation notes\n- Approval and adjustment reference\n\n[SOP-INV-002 v1.0, Section 5: Required Records]\n\nThese are fictional demonstration procedures. Actual workplace activities require approved site procedures and appropriate authorisation.\n\n### Supporting evidence\n- [E001] [SOP-INV-002 v1.0, Section 4: Exception Handling and Escalation]\n- [E002] [SOP-INV-002 v1.0, Section 1: Purpose and Scope]\n- [E003] [SOP-INV-002 v1.0, Section 2: Responsibilities]\n- [E004] [SOP-INV-002 v1.0, Section 3: Operational Procedure]\n- [E005] [SOP-INV-002 v1.0, Section 5: Required Records]\n\nBased on synthetic historical warehouse data. Not live operational information.",
+      "citations": [
+        "[E001] [SOP-INV-002 v1.0, Section 4: Exception Handling and Escalation]",
+        "[E002] [SOP-INV-002 v1.0, Section 1: Purpose and Scope]",
+        "[E003] [SOP-INV-002 v1.0, Section 2: Responsibilities]",
+        "[E004] [SOP-INV-002 v1.0, Section 3: Operational Procedure]",
+        "[E005] [SOP-INV-002 v1.0, Section 5: Required Records]"
+      ],
+      "tool_count": 1,
+      "latency_ms": 2666.2100000003193,
+      "checks": {
+        "completed": true,
+        "answer_not_empty": true,
+        "expected_evidence_values": true,
+        "supporting_citations": true,
+        "synthetic_disclaimer": true,
+        "assistant_message_added": true,
+        "no_execution_errors": true
+      },
+      "passed": true
+    }
+  ]
+}

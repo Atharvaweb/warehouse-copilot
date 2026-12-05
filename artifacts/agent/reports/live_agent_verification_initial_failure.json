@@ -1,0 +1,157 @@
+{
+  "model": "llama3.2:3b",
+  "planner_type": "real_llm",
+  "planned_scenarios": 2,
+  "completed_scenarios": 2,
+  "passed": 1,
+  "total_planning_requests": 1,
+  "scenarios": [
+    {
+      "scenario_id": "LIVE-001",
+      "query": "Show inventory for SYN-CT-00176.",
+      "expected_tools": [
+        "inventory_lookup"
+      ],
+      "selected_tools": [
+        "inventory_lookup"
+      ],
+      "selection_correct": true,
+      "arguments_correct": true,
+      "execution_success": true,
+      "planning_calls": 0,
+      "execution_iterations": 1,
+      "tool_call_count": 1,
+      "evidence_count": 1,
+      "citations": [
+        "[E001] SYN-CT-00176"
+      ],
+      "status": "generating_answer",
+      "errors": [],
+      "warnings": [],
+      "latency_seconds": 0.588469599999371,
+      "planning_events": [],
+      "passed": true
+    },
+    {
+      "scenario_id": "LIVE-002",
+      "query": "I need to understand both the inventory availability and historical stock movements for SYN-CT-00176.",
+      "expected_tools": [
+        "inventory_lookup",
+        "stock_movement_analysis"
+      ],
+      "selected_tools": [],
+      "selection_correct": false,
+      "arguments_correct": false,
+      "execution_success": false,
+      "planning_calls": 1,
+      "execution_iterations": 0,
+      "tool_call_count": 0,
+      "evidence_count": 0,
+      "citations": [],
+      "status": "insufficient_evidence",
+      "errors": [
+        "Invalid arguments for inventory_lookup",
+        "Invalid arguments for stock_movement_analysis"
+      ],
+      "warnings": [],
+      "latency_seconds": 38.323548800000026,
+      "planning_events": [
+        {
+          "status": "success",
+          "latency_seconds": 38.244210300000304,
+          "tool_calls": [
+            {
+              "name": "inventory_lookup",
+              "args": {
+                "sku": "SYN-CT-00176",
+                "warehouse": {}
+              },
+              "id": "95b875d9-dac6-4399-a1ac-c54fd7f3ad3c",
+              "type": "tool_call"
+            },
+            {
+              "name": "stock_movement_analysis",
+              "args": {
+                "sku": "SYN-CT-00176",
+                "warehouse": {}
+              },
+              "id": "dcb98508-9455-482f-b19e-fb8992841a56",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "content": "",
+          "usage_metadata": {
+            "input_tokens": 842,
+            "output_tokens": 57,
+            "total_tokens": 899
+          },
+          "response_metadata": {
+            "model": "llama3.2:3b",
+            "created_at": "2026-12-05T10:57:16.8458285Z",
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 36151542500,
+            "load_duration": 18322008500,
+            "prompt_eval_count": 842,
+            "prompt_eval_duration": 4608567000,
+            "eval_count": 57,
+            "eval_duration": 13026011000,
+            "logprobs": null,
+            "model_name": "llama3.2:3b",
+            "model_provider": "ollama"
+          }
+        }
+      ],
+      "passed": false
+    }
+  ],
+  "all_planning_events": [
+    {
+      "status": "success",
+      "latency_seconds": 38.244210300000304,
+      "tool_calls": [
+        {
+          "name": "inventory_lookup",
+          "args": {
+            "sku": "SYN-CT-00176",
+            "warehouse": {}
+          },
+          "id": "95b875d9-dac6-4399-a1ac-c54fd7f3ad3c",
+          "type": "tool_call"
+        },
+        {
+          "name": "stock_movement_analysis",
+          "args": {
+            "sku": "SYN-CT-00176",
+            "warehouse": {}
+          },
+          "id": "dcb98508-9455-482f-b19e-fb8992841a56",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "content": "",
+      "usage_metadata": {
+        "input_tokens": 842,
+        "output_tokens": 57,
+        "total_tokens": 899
+      },
+      "response_metadata": {
+        "model": "llama3.2:3b",
+        "created_at": "2026-12-05T10:57:16.8458285Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 36151542500,
+        "load_duration": 18322008500,
+        "prompt_eval_count": 842,
+        "prompt_eval_duration": 4608567000,
+        "eval_count": 57,
+        "eval_duration": 13026011000,
+        "logprobs": null,
+        "model_name": "llama3.2:3b",
+        "model_provider": "ollama"
+      }
+    }
+  ]
+}

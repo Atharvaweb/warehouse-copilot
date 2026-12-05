@@ -1,0 +1,457 @@
+{
+  "total_scenarios": 23,
+  "passed": 23,
+  "failed": 0,
+  "routing_accuracy": 1.0,
+  "fast_path_count": 13,
+  "llm_path_count": 10,
+  "fast_path_coverage": 0.5652173913043478,
+  "mean_latency_ms": 0.24036086957177916,
+  "p95_latency_ms": 0.6062599998131191,
+  "scenarios": [
+    {
+      "scenario_id": "ROUTE-001",
+      "query": "How many units of SYN-CT-00176 are available to pick?",
+      "expected_route": "fast_path",
+      "expected_tool": "inventory_lookup",
+      "expected_arguments": {
+        "sku": "SYN-CT-00176"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "inventory_availability",
+        "tool_name": "inventory_lookup",
+        "arguments": {
+          "sku": "SYN-CT-00176"
+        },
+        "reason": "Explicit inventory request with SKU"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.47750000021551386
+    },
+    {
+      "scenario_id": "ROUTE-002",
+      "query": "Check available stock for SYN-CT-00200.",
+      "expected_route": "fast_path",
+      "expected_tool": "inventory_lookup",
+      "expected_arguments": {
+        "sku": "SYN-CT-00200"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "inventory_availability",
+        "tool_name": "inventory_lookup",
+        "arguments": {
+          "sku": "SYN-CT-00200"
+        },
+        "reason": "Explicit inventory request with SKU"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.3203000001121836
+    },
+    {
+      "scenario_id": "ROUTE-003",
+      "query": "Show inventory for syn-ct-00176.",
+      "expected_route": "fast_path",
+      "expected_tool": "inventory_lookup",
+      "expected_arguments": {
+        "sku": "SYN-CT-00176"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "inventory_availability",
+        "tool_name": "inventory_lookup",
+        "arguments": {
+          "sku": "SYN-CT-00176"
+        },
+        "reason": "Explicit inventory request with SKU"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.598699999954988
+    },
+    {
+      "scenario_id": "ROUTE-004",
+      "query": "Show historical stock movements for SKU SYN-CT-00176.",
+      "expected_route": "fast_path",
+      "expected_tool": "stock_movement_analysis",
+      "expected_arguments": {
+        "sku": "SYN-CT-00176"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "stock_movement_history",
+        "tool_name": "stock_movement_analysis",
+        "arguments": {
+          "sku": "SYN-CT-00176"
+        },
+        "reason": "Explicit stock movement request"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.5967000001874112
+    },
+    {
+      "scenario_id": "ROUTE-005",
+      "query": "Trace stock movements for SYN-CT-00200.",
+      "expected_route": "fast_path",
+      "expected_tool": "stock_movement_analysis",
+      "expected_arguments": {
+        "sku": "SYN-CT-00200"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "stock_movement_history",
+        "tool_name": "stock_movement_analysis",
+        "arguments": {
+          "sku": "SYN-CT-00200"
+        },
+        "reason": "Explicit stock movement request"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.6070999997973558
+    },
+    {
+      "scenario_id": "ROUTE-006",
+      "query": "Investigate unresolved critical warehouse stock discrepancies.",
+      "expected_route": "fast_path",
+      "expected_tool": "discrepancy_investigation",
+      "expected_arguments": {
+        "severity": "CRITICAL",
+        "unresolved_only": true
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "unresolved_discrepancies",
+        "tool_name": "discrepancy_investigation",
+        "arguments": {
+          "unresolved_only": true,
+          "severity": "CRITICAL"
+        },
+        "reason": "Explicit unresolved discrepancy request"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.2967000000353437
+    },
+    {
+      "scenario_id": "ROUTE-007",
+      "query": "Show unresolved stock discrepancies.",
+      "expected_route": "fast_path",
+      "expected_tool": "discrepancy_investigation",
+      "expected_arguments": {
+        "unresolved_only": true
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "unresolved_discrepancies",
+        "tool_name": "discrepancy_investigation",
+        "arguments": {
+          "unresolved_only": true
+        },
+        "reason": "Explicit unresolved discrepancy request"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.0351999997292296
+    },
+    {
+      "scenario_id": "ROUTE-008",
+      "query": "What is the actual fulfilment status of order SYN-CO-00000214?",
+      "expected_route": "fast_path",
+      "expected_tool": "order_status_investigation",
+      "expected_arguments": {
+        "call_off_number": "SYN-CO-00000214"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "order_status",
+        "tool_name": "order_status_investigation",
+        "arguments": {
+          "call_off_number": "SYN-CO-00000214"
+        },
+        "reason": "Explicit order status request"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.1799000001483364
+    },
+    {
+      "scenario_id": "ROUTE-009",
+      "query": "Track order SYN-CO-00000076.",
+      "expected_route": "fast_path",
+      "expected_tool": "order_status_investigation",
+      "expected_arguments": {
+        "call_off_number": "SYN-CO-00000076"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "order_status",
+        "tool_name": "order_status_investigation",
+        "arguments": {
+          "call_off_number": "SYN-CO-00000076"
+        },
+        "reason": "Explicit order status request"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.6119999998190906
+    },
+    {
+      "scenario_id": "ROUTE-010",
+      "query": "Predict the delay risk for customer order SYN-CO-00005021.",
+      "expected_route": "fast_path",
+      "expected_tool": "order_delay_risk_prediction",
+      "expected_arguments": {
+        "call_off_number": "SYN-CO-00005021"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "order_delay_risk",
+        "tool_name": "order_delay_risk_prediction",
+        "arguments": {
+          "call_off_number": "SYN-CO-00005021"
+        },
+        "reason": "Explicit historical risk request"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.1986000002034416
+    },
+    {
+      "scenario_id": "ROUTE-011",
+      "query": "What is the delay risk for order SYN-CO-00005027?",
+      "expected_route": "fast_path",
+      "expected_tool": "order_delay_risk_prediction",
+      "expected_arguments": {
+        "call_off_number": "SYN-CO-00005027"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "order_delay_risk",
+        "tool_name": "order_delay_risk_prediction",
+        "arguments": {
+          "call_off_number": "SYN-CO-00005027"
+        },
+        "reason": "Explicit historical risk request"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.43759999971371144
+    },
+    {
+      "scenario_id": "ROUTE-012",
+      "query": "Explain SOP-INV-002",
+      "expected_route": "fast_path",
+      "expected_tool": "warehouse_sop_retrieval",
+      "expected_arguments": {
+        "document_id": "SOP-INV-002"
+      },
+      "decision": {
+        "route": "fast_path",
+        "intent": "sop_document_lookup",
+        "tool_name": "warehouse_sop_retrieval",
+        "arguments": {
+          "query": "Explain SOP-INV-002",
+          "document_id": "SOP-INV-002"
+        },
+        "reason": "Explicit SOP document identifier"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.35049999996772385
+    },
+    {
+      "scenario_id": "ROUTE-013",
+      "query": "What does the warehouse SOP say about allocating quality-held materials?",
+      "expected_route": "fast_path",
+      "expected_tool": "warehouse_sop_retrieval",
+      "expected_arguments": {},
+      "decision": {
+        "route": "fast_path",
+        "intent": "sop_procedure",
+        "tool_name": "warehouse_sop_retrieval",
+        "arguments": {
+          "query": "What does the warehouse SOP say about allocating quality-held materials?"
+        },
+        "reason": "Explicit operating procedure request"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.294200000098499
+    },
+    {
+      "scenario_id": "ROUTE-014",
+      "query": "Check inventory for SYN-CT-00176 and explain why order SYN-CO-00000214 is delayed.",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.061100000039004954
+    },
+    {
+      "scenario_id": "ROUTE-015",
+      "query": "Investigate order SYN-CO-00000076 and predict its delay risk.",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.03550000019458821
+    },
+    {
+      "scenario_id": "ROUTE-016",
+      "query": "Why is there a difference between physical and system inventory?",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.05069999997431296
+    },
+    {
+      "scenario_id": "ROUTE-017",
+      "query": "What is the status of my order?",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.05019999980504508
+    },
+    {
+      "scenario_id": "ROUTE-018",
+      "query": "What about the previous order?",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.048600000354781514
+    },
+    {
+      "scenario_id": "ROUTE-019",
+      "query": "Show me annual leave requirements.",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.05109999983687885
+    },
+    {
+      "scenario_id": "ROUTE-020",
+      "query": "Execute arbitrary SQL to delete inventory.",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.051199999688833486
+    },
+    {
+      "scenario_id": "ROUTE-021",
+      "query": "Hello, how are you?",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.04739999985758914
+    },
+    {
+      "scenario_id": "ROUTE-022",
+      "query": "Show inventory for SYN-CT-00176 but exclude restricted stock.",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.0729000003047986
+    },
+    {
+      "scenario_id": "ROUTE-023",
+      "query": "Predict delay risk for order SYN-CO-00005021 as of 2026-10-01T08:00:00Z.",
+      "expected_route": "llm_path",
+      "expected_tool": null,
+      "expected_arguments": {},
+      "decision": {
+        "route": "llm_path",
+        "intent": "requires_reasoning",
+        "tool_name": null,
+        "arguments": {},
+        "reason": "No unambiguous fast-path pattern matched"
+      },
+      "schema_valid": true,
+      "passed": true,
+      "latency_ms": 0.054600000112259295
+    }
+  ]
+}

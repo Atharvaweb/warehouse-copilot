@@ -1,0 +1,46 @@
+[
+  {
+    "experiment": "cold_single_tool",
+    "model": "llama3.2:3b",
+    "wall_time_seconds": 26.48220199999969,
+    "tool_calls": [
+      {
+        "function": {
+          "name": "inventory_lookup",
+          "arguments": {
+            "sku": "SYN-CT-00176"
+          }
+        }
+      }
+    ],
+    "correct_tool_call": true,
+    "response_content": "",
+    "load_seconds": 19.0282991,
+    "prompt_eval_seconds": 1.507413,
+    "generation_seconds": 3.571053,
+    "prompt_tokens": 175,
+    "generated_tokens": 19
+  },
+  {
+    "experiment": "warm_single_tool",
+    "model": "llama3.2:3b",
+    "wall_time_seconds": 4.5110492999997405,
+    "tool_calls": [
+      {
+        "function": {
+          "name": "inventory_lookup",
+          "arguments": {
+            "sku": "SYN-CT-00200"
+          }
+        }
+      }
+    ],
+    "correct_tool_call": true,
+    "response_content": "",
+    "load_seconds": 0.0892887,
+    "prompt_eval_seconds": 0.859979,
+    "generation_seconds": 3.484045,
+    "prompt_tokens": 175,
+    "generated_tokens": 19
+  }
+]

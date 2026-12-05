@@ -1,0 +1,179 @@
+{
+  "operational_scenarios": [
+    {
+      "scenario": 1,
+      "query": "Show inventory for SYN-CT-00176.",
+      "expected_tool": "inventory_lookup",
+      "selected_tools": [
+        "inventory_lookup"
+      ],
+      "selection_correct": true,
+      "execution_success": true,
+      "evidence_count": 1,
+      "tool_events": [
+        {
+          "call_id": "7c46dc6a-61fd-4250-8e00-1c4c1783282d",
+          "tool_name": "inventory_lookup",
+          "arguments": {
+            "sku": "SYN-CT-00176"
+          },
+          "status": "success",
+          "started_at": "2026-12-05T10:39:05.020213+00:00",
+          "execution_ms": 836.121,
+          "error": null
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "latency_ms": 850.9543000000122,
+      "passed": true
+    },
+    {
+      "scenario": 2,
+      "query": "Show historical stock movements for SKU SYN-CT-00176.",
+      "expected_tool": "stock_movement_analysis",
+      "selected_tools": [
+        "stock_movement_analysis"
+      ],
+      "selection_correct": true,
+      "execution_success": true,
+      "evidence_count": 1,
+      "tool_events": [
+        {
+          "call_id": "88dc6933-3d22-4f5a-83e7-4fa71cd5e07d",
+          "tool_name": "stock_movement_analysis",
+          "arguments": {
+            "sku": "SYN-CT-00176"
+          },
+          "status": "success",
+          "started_at": "2026-12-05T10:39:05.864136+00:00",
+          "execution_ms": 182.667,
+          "error": null
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "latency_ms": 185.72569999969346,
+      "passed": true
+    },
+    {
+      "scenario": 3,
+      "query": "Investigate unresolved critical warehouse stock discrepancies.",
+      "expected_tool": "discrepancy_investigation",
+      "selected_tools": [
+        "discrepancy_investigation"
+      ],
+      "selection_correct": true,
+      "execution_success": true,
+      "evidence_count": 1,
+      "tool_events": [
+        {
+          "call_id": "cd8700bf-8565-4771-b708-f67080b7184d",
+          "tool_name": "discrepancy_investigation",
+          "arguments": {
+            "unresolved_only": true,
+            "severity": "CRITICAL"
+          },
+          "status": "success",
+          "started_at": "2026-12-05T10:39:06.060675+00:00",
+          "execution_ms": 158.374,
+          "error": null
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "latency_ms": 162.9942999998093,
+      "passed": true
+    },
+    {
+      "scenario": 4,
+      "query": "Track order SYN-CO-00000214.",
+      "expected_tool": "order_status_investigation",
+      "selected_tools": [
+        "order_status_investigation"
+      ],
+      "selection_correct": true,
+      "execution_success": true,
+      "evidence_count": 1,
+      "tool_events": [
+        {
+          "call_id": "6979c33e-26d5-4a5e-8fba-ef975335cde2",
+          "tool_name": "order_status_investigation",
+          "arguments": {
+            "call_off_number": "SYN-CO-00000214"
+          },
+          "status": "success",
+          "started_at": "2026-12-05T10:39:06.214766+00:00",
+          "execution_ms": 219.258,
+          "error": null
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "latency_ms": 223.02300000001196,
+      "passed": true
+    },
+    {
+      "scenario": 5,
+      "query": "Predict delay risk for order SYN-CO-00005021.",
+      "expected_tool": "order_delay_risk_prediction",
+      "selected_tools": [
+        "order_delay_risk_prediction"
+      ],
+      "selection_correct": true,
+      "execution_success": true,
+      "evidence_count": 1,
+      "tool_events": [
+        {
+          "call_id": "93155128-e68c-4445-9414-64b0884f74d6",
+          "tool_name": "order_delay_risk_prediction",
+          "arguments": {
+            "call_off_number": "SYN-CO-00005021"
+          },
+          "status": "success",
+          "started_at": "2026-12-05T10:39:06.447203+00:00",
+          "execution_ms": 1464.528,
+          "error": null
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "latency_ms": 1467.366100000163,
+      "passed": true
+    },
+    {
+      "scenario": 6,
+      "query": "Explain SOP-INV-002",
+      "expected_tool": "warehouse_sop_retrieval",
+      "selected_tools": [
+        "warehouse_sop_retrieval"
+      ],
+      "selection_correct": true,
+      "execution_success": true,
+      "evidence_count": 5,
+      "tool_events": [
+        {
+          "call_id": "0f2d4197-f409-4d3f-b30b-c7abf5d5419c",
+          "tool_name": "warehouse_sop_retrieval",
+          "arguments": {
+            "query": "Explain SOP-INV-002",
+            "document_id": "SOP-INV-002"
+          },
+          "status": "success",
+          "started_at": "2026-12-05T10:39:07.912771+00:00",
+          "execution_ms": 4040.762,
+          "error": null
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "latency_ms": 4046.3439000000108,
+      "passed": true
+    }
+  ],
+  "operational_passed": 6,
+  "security_checks": {
+    "Unauthorised tool rejected": true,
+    "Unknown argument rejected": true
+  }
+}

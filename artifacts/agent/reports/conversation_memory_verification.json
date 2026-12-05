@@ -1,0 +1,107 @@
+{
+  "checks_passed": 19,
+  "total_checks": 19,
+  "checks": {
+    "Initial inventory investigation": true,
+    "Material reference resolution": true,
+    "Second material follow-up": true,
+    "Fresh execution counters": true,
+    "Fresh evidence per request": true,
+    "Explicit order switches context": true,
+    "Order reference resolution": true,
+    "Historical risk answer": true,
+    "Missing material context clarified": true,
+    "Independent conversation identifiers": true,
+    "Session isolation": true,
+    "Conversation history retained": true,
+    "Original follow-up preserved": true,
+    "Resolved follow-up retained": true,
+    "Unique request identifiers": true,
+    "Missing order reference clarified": true,
+    "History limit enforced": true,
+    "Ambiguous material context not selected": true,
+    "Conversation reset": true
+  },
+  "scenarios": [
+    {
+      "query": "Show inventory for SYN-CT-00176.",
+      "resolved_query": "Show inventory for SYN-CT-00176.",
+      "context_used": false,
+      "status": "completed",
+      "selected_tools": [
+        "inventory_lookup"
+      ],
+      "tool_calls": 1,
+      "evidence_count": 1,
+      "latency_ms": 250.119
+    },
+    {
+      "query": "Show its movement history.",
+      "resolved_query": "Show historical stock movements for SKU SYN-CT-00176.",
+      "context_used": true,
+      "status": "completed",
+      "selected_tools": [
+        "stock_movement_analysis"
+      ],
+      "tool_calls": 1,
+      "evidence_count": 1,
+      "latency_ms": 46.975
+    },
+    {
+      "query": "How much of it is available?",
+      "resolved_query": "Check available stock for SYN-CT-00176.",
+      "context_used": true,
+      "status": "completed",
+      "selected_tools": [
+        "inventory_lookup"
+      ],
+      "tool_calls": 1,
+      "evidence_count": 1,
+      "latency_ms": 85.283
+    },
+    {
+      "query": "Track order SYN-CO-00005021.",
+      "resolved_query": "Track order SYN-CO-00005021.",
+      "context_used": false,
+      "status": "completed",
+      "selected_tools": [
+        "order_status_investigation"
+      ],
+      "tool_calls": 1,
+      "evidence_count": 1,
+      "latency_ms": 67.685
+    },
+    {
+      "query": "What is its delay risk?",
+      "resolved_query": "Predict delay risk for order SYN-CO-00005021.",
+      "context_used": true,
+      "status": "completed",
+      "selected_tools": [
+        "order_delay_risk_prediction"
+      ],
+      "tool_calls": 1,
+      "evidence_count": 1,
+      "latency_ms": 334.41
+    },
+    {
+      "query": "Show its movement history.",
+      "resolved_query": "Show its movement history.",
+      "context_used": false,
+      "status": "clarification_required",
+      "selected_tools": [],
+      "tool_calls": 0,
+      "evidence_count": 0,
+      "latency_ms": 0.071
+    },
+    {
+      "query": "Where is my customer order?",
+      "resolved_query": "Where is my customer order?",
+      "context_used": false,
+      "status": "clarification_required",
+      "selected_tools": [],
+      "tool_calls": 0,
+      "evidence_count": 0,
+      "latency_ms": 0.03
+    }
+  ]
+}

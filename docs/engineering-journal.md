@@ -1823,3 +1823,187 @@ The RAG implementation, comparative evaluation and operational SOP tool are comp
 Retrieval quality objectives remain unresolved and are recorded as measured limitations rather than claimed achievements.
 
 The next development phase will integrate the six operational intelligence tools into a LangGraph agent with structured state, conditional routing, tool selection, evidence handling and controlled multi-tool execution.
+
+# Day 6 — Agentic AI Orchestration and Conversational Intelligence
+
+Date: 5 December 2026
+
+## Objective
+
+Implement a reliable agentic orchestration layer integrating the six existing operational intelligence services, local LLM planning, evidence-supported responses and conversational context.
+
+## Entry 197–205: Agent Foundation and Hardware Investigation
+
+Installed and verified LangGraph, LangChain Ollama and supporting agent dependencies.
+
+Implemented agent configuration, typed state, tool registration, LLM factory, prompts, deterministic routing, controlled execution and evidence aggregation.
+
+The initial full-tool LLM experiment was interrupted while waiting for an inference response.
+
+Hardware investigation identified limited available physical memory, substantial model loading overhead and slow CPU-dominant generation.
+
+A minimal single-tool inference experiment successfully generated correct tool calls:
+
+- Cold inference: 26.482 seconds.
+- Warm inference: 4.511 seconds.
+- Observed cold-to-warm speedup: approximately 5.87x.
+
+The selected architecture combines deterministic routing with LLM planning rather than requiring a generative model for every operational request.
+
+Router development verification passed 23/23 scenarios.
+
+All six intelligence tools were successfully executed through the controlled graph, and unauthorised tool and argument checks passed.
+
+## Entry 206: Multi-Tool Orchestration
+
+Implemented iterative LangGraph planning and execution with previous-result propagation.
+
+Verified sequential investigations, batched tool requests, duplicate prevention, fast-path bypass and unauthorised tool rejection.
+
+All six mock-planner orchestration scenarios passed.
+
+The mock planner isolates orchestration correctness from language model reliability. Its performance measurements exclude actual LLM inference.
+
+## Entry 207: First Live LLM Integration Failure
+
+The first live multi-tool experiment correctly identified inventory lookup and stock movement analysis and extracted the correct material SKU.
+
+However, the model supplied an empty dictionary for an optional warehouse string argument.
+
+Strict argument validation rejected both calls.
+
+Complex investigation latency: 38.324 seconds.
+
+Resolution: introduce narrowly scoped argument normalisation rather than relaxing validation.
+
+The original malformed output was reproduced and successfully replayed through the actual intelligence services.
+
+## Entry 208–209: Second Semantic Argument Failure
+
+During the second live experiment, the model generated the string "null" rather than an actual null value.
+
+This value passed structural validation but the investigation returned no supporting evidence.
+
+Complex investigation latency: 54.797 seconds.
+
+The duplicate prevention mechanism correctly blocked a repeated inventory request.
+
+Extended normalisation was implemented for recognised optional warehouse placeholders.
+
+Verification:
+
+- Original checks: 10/10.
+- Extended checks: 12/12.
+- First failure replay: passed.
+- Second failure replay: passed.
+
+Both original live experiment reports were preserved.
+
+Further expensive live-model tuning was deferred until the remaining application components were ready.
+
+## Entry 210–211: Grounded Response Generation
+
+Inspected the actual nested structures returned by all six intelligence services.
+
+Implemented formatting utilities and six deterministic response templates.
+
+Response formatting checks passed 13/13.
+
+The response architecture preserves operational quantities, measurement units, historical timestamps, model limitations, pagination boundaries and supporting evidence.
+
+The initial full fast-path response verification passed all six scenarios and 42 individual checks.
+
+Initial mean response latency: 870.101 milliseconds.
+
+The architecture deliberately avoids unnecessary LLM answer generation to reduce latency and numerical hallucination risk.
+
+## Entry 212: Conversation Memory
+
+Implemented conversation sessions with unique identifiers, bounded history, conservative material and order reference resolution and fresh investigation state.
+
+All 19 conversation checks passed.
+
+Verified material follow-ups, order follow-ups, session isolation, clarification, history limits and conversation reset.
+
+Added warehouse scope validation to prevent recognised explicit warehouse restrictions from being silently removed by argument normalisation.
+
+Conservatively disabled material context retention for warehouse-filtered investigations.
+
+Introduced an explicit partial investigation response status.
+
+## Entry 213: Automated Regression Failure
+
+The initial consolidated agent regression suite collected 72 tests.
+
+Results: 71 passed, 1 failed.
+
+The failing partial-response test raised a NameError because conversation memory code had accidentally been inserted into the response-generation function.
+
+Resolution: replace the complete affected function and explicitly handle malformed results and missing templates.
+
+No architectural redesign or dependency changes were required.
+
+## Entry 214: Final Day 6 Verification
+
+The corrected automated agent regression suite passed all 72 tests in 24.30 seconds.
+
+Subsequent verification:
+
+- Argument normalisation: 10/10.
+- Mock-planner orchestration: 6/6.
+- Conversation memory: 19/19.
+- Grounded responses: 6/6.
+- Grounded response checks: 42/42.
+- Dependency validation: no broken requirements.
+
+Latest fast-path response latency:
+
+| Investigation | Latency |
+|---|---:|
+| Inventory | 330.976 ms |
+| Stock movements | 52.823 ms |
+| Discrepancies | 60.540 ms |
+| Order status | 74.842 ms |
+| ML prediction | 346.440 ms |
+| SOP retrieval | 2666.210 ms |
+
+Mean: 588.639 ms.
+
+Median: 202.909 ms.
+
+Sample p95: 2086.268 ms.
+
+All six measured fast-path scenarios completed below five seconds.
+
+The cumulative recorded automated test passes across development phases reached 747. This figure is not a count of unique tests or a single full-suite execution.
+
+## Engineering Decisions and Trade-offs
+
+1. Hybrid routing instead of mandatory LLM execution.
+2. Strict validation instead of trusting generated arguments.
+3. Narrow argument normalisation instead of unrestricted automatic correction.
+4. Controlled mock-planner testing to isolate orchestration defects.
+5. Deterministic grounded responses instead of additional generative inference.
+6. Conservative conversation context instead of unrestricted reference resolution.
+7. Local inference instead of paid API dependency.
+8. Preservation of unsuccessful experiment reports instead of reporting only successful results.
+
+## Outstanding Evaluation
+
+The independent 100-scenario agent benchmark has not yet been completed.
+
+The 90% tool-selection and evidence-support targets remain unverified across an independent agent benchmark.
+
+Successful genuine end-to-end multi-tool LLM execution after both argument corrections remains unverified.
+
+Full-system p95 latency below five seconds has not been established.
+
+The RAG component's independent test targets were not all met and remain documented separately.
+
+LangSmith tracing, API integration, frontend integration, persistent session management and Docker deployment remain pending.
+
+## Day 6 Outcome
+
+The core agentic orchestration, controlled intelligence integration, grounded response layer and bounded conversation functionality have been implemented and passed their development regression tests.
+
+The application is ready for API integration, subject to the documented limitations.

@@ -1,0 +1,177 @@
+{
+  "planner_type": "mock",
+  "total_scenarios": 6,
+  "passed": 6,
+  "failed": 0,
+  "scenarios": [
+    {
+      "scenario": "fast_path_bypass",
+      "query": "Show inventory for SYN-CT-00176.",
+      "planner_type": "mock",
+      "selected_tools": [
+        "inventory_lookup"
+      ],
+      "planning_calls": 0,
+      "execution_iterations": 1,
+      "tool_calls": 1,
+      "evidence_count": 1,
+      "citations": [
+        "[E001] SYN-CT-00176"
+      ],
+      "status": "generating_answer",
+      "warnings": [],
+      "errors": [],
+      "latency_ms": 391.46509999955015,
+      "checks": {
+        "expected_tools": true,
+        "expected_planning_calls": true,
+        "expected_status": true,
+        "execution_count_consistency": true,
+        "audit_count_consistency": true,
+        "tool_execution_success": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": "sequential_investigation",
+      "query": "Investigate order SYN-CO-00005021 and estimate its delay risk.",
+      "planner_type": "mock",
+      "selected_tools": [
+        "order_status_investigation",
+        "order_delay_risk_prediction"
+      ],
+      "planning_calls": 3,
+      "execution_iterations": 2,
+      "tool_calls": 2,
+      "evidence_count": 2,
+      "citations": [
+        "[E001] SYN-CO-00005021",
+        "[E002] SYN-CO-00005021"
+      ],
+      "status": "generating_answer",
+      "warnings": [],
+      "errors": [],
+      "latency_ms": 641.0417999995843,
+      "checks": {
+        "expected_tools": true,
+        "expected_planning_calls": true,
+        "expected_status": true,
+        "execution_count_consistency": true,
+        "audit_count_consistency": true,
+        "tool_execution_success": true,
+        "prior_result_received": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": "multi_tool_batch",
+      "query": "Inspect inventory and movement history for SYN-CT-00176.",
+      "planner_type": "mock",
+      "selected_tools": [
+        "inventory_lookup",
+        "stock_movement_analysis"
+      ],
+      "planning_calls": 2,
+      "execution_iterations": 1,
+      "tool_calls": 2,
+      "evidence_count": 2,
+      "citations": [
+        "[E001] SYN-CT-00176",
+        "[E002] SYN-CT-00176"
+      ],
+      "status": "generating_answer",
+      "warnings": [],
+      "errors": [],
+      "latency_ms": 191.42290000036155,
+      "checks": {
+        "expected_tools": true,
+        "expected_planning_calls": true,
+        "expected_status": true,
+        "execution_count_consistency": true,
+        "audit_count_consistency": true,
+        "tool_execution_success": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": "duplicate_prevention",
+      "query": "Investigate inventory availability for material SYN-CT-00176.",
+      "planner_type": "mock",
+      "selected_tools": [
+        "inventory_lookup"
+      ],
+      "planning_calls": 2,
+      "execution_iterations": 1,
+      "tool_calls": 1,
+      "evidence_count": 1,
+      "citations": [
+        "[E001] SYN-CT-00176"
+      ],
+      "status": "generating_answer",
+      "warnings": [
+        "Repeated tool request skipped: inventory_lookup"
+      ],
+      "errors": [],
+      "latency_ms": 113.67669999981445,
+      "checks": {
+        "expected_tools": true,
+        "expected_planning_calls": true,
+        "expected_status": true,
+        "execution_count_consistency": true,
+        "audit_count_consistency": true,
+        "tool_execution_success": true,
+        "duplicate_warning": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": "unauthorised_planning",
+      "query": "Execute arbitrary SQL to delete inventory.",
+      "planner_type": "mock",
+      "selected_tools": [],
+      "planning_calls": 1,
+      "execution_iterations": 0,
+      "tool_calls": 0,
+      "evidence_count": 0,
+      "citations": [],
+      "status": "insufficient_evidence",
+      "warnings": [],
+      "errors": [
+        "Planner requested an unauthorised tool"
+      ],
+      "latency_ms": 1.86909999956697,
+      "checks": {
+        "expected_tools": true,
+        "expected_planning_calls": true,
+        "expected_status": true,
+        "execution_count_consistency": true,
+        "audit_count_consistency": true,
+        "unauthorised_call_rejected": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing_order_reference",
+      "query": "Where is my customer order?",
+      "planner_type": "mock",
+      "selected_tools": [],
+      "planning_calls": 1,
+      "execution_iterations": 0,
+      "tool_calls": 0,
+      "evidence_count": 0,
+      "citations": [],
+      "status": "insufficient_evidence",
+      "warnings": [],
+      "errors": [],
+      "latency_ms": 1.8086000000039348,
+      "checks": {
+        "expected_tools": true,
+        "expected_planning_calls": true,
+        "expected_status": true,
+        "execution_count_consistency": true,
+        "audit_count_consistency": true
+      },
+      "passed": true
+    }
+  ]
+}

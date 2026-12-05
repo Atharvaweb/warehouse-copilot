@@ -1,0 +1,243 @@
+{
+  "model": "llama3.2:3b",
+  "planner_type": "real_llm",
+  "planned_scenarios": 2,
+  "completed_scenarios": 2,
+  "passed": 1,
+  "total_planning_requests": 2,
+  "scenarios": [
+    {
+      "scenario_id": "LIVE-001",
+      "query": "Show inventory for SYN-CT-00176.",
+      "expected_tools": [
+        "inventory_lookup"
+      ],
+      "selected_tools": [
+        "inventory_lookup"
+      ],
+      "selection_correct": true,
+      "arguments_correct": true,
+      "execution_success": true,
+      "planning_calls": 0,
+      "execution_iterations": 1,
+      "tool_call_count": 1,
+      "evidence_count": 1,
+      "citations": [
+        "[E001] SYN-CT-00176"
+      ],
+      "status": "generating_answer",
+      "errors": [],
+      "warnings": [],
+      "latency_seconds": 0.3689470999997866,
+      "planning_events": [],
+      "passed": true
+    },
+    {
+      "scenario_id": "LIVE-002",
+      "query": "I need to understand both the inventory availability and historical stock movements for SYN-CT-00176.",
+      "expected_tools": [
+        "inventory_lookup",
+        "stock_movement_analysis"
+      ],
+      "selected_tools": [
+        "inventory_lookup",
+        "stock_movement_analysis"
+      ],
+      "selection_correct": true,
+      "arguments_correct": true,
+      "execution_success": false,
+      "planning_calls": 2,
+      "execution_iterations": 1,
+      "tool_call_count": 2,
+      "evidence_count": 0,
+      "citations": [],
+      "status": "insufficient_evidence",
+      "errors": [],
+      "warnings": [
+        "Repeated tool request skipped: inventory_lookup"
+      ],
+      "latency_seconds": 54.796907800000554,
+      "planning_events": [
+        {
+          "status": "success",
+          "latency_seconds": 37.533696899999995,
+          "tool_calls": [
+            {
+              "name": "inventory_lookup",
+              "args": {
+                "sku": "SYN-CT-00176",
+                "warehouse": "null"
+              },
+              "id": "95090bde-6548-4fbb-8c59-17cc3d3d5f09",
+              "type": "tool_call"
+            },
+            {
+              "name": "stock_movement_analysis",
+              "args": {
+                "sku": "SYN-CT-00176",
+                "warehouse": "null"
+              },
+              "id": "dee7ec10-d3f4-4dfc-a424-36804c2f794a",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "content": "",
+          "usage_metadata": {
+            "input_tokens": 878,
+            "output_tokens": 59,
+            "total_tokens": 937
+          },
+          "response_metadata": {
+            "model": "llama3.2:3b",
+            "created_at": "2026-12-05T11:12:01.5004516Z",
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 35422734100,
+            "load_duration": 18378246900,
+            "prompt_eval_count": 878,
+            "prompt_eval_duration": 4462698000,
+            "eval_count": 59,
+            "eval_duration": 12457632000,
+            "logprobs": null,
+            "model_name": "llama3.2:3b",
+            "model_provider": "ollama"
+          }
+        },
+        {
+          "status": "success",
+          "latency_seconds": 16.52951050000047,
+          "tool_calls": [
+            {
+              "name": "inventory_lookup",
+              "args": {
+                "limit": 20,
+                "offset": 0,
+                "sku": "SYN-CT-00176",
+                "search": null,
+                "category": null,
+                "warehouse": "null",
+                "include_zero_stock": false
+              },
+              "id": "87e5502d-275c-4e06-aa79-324cccf65771",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "content": "",
+          "usage_metadata": {
+            "input_tokens": 1088,
+            "output_tokens": 58,
+            "total_tokens": 1146
+          },
+          "response_metadata": {
+            "model": "llama3.2:3b",
+            "created_at": "2026-12-05T11:12:18.747481Z",
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 16490162000,
+            "load_duration": 165149400,
+            "prompt_eval_count": 1088,
+            "prompt_eval_duration": 1817236000,
+            "eval_count": 58,
+            "eval_duration": 14426247000,
+            "logprobs": null,
+            "model_name": "llama3.2:3b",
+            "model_provider": "ollama"
+          }
+        }
+      ],
+      "passed": false
+    }
+  ],
+  "all_planning_events": [
+    {
+      "status": "success",
+      "latency_seconds": 37.533696899999995,
+      "tool_calls": [
+        {
+          "name": "inventory_lookup",
+          "args": {
+            "sku": "SYN-CT-00176",
+            "warehouse": "null"
+          },
+          "id": "95090bde-6548-4fbb-8c59-17cc3d3d5f09",
+          "type": "tool_call"
+        },
+        {
+          "name": "stock_movement_analysis",
+          "args": {
+            "sku": "SYN-CT-00176",
+            "warehouse": "null"
+          },
+          "id": "dee7ec10-d3f4-4dfc-a424-36804c2f794a",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "content": "",
+      "usage_metadata": {
+        "input_tokens": 878,
+        "output_tokens": 59,
+        "total_tokens": 937
+      },
+      "response_metadata": {
+        "model": "llama3.2:3b",
+        "created_at": "2026-12-05T11:12:01.5004516Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 35422734100,
+        "load_duration": 18378246900,
+        "prompt_eval_count": 878,
+        "prompt_eval_duration": 4462698000,
+        "eval_count": 59,
+        "eval_duration": 12457632000,
+        "logprobs": null,
+        "model_name": "llama3.2:3b",
+        "model_provider": "ollama"
+      }
+    },
+    {
+      "status": "success",
+      "latency_seconds": 16.52951050000047,
+      "tool_calls": [
+        {
+          "name": "inventory_lookup",
+          "args": {
+            "limit": 20,
+            "offset": 0,
+            "sku": "SYN-CT-00176",
+            "search": null,
+            "category": null,
+            "warehouse": "null",
+            "include_zero_stock": false
+          },
+          "id": "87e5502d-275c-4e06-aa79-324cccf65771",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "content": "",
+      "usage_metadata": {
+        "input_tokens": 1088,
+        "output_tokens": 58,
+        "total_tokens": 1146
+      },
+      "response_metadata": {
+        "model": "llama3.2:3b",
+        "created_at": "2026-12-05T11:12:18.747481Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 16490162000,
+        "load_duration": 165149400,
+        "prompt_eval_count": 1088,
+        "prompt_eval_duration": 1817236000,
+        "eval_count": 58,
+        "eval_duration": 14426247000,
+        "logprobs": null,
+        "model_name": "llama3.2:3b",
+        "model_provider": "ollama"
+      }
+    }
+  ]
+}
