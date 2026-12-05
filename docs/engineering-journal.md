@@ -2336,3 +2336,364 @@ Known limitations:
 
 Next phase:
 Day 8 — React and Tailwind CSS frontend development.
+
+
+---
+
+# Day 8 — Professional Frontend Development
+
+Date: 2026-12-05
+
+## Entry 227 — Frontend Environment
+
+Node.js: v24.22.0.
+npm: 11.19.1.
+
+Existing frontend directory was empty.
+
+Physical RAM: 7.75 GB.
+Available RAM: 0.85 GB.
+
+No active Ollama models.
+
+Selected React, TypeScript, Vite and Tailwind CSS.
+
+## Entry 228 — Frontend Initialisation
+
+Initialised frontend using create-vite 9.4.0.
+
+Selected ESLint instead of Oxlint.
+
+Declined optional Vite DevTools.
+
+Installed frontend dependencies and Tailwind
+Vite integration.
+
+npm audit reported zero vulnerabilities.
+
+Initial production build: 2.62 seconds.
+Initial development server startup: 727 ms.
+Initial compressed bundle: 75.41 kB.
+
+## Entry 229 — Design System
+
+Implemented a reusable dark operational theme.
+
+Created semantic design tokens for backgrounds,
+surfaces, borders, text and operational statuses.
+
+Verified Tailwind styling and Lucide icons
+through the initial frontend screen.
+
+## Entry 230 — Backend Connectivity
+
+Created TypeScript API contracts and a centralised
+Fetch client.
+
+Verified browser connectivity to FastAPI.
+
+All five dependency checks passed.
+
+Retrieved operational metrics:
+
+- 3 warehouses.
+- 800 material SKUs.
+- 6000 customer orders.
+- 6 registered intelligence tools.
+
+Decision:
+Reuse backend APIs rather than duplicate
+warehouse intelligence in the frontend.
+
+## Entry 231 — Conversation State
+
+Created application navigation, sidebar, header,
+chat composer and conversation message components.
+
+Implemented a custom conversation hook.
+
+Added local duplicate submission protection.
+
+Bound structured response caching to 50 responses.
+
+Alternative considered:
+Redux or another global state library.
+
+Decision:
+Custom hooks were sufficient for the application.
+
+## Entry 232 — React Hooks Linting Failure
+
+Initial production build passed.
+
+ESLint reported one error:
+
+react-hooks/set-state-in-effect
+
+Affected file:
+src/hooks/useConversations.ts
+
+Root cause:
+An effect-called function performed an indirect
+state update that triggered the lint rule.
+
+Resolution:
+Separate asynchronous API retrieval from the
+state update using explicit Promise callbacks.
+
+Guard state updates after request cancellation.
+
+No lint rule was disabled.
+
+Verified:
+ESLint passed.
+Production build passed in 1.85 seconds.
+
+## Entry 233 — Conversational Workspace
+
+Implemented permanent application shell and
+React Router navigation.
+
+Added welcome prompts, message submission,
+Markdown rendering and investigation loading states.
+
+Implemented readiness polling every 60 seconds.
+
+## Entry 234 — Investigation Inspector
+
+Implemented structured investigation inspection.
+
+Displayed real tool activity, arguments, evidence,
+citations, execution durations and context resolution.
+
+The interface exposes execution records,
+not private model reasoning.
+
+## Entry 235 — Live Conversational Verification
+
+Verified context-aware warehouse investigation
+through the actual browser interface.
+
+Follow-up query:
+Show its movement history.
+
+Resolved SKU:
+SYN-CT-00176.
+
+Returned aggregate movement count: 40.
+
+Observed stock movement tool duration: 54.62 ms.
+
+Evidence and agent activity visually verified.
+
+## Entry 236 — Operational Dashboard
+
+Implemented reusable metric and chart components.
+
+Integrated Recharts for operational visualisations.
+
+Dashboard data retrieved dynamically from
+the existing backend service.
+
+Implemented warehouse filtering and stale
+request cancellation.
+
+Preserved historical data interpretation notes.
+
+## Entry 237 — Dashboard Route Error
+
+Observed duplicate JSX element property.
+
+Root cause:
+Incomplete replacement of the previous
+dashboard route.
+
+The previous LayoutDashboard reference also
+remained after removing its import.
+
+Resolution:
+Replace the entire previous route.
+
+Dashboard rendering verified.
+
+Observed production build: 5.09 seconds.
+
+## Entry 238 — ML Visualisation
+
+Implemented an SVG model risk gauge.
+
+Extracted prediction values from actual
+machine learning evidence.
+
+Included model classification threshold,
+historical feature snapshot and operational
+progress indicators.
+
+Handled missing and invalid values explicitly.
+
+## Entry 239 — Live ML Verification
+
+Verified order SYN-CO-00005027.
+
+Displayed risk score: 6.22%.
+Classification: LOW.
+Investigation duration: approximately 29.7 ms.
+Tool calls: 1.
+Iterations: 1.
+Evidence sources: 1.
+
+The model score remains uncalibrated.
+
+The prediction is historical and synthetic.
+
+## Entry 240 — System Monitoring
+
+Implemented dedicated system monitoring page.
+
+Exposed dependency status, execution duration,
+registered tools, tool schemas, agent limits
+and conversation configuration.
+
+Retained explicit readiness limitations.
+
+## Entry 241 — System Route Reference Error
+
+Observed unresolved Activity and
+BackendConnection references.
+
+Root cause:
+Old system route JSX remained after
+removing its imports.
+
+Resolution:
+Replace the entire system route with
+the dedicated SystemPage component.
+
+Developer confirmed completion of browser
+acceptance checks.
+
+## Entry 242 — Functional Acceptance
+
+Developer reported completion of the frontend
+acceptance checklist covering conversations,
+warehouse filtering, chart interactions,
+SOP retrieval, risk assessments and monitoring.
+
+Verification type: manual acceptance.
+
+No automated browser test suite was executed.
+
+## Entry 243 — Bundle Optimisation
+
+Implemented route-based code splitting using
+React.lazy and Suspense.
+
+Dashboard and system pages are loaded on demand.
+
+Alternative:
+Manual vendor chunk configuration.
+
+Decision:
+Route-based splitting aligns with the
+application navigation architecture.
+
+## Entry 244 — Tailwind Editor Warning
+
+Observed warning:
+
+Unknown at rule @theme.
+
+Root cause:
+VS Code standard CSS validation did not
+recognise the Tailwind-specific directive.
+
+Resolution:
+Installed Tailwind CSS IntelliSense and
+configured Tailwind CSS language association.
+
+An invalid JSON configuration was initially
+created by adding a second root object.
+
+Corrected the JSON while preserving existing
+Python and Conda settings.
+
+## Entry 245 — Cosmetic Warning Triage
+
+Tailwind IntelliSense reported eight canonical
+class naming suggestions.
+
+These were not compiler or runtime errors.
+
+Decision:
+Retain equivalent existing utility classes and
+prioritise functional engineering work.
+
+No CSS validation rules were disabled.
+
+## Entry 246 — Final Frontend Verification
+
+Production build passed in 1.91 seconds.
+
+Modules transformed: 3085.
+
+ESLint: no errors reported.
+
+npm audit: zero vulnerabilities reported.
+
+Final emitted assets:
+
+Main JavaScript: 466.58 kB.
+Dashboard JavaScript: 468.93 kB.
+System JavaScript: 10.79 kB.
+Shared JavaScript: 0.35 kB.
+CSS: 25.25 kB.
+HTML: 0.42 kB.
+
+Total emitted size: 972.32 kB.
+Total gzipped size: 286.20 kB.
+
+Lazy-loaded page chunks: 479.72 kB.
+
+Approximately 50.7% of emitted JavaScript
+is contained in the two deferred page chunks.
+
+No complete pre-optimisation baseline was
+recorded, so an exact measured download
+reduction is not claimed.
+
+Verified Git exclusions for node_modules
+and dist.
+
+## Day 8 Summary
+
+Delivered a professional full-stack
+warehouse intelligence frontend.
+
+Integrated conversational investigations,
+operational analytics, evidence inspection,
+agent activity, historical ML risk visualisation
+and system monitoring.
+
+Key trade-offs:
+
+- Custom hooks instead of Redux.
+- Native Fetch instead of Axios.
+- Browser memory instead of persistent
+  structured evidence storage.
+- Structured responses instead of streaming.
+- Route-based lazy loading.
+- Lightweight SVG risk visualisation.
+
+Known limitations:
+
+- Manual rather than automated browser testing.
+- No authentication.
+- No persistent structured evidence.
+- No runtime validation of all API payloads.
+- General LLM planning reliability outstanding.
+- Final agent evaluation outstanding.
+
+Next phase:
+
+Day 9 — Agent evaluation, LangSmith
+observability and Docker deployment.

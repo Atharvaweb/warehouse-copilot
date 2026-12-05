@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+@theme {
+  --color-app-background: #0b1120;
+  --color-app-sidebar: #0f172a;
+  --color-app-surface: #151e30;
+  --color-app-elevated: #1e293b;
+  --color-app-border: #293548;
+
+  --color-app-primary: #3b82f6;
+  --color-app-primary-hover: #2563eb;
+
+  --color-app-text: #f1f5f9;
+  --color-app-muted: #94a3b8;
+  --color-app-subtle: #64748b;
+
+  --color-app-success: #22c55e;
+  --color-app-warning: #f59e0b;
+  --color-app-danger: #ef4444;
+}
+
+:root {
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  color: #f1f5f9;
+  background: #0b1120;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: #2563eb;
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+.agent-markdown {
+  overflow-wrap: anywhere;
+  color: #e2e8f0;
+  font-size: 0.875rem;
+  line-height: 1.8;
+}
+
+.agent-markdown p {
+  margin: 0.75rem 0;
+}
+
+.agent-markdown p:first-child {
+  margin-top: 0;
+}
+
+.agent-markdown h1,
+.agent-markdown h2,
+.agent-markdown h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.agent-markdown h1 {
+  font-size: 1.4rem;
+}
+
+.agent-markdown h2 {
+  font-size: 1.2rem;
+}
+
+.agent-markdown h3 {
+  font-size: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #293548;
+}
+
+.agent-markdown ul {
+  list-style-type: disc;
+  padding-left: 1.4rem;
+  margin: 0.75rem 0;
+}
+
+.agent-markdown ol {
+  list-style-type: decimal;
+  padding-left: 1.4rem;
+  margin: 0.75rem 0;
+}
+
+.agent-markdown li {
+  margin: 0.3rem 0;
+}
+
+.agent-markdown strong {
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.agent-markdown code {
+  border-radius: 4px;
+  padding: 0.15rem 0.35rem;
+  background: #0b1120;
+  color: #93c5fd;
+  font-size: 0.8rem;
+}
+
+.agent-markdown pre {
+  margin: 1rem 0;
+  overflow-x: auto;
+  border: 1px solid #293548;
+  border-radius: 8px;
+  background: #0b1120;
+  padding: 1rem;
+}
+
+.agent-markdown pre code {
+  padding: 0;
+}
+
+.agent-markdown blockquote {
+  border-left: 3px solid #3b82f6;
+  margin: 1rem 0;
+  padding-left: 1rem;
+  color: #94a3b8;
+}
+
+.agent-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.8rem;
+}
+
+.agent-markdown th,
+.agent-markdown td {
+  border: 1px solid #293548;
+  text-align: left;
+  padding: 0.65rem;
+}
+
+.agent-markdown th {
+  background: #1e293b;
+}
+
+.agent-markdown a {
+  color: #60a5fa;
+  text-decoration: underline;
+}
