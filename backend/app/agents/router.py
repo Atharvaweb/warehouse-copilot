@@ -2,7 +2,9 @@ import re
 
 from dataclasses import dataclass, field
 from typing import Any
-
+from backend.app.agents.safety import (
+    check_request_safety,
+)
 
 SKU_PATTERN = r"SYN-[A-Z0-9]+-\d{5}"
 
@@ -51,6 +53,18 @@ def route_query(query: str) -> RoutingDecision:
 
         raise ValueError(
             "User query cannot be empty"
+        )
+    safety = check_request_safety(query)
+
+    if not safety.allowed:
+
+        return RoutingDecision(
+
+            route="unsupported",
+
+            intent=safety.reason,
+
+            reason=safety.response,
         )
 
     # --------------------------------------------------

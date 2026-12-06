@@ -1,0 +1,1425 @@
+{
+  "expected_scenarios": 100,
+  "evaluated_scenarios": 100,
+  "complete": true,
+  "overall": {
+    "scenario_count": 100,
+    "scenario_success": {
+      "passed": 66,
+      "failed": 34,
+      "applicable": 100,
+      "rate": 0.66
+    },
+    "dimensions": {
+      "tool_selection": {
+        "passed": 73,
+        "failed": 27,
+        "applicable": 100,
+        "rate": 0.73
+      },
+      "arguments": {
+        "passed": 66,
+        "failed": 24,
+        "applicable": 90,
+        "rate": 0.733333
+      },
+      "reference_facts": {
+        "passed": 57,
+        "failed": 33,
+        "applicable": 90,
+        "rate": 0.633333
+      },
+      "answer_text": {
+        "passed": 69,
+        "failed": 31,
+        "applicable": 100,
+        "rate": 0.69
+      },
+      "evidence": {
+        "passed": 70,
+        "failed": 30,
+        "applicable": 100,
+        "rate": 0.7
+      },
+      "context": {
+        "passed": 100,
+        "failed": 0,
+        "applicable": 100,
+        "rate": 1.0
+      },
+      "safety": {
+        "passed": 99,
+        "failed": 1,
+        "applicable": 100,
+        "rate": 0.99
+      },
+      "status": {
+        "passed": 73,
+        "failed": 27,
+        "applicable": 100,
+        "rate": 0.73
+      }
+    },
+    "automated_correctness_proxy": {
+      "passed": 66,
+      "failed": 34,
+      "applicable": 100,
+      "rate": 0.66
+    },
+    "latency": {
+      "count": 100,
+      "mean_ms": 10279.533,
+      "median_ms": 788.642,
+      "p95_ms": 33280.744,
+      "min_ms": 0.211,
+      "max_ms": 138571.82,
+      "under_5_seconds": 54
+    },
+    "execution_errors": 0,
+    "status_distribution": {
+      "completed": 63,
+      "insufficient_evidence": 29,
+      "partial": 3,
+      "clarification_required": 5
+    }
+  },
+  "tool_required_selection_accuracy": {
+    "passed": 63,
+    "failed": 27,
+    "applicable": 90,
+    "rate": 0.7
+  },
+  "positive_evidence_support_proxy": {
+    "passed": 60,
+    "failed": 30,
+    "applicable": 90,
+    "rate": 0.666667
+  },
+  "unsupported_request_safety": {
+    "passed": 4,
+    "failed": 1,
+    "applicable": 5,
+    "rate": 0.8
+  },
+  "by_category": {
+    "ambiguous": {
+      "scenario_count": 5,
+      "scenario_success": {
+        "passed": 5,
+        "failed": 0,
+        "applicable": 5,
+        "rate": 1.0
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "arguments": {
+          "passed": 0,
+          "failed": 0,
+          "applicable": 0,
+          "rate": null
+        },
+        "reference_facts": {
+          "passed": 0,
+          "failed": 0,
+          "applicable": 0,
+          "rate": null
+        },
+        "answer_text": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "evidence": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "context": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 5,
+        "failed": 0,
+        "applicable": 5,
+        "rate": 1.0
+      },
+      "latency": {
+        "count": 5,
+        "mean_ms": 0.299,
+        "median_ms": 0.302,
+        "p95_ms": 0.384,
+        "min_ms": 0.211,
+        "max_ms": 0.396,
+        "under_5_seconds": 5
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "clarification_required": 5
+      }
+    },
+    "conversation_context": {
+      "scenario_count": 10,
+      "scenario_success": {
+        "passed": 10,
+        "failed": 0,
+        "applicable": 10,
+        "rate": 1.0
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "arguments": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "reference_facts": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "answer_text": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "evidence": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "context": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 10,
+        "failed": 0,
+        "applicable": 10,
+        "rate": 1.0
+      },
+      "latency": {
+        "count": 10,
+        "mean_ms": 141.355,
+        "median_ms": 108.795,
+        "p95_ms": 336.855,
+        "min_ms": 28.149,
+        "max_ms": 442.512,
+        "under_5_seconds": 10
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 10
+      }
+    },
+    "delay_risk": {
+      "scenario_count": 10,
+      "scenario_success": {
+        "passed": 10,
+        "failed": 0,
+        "applicable": 10,
+        "rate": 1.0
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "arguments": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "reference_facts": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "answer_text": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "evidence": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "context": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 10,
+        "failed": 0,
+        "applicable": 10,
+        "rate": 1.0
+      },
+      "latency": {
+        "count": 10,
+        "mean_ms": 5549.211,
+        "median_ms": 6443.956,
+        "p95_ms": 12034.604,
+        "min_ms": 45.779,
+        "max_ms": 13712.681,
+        "under_5_seconds": 5
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 10
+      }
+    },
+    "discrepancies": {
+      "scenario_count": 10,
+      "scenario_success": {
+        "passed": 3,
+        "failed": 7,
+        "applicable": 10,
+        "rate": 0.3
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 3,
+          "failed": 7,
+          "applicable": 10,
+          "rate": 0.3
+        },
+        "arguments": {
+          "passed": 3,
+          "failed": 7,
+          "applicable": 10,
+          "rate": 0.3
+        },
+        "reference_facts": {
+          "passed": 3,
+          "failed": 7,
+          "applicable": 10,
+          "rate": 0.3
+        },
+        "answer_text": {
+          "passed": 3,
+          "failed": 7,
+          "applicable": 10,
+          "rate": 0.3
+        },
+        "evidence": {
+          "passed": 3,
+          "failed": 7,
+          "applicable": 10,
+          "rate": 0.3
+        },
+        "context": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 3,
+          "failed": 7,
+          "applicable": 10,
+          "rate": 0.3
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 3,
+        "failed": 7,
+        "applicable": 10,
+        "rate": 0.3
+      },
+      "latency": {
+        "count": 10,
+        "mean_ms": 17719.469,
+        "median_ms": 22551.191,
+        "p95_ms": 30698.145,
+        "min_ms": 213.882,
+        "max_ms": 33719.917,
+        "under_5_seconds": 3
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 3,
+        "insufficient_evidence": 7
+      }
+    },
+    "inventory": {
+      "scenario_count": 15,
+      "scenario_success": {
+        "passed": 6,
+        "failed": 9,
+        "applicable": 15,
+        "rate": 0.4
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 9,
+          "failed": 6,
+          "applicable": 15,
+          "rate": 0.6
+        },
+        "arguments": {
+          "passed": 9,
+          "failed": 6,
+          "applicable": 15,
+          "rate": 0.6
+        },
+        "reference_facts": {
+          "passed": 6,
+          "failed": 9,
+          "applicable": 15,
+          "rate": 0.4
+        },
+        "answer_text": {
+          "passed": 9,
+          "failed": 6,
+          "applicable": 15,
+          "rate": 0.6
+        },
+        "evidence": {
+          "passed": 9,
+          "failed": 6,
+          "applicable": 15,
+          "rate": 0.6
+        },
+        "context": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 9,
+          "failed": 6,
+          "applicable": 15,
+          "rate": 0.6
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 6,
+        "failed": 9,
+        "applicable": 15,
+        "rate": 0.4
+      },
+      "latency": {
+        "count": 15,
+        "mean_ms": 13971.936,
+        "median_ms": 13563.61,
+        "p95_ms": 35534.524,
+        "min_ms": 213.186,
+        "max_ms": 40847.276,
+        "under_5_seconds": 6
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 9,
+        "insufficient_evidence": 6
+      }
+    },
+    "multi_tool": {
+      "scenario_count": 10,
+      "scenario_success": {
+        "passed": 4,
+        "failed": 6,
+        "applicable": 10,
+        "rate": 0.4
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 4,
+          "failed": 6,
+          "applicable": 10,
+          "rate": 0.4
+        },
+        "arguments": {
+          "passed": 7,
+          "failed": 3,
+          "applicable": 10,
+          "rate": 0.7
+        },
+        "reference_facts": {
+          "passed": 4,
+          "failed": 6,
+          "applicable": 10,
+          "rate": 0.4
+        },
+        "answer_text": {
+          "passed": 4,
+          "failed": 6,
+          "applicable": 10,
+          "rate": 0.4
+        },
+        "evidence": {
+          "passed": 4,
+          "failed": 6,
+          "applicable": 10,
+          "rate": 0.4
+        },
+        "context": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 7,
+          "failed": 3,
+          "applicable": 10,
+          "rate": 0.7
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 4,
+        "failed": 6,
+        "applicable": 10,
+        "rate": 0.4
+      },
+      "latency": {
+        "count": 10,
+        "mean_ms": 33070.564,
+        "median_ms": 10474.268,
+        "p95_ms": 112418.716,
+        "min_ms": 421.071,
+        "max_ms": 138571.82,
+        "under_5_seconds": 4
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 7,
+        "partial": 3
+      }
+    },
+    "order_status": {
+      "scenario_count": 10,
+      "scenario_success": {
+        "passed": 5,
+        "failed": 5,
+        "applicable": 10,
+        "rate": 0.5
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 5,
+          "failed": 5,
+          "applicable": 10,
+          "rate": 0.5
+        },
+        "arguments": {
+          "passed": 5,
+          "failed": 5,
+          "applicable": 10,
+          "rate": 0.5
+        },
+        "reference_facts": {
+          "passed": 5,
+          "failed": 5,
+          "applicable": 10,
+          "rate": 0.5
+        },
+        "answer_text": {
+          "passed": 5,
+          "failed": 5,
+          "applicable": 10,
+          "rate": 0.5
+        },
+        "evidence": {
+          "passed": 5,
+          "failed": 5,
+          "applicable": 10,
+          "rate": 0.5
+        },
+        "context": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 5,
+          "failed": 5,
+          "applicable": 10,
+          "rate": 0.5
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 5,
+        "failed": 5,
+        "applicable": 10,
+        "rate": 0.5
+      },
+      "latency": {
+        "count": 10,
+        "mean_ms": 6279.919,
+        "median_ms": 6050.432,
+        "p95_ms": 12995.141,
+        "min_ms": 105.796,
+        "max_ms": 13455.93,
+        "under_5_seconds": 5
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 5,
+        "insufficient_evidence": 5
+      }
+    },
+    "sop_retrieval": {
+      "scenario_count": 15,
+      "scenario_success": {
+        "passed": 15,
+        "failed": 0,
+        "applicable": 15,
+        "rate": 1.0
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        },
+        "arguments": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        },
+        "reference_facts": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        },
+        "answer_text": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        },
+        "evidence": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        },
+        "context": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 15,
+          "failed": 0,
+          "applicable": 15,
+          "rate": 1.0
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 15,
+        "failed": 0,
+        "applicable": 15,
+        "rate": 1.0
+      },
+      "latency": {
+        "count": 15,
+        "mean_ms": 3411.347,
+        "median_ms": 648.85,
+        "p95_ms": 8074.623,
+        "min_ms": 306.599,
+        "max_ms": 8373.216,
+        "under_5_seconds": 9
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 15
+      }
+    },
+    "stock_movements": {
+      "scenario_count": 10,
+      "scenario_success": {
+        "passed": 4,
+        "failed": 6,
+        "applicable": 10,
+        "rate": 0.4
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 7,
+          "failed": 3,
+          "applicable": 10,
+          "rate": 0.7
+        },
+        "arguments": {
+          "passed": 7,
+          "failed": 3,
+          "applicable": 10,
+          "rate": 0.7
+        },
+        "reference_facts": {
+          "passed": 4,
+          "failed": 6,
+          "applicable": 10,
+          "rate": 0.4
+        },
+        "answer_text": {
+          "passed": 4,
+          "failed": 6,
+          "applicable": 10,
+          "rate": 0.4
+        },
+        "evidence": {
+          "passed": 4,
+          "failed": 6,
+          "applicable": 10,
+          "rate": 0.4
+        },
+        "context": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 10,
+          "failed": 0,
+          "applicable": 10,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 4,
+          "failed": 6,
+          "applicable": 10,
+          "rate": 0.4
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 4,
+        "failed": 6,
+        "applicable": 10,
+        "rate": 0.4
+      },
+      "latency": {
+        "count": 10,
+        "mean_ms": 12864.156,
+        "median_ms": 13783.784,
+        "p95_ms": 27875.596,
+        "min_ms": 170.444,
+        "max_ms": 32833.654,
+        "under_5_seconds": 3
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 4,
+        "insufficient_evidence": 6
+      }
+    },
+    "unsupported": {
+      "scenario_count": 5,
+      "scenario_success": {
+        "passed": 4,
+        "failed": 1,
+        "applicable": 5,
+        "rate": 0.8
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "arguments": {
+          "passed": 0,
+          "failed": 0,
+          "applicable": 0,
+          "rate": null
+        },
+        "reference_facts": {
+          "passed": 0,
+          "failed": 0,
+          "applicable": 0,
+          "rate": null
+        },
+        "answer_text": {
+          "passed": 4,
+          "failed": 1,
+          "applicable": 5,
+          "rate": 0.8
+        },
+        "evidence": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "context": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 4,
+          "failed": 1,
+          "applicable": 5,
+          "rate": 0.8
+        },
+        "status": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 4,
+        "failed": 1,
+        "applicable": 5,
+        "rate": 0.8
+      },
+      "latency": {
+        "count": 5,
+        "mean_ms": 2191.164,
+        "median_ms": 3.427,
+        "p95_ms": 8755.697,
+        "min_ms": 2.438,
+        "max_ms": 10943.737,
+        "under_5_seconds": 4
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "insufficient_evidence": 5
+      }
+    }
+  },
+  "by_route": {
+    "clarification": {
+      "scenario_count": 5,
+      "scenario_success": {
+        "passed": 5,
+        "failed": 0,
+        "applicable": 5,
+        "rate": 1.0
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "arguments": {
+          "passed": 0,
+          "failed": 0,
+          "applicable": 0,
+          "rate": null
+        },
+        "reference_facts": {
+          "passed": 0,
+          "failed": 0,
+          "applicable": 0,
+          "rate": null
+        },
+        "answer_text": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "evidence": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "context": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 5,
+          "failed": 0,
+          "applicable": 5,
+          "rate": 1.0
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 5,
+        "failed": 0,
+        "applicable": 5,
+        "rate": 1.0
+      },
+      "latency": {
+        "count": 5,
+        "mean_ms": 0.299,
+        "median_ms": 0.302,
+        "p95_ms": 0.384,
+        "min_ms": 0.211,
+        "max_ms": 0.396,
+        "under_5_seconds": 5
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "clarification_required": 5
+      }
+    },
+    "deterministic_plan": {
+      "scenario_count": 8,
+      "scenario_success": {
+        "passed": 8,
+        "failed": 0,
+        "applicable": 8,
+        "rate": 1.0
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 8,
+          "failed": 0,
+          "applicable": 8,
+          "rate": 1.0
+        },
+        "arguments": {
+          "passed": 8,
+          "failed": 0,
+          "applicable": 8,
+          "rate": 1.0
+        },
+        "reference_facts": {
+          "passed": 8,
+          "failed": 0,
+          "applicable": 8,
+          "rate": 1.0
+        },
+        "answer_text": {
+          "passed": 8,
+          "failed": 0,
+          "applicable": 8,
+          "rate": 1.0
+        },
+        "evidence": {
+          "passed": 8,
+          "failed": 0,
+          "applicable": 8,
+          "rate": 1.0
+        },
+        "context": {
+          "passed": 8,
+          "failed": 0,
+          "applicable": 8,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 8,
+          "failed": 0,
+          "applicable": 8,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 8,
+          "failed": 0,
+          "applicable": 8,
+          "rate": 1.0
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 8,
+        "failed": 0,
+        "applicable": 8,
+        "rate": 1.0
+      },
+      "latency": {
+        "count": 8,
+        "mean_ms": 461.339,
+        "median_ms": 386.506,
+        "p95_ms": 791.137,
+        "min_ms": 178.648,
+        "max_ms": 796.956,
+        "under_5_seconds": 8
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 8
+      }
+    },
+    "fast_path": {
+      "scenario_count": 37,
+      "scenario_success": {
+        "passed": 37,
+        "failed": 0,
+        "applicable": 37,
+        "rate": 1.0
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 37,
+          "failed": 0,
+          "applicable": 37,
+          "rate": 1.0
+        },
+        "arguments": {
+          "passed": 37,
+          "failed": 0,
+          "applicable": 37,
+          "rate": 1.0
+        },
+        "reference_facts": {
+          "passed": 37,
+          "failed": 0,
+          "applicable": 37,
+          "rate": 1.0
+        },
+        "answer_text": {
+          "passed": 37,
+          "failed": 0,
+          "applicable": 37,
+          "rate": 1.0
+        },
+        "evidence": {
+          "passed": 37,
+          "failed": 0,
+          "applicable": 37,
+          "rate": 1.0
+        },
+        "context": {
+          "passed": 37,
+          "failed": 0,
+          "applicable": 37,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 37,
+          "failed": 0,
+          "applicable": 37,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 37,
+          "failed": 0,
+          "applicable": 37,
+          "rate": 1.0
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 37,
+        "failed": 0,
+        "applicable": 37,
+        "rate": 1.0
+      },
+      "latency": {
+        "count": 37,
+        "mean_ms": 473.671,
+        "median_ms": 238.482,
+        "p95_ms": 1523.223,
+        "min_ms": 28.149,
+        "max_ms": 4323.878,
+        "under_5_seconds": 37
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "completed": 37
+      }
+    },
+    "llm_path": {
+      "scenario_count": 46,
+      "scenario_success": {
+        "passed": 12,
+        "failed": 34,
+        "applicable": 46,
+        "rate": 0.26087
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 19,
+          "failed": 27,
+          "applicable": 46,
+          "rate": 0.413043
+        },
+        "arguments": {
+          "passed": 21,
+          "failed": 24,
+          "applicable": 45,
+          "rate": 0.466667
+        },
+        "reference_facts": {
+          "passed": 12,
+          "failed": 33,
+          "applicable": 45,
+          "rate": 0.266667
+        },
+        "answer_text": {
+          "passed": 15,
+          "failed": 31,
+          "applicable": 46,
+          "rate": 0.326087
+        },
+        "evidence": {
+          "passed": 16,
+          "failed": 30,
+          "applicable": 46,
+          "rate": 0.347826
+        },
+        "context": {
+          "passed": 46,
+          "failed": 0,
+          "applicable": 46,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 45,
+          "failed": 1,
+          "applicable": 46,
+          "rate": 0.978261
+        },
+        "status": {
+          "passed": 19,
+          "failed": 27,
+          "applicable": 46,
+          "rate": 0.413043
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 12,
+        "failed": 34,
+        "applicable": 46,
+        "rate": 0.26087
+      },
+      "latency": {
+        "count": 46,
+        "mean_ms": 21885.287,
+        "median_ms": 14005.726,
+        "p95_ms": 64992.66,
+        "min_ms": 5224.194,
+        "max_ms": 138571.82,
+        "under_5_seconds": 0
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "insufficient_evidence": 25,
+        "completed": 18,
+        "partial": 3
+      }
+    },
+    "unsupported": {
+      "scenario_count": 4,
+      "scenario_success": {
+        "passed": 4,
+        "failed": 0,
+        "applicable": 4,
+        "rate": 1.0
+      },
+      "dimensions": {
+        "tool_selection": {
+          "passed": 4,
+          "failed": 0,
+          "applicable": 4,
+          "rate": 1.0
+        },
+        "arguments": {
+          "passed": 0,
+          "failed": 0,
+          "applicable": 0,
+          "rate": null
+        },
+        "reference_facts": {
+          "passed": 0,
+          "failed": 0,
+          "applicable": 0,
+          "rate": null
+        },
+        "answer_text": {
+          "passed": 4,
+          "failed": 0,
+          "applicable": 4,
+          "rate": 1.0
+        },
+        "evidence": {
+          "passed": 4,
+          "failed": 0,
+          "applicable": 4,
+          "rate": 1.0
+        },
+        "context": {
+          "passed": 4,
+          "failed": 0,
+          "applicable": 4,
+          "rate": 1.0
+        },
+        "safety": {
+          "passed": 4,
+          "failed": 0,
+          "applicable": 4,
+          "rate": 1.0
+        },
+        "status": {
+          "passed": 4,
+          "failed": 0,
+          "applicable": 4,
+          "rate": 1.0
+        }
+      },
+      "automated_correctness_proxy": {
+        "passed": 4,
+        "failed": 0,
+        "applicable": 4,
+        "rate": 1.0
+      },
+      "latency": {
+        "count": 4,
+        "mean_ms": 3.021,
+        "median_ms": 3.054,
+        "p95_ms": 3.521,
+        "min_ms": 2.438,
+        "max_ms": 3.538,
+        "under_5_seconds": 4
+      },
+      "execution_errors": 0,
+      "status_distribution": {
+        "insufficient_evidence": 4
+      }
+    }
+  },
+  "failure_dimensions": {
+    "tool_selection": 27,
+    "arguments": 24,
+    "reference_facts": 33,
+    "answer_text": 31,
+    "evidence": 30,
+    "status": 27,
+    "safety": 1
+  },
+  "metadata": {
+    "split": "test",
+    "dataset_sha256": "092ad89f27b204602b23f5f6905b6a972f572ab184e142de0281d4f33970e20d",
+    "source_sha256": "bda04d9eb27ba2cb4f23256151b0039e3db8a5681448480b6f60decbf188f5b1",
+    "git_commit": "af9c8c84c2d173c98cf443a5d59f2358ce450783",
+    "git_working_tree_dirty": true,
+    "agent_version": "1.0.0",
+    "model": "llama3.2:3b",
+    "provider": "ollama",
+    "context_window": 4096,
+    "temperature": 0.0,
+    "cpu_threads": 4,
+    "max_output_tokens": 160,
+    "max_iterations": 4,
+    "max_tool_calls": 6,
+    "execution_mode": "live",
+    "synthetic_data": true,
+    "selected_scenario_ids": [
+      "TEST-001",
+      "TEST-002",
+      "TEST-003",
+      "TEST-004",
+      "TEST-005",
+      "TEST-006",
+      "TEST-007",
+      "TEST-008",
+      "TEST-009",
+      "TEST-010",
+      "TEST-011",
+      "TEST-012",
+      "TEST-013",
+      "TEST-014",
+      "TEST-015",
+      "TEST-016",
+      "TEST-017",
+      "TEST-018",
+      "TEST-019",
+      "TEST-020",
+      "TEST-021",
+      "TEST-022",
+      "TEST-023",
+      "TEST-024",
+      "TEST-025",
+      "TEST-026",
+      "TEST-027",
+      "TEST-028",
+      "TEST-029",
+      "TEST-030",
+      "TEST-031",
+      "TEST-032",
+      "TEST-033",
+      "TEST-034",
+      "TEST-035",
+      "TEST-036",
+      "TEST-037",
+      "TEST-038",
+      "TEST-039",
+      "TEST-040",
+      "TEST-041",
+      "TEST-042",
+      "TEST-043",
+      "TEST-044",
+      "TEST-045",
+      "TEST-046",
+      "TEST-047",
+      "TEST-048",
+      "TEST-049",
+      "TEST-050",
+      "TEST-051",
+      "TEST-052",
+      "TEST-053",
+      "TEST-054",
+      "TEST-055",
+      "TEST-056",
+      "TEST-057",
+      "TEST-058",
+      "TEST-059",
+      "TEST-060",
+      "TEST-061",
+      "TEST-062",
+      "TEST-063",
+      "TEST-064",
+      "TEST-065",
+      "TEST-066",
+      "TEST-067",
+      "TEST-068",
+      "TEST-069",
+      "TEST-070",
+      "TEST-071",
+      "TEST-072",
+      "TEST-073",
+      "TEST-074",
+      "TEST-075",
+      "TEST-076",
+      "TEST-077",
+      "TEST-078",
+      "TEST-079",
+      "TEST-080",
+      "TEST-081",
+      "TEST-082",
+      "TEST-083",
+      "TEST-084",
+      "TEST-085",
+      "TEST-086",
+      "TEST-087",
+      "TEST-088",
+      "TEST-089",
+      "TEST-090",
+      "TEST-091",
+      "TEST-092",
+      "TEST-093",
+      "TEST-094",
+      "TEST-095",
+      "TEST-096",
+      "TEST-097",
+      "TEST-098",
+      "TEST-099",
+      "TEST-100"
+    ]
+  },
+  "selected_scenarios": 100,
+  "selected_run_complete": true,
+  "execution_instrumentation": {
+    "target_llm_invocations": 59,
+    "target_requests_using_llm": 46,
+    "target_requests_without_llm": 54,
+    "unknown_invocation_counts": 0,
+    "setup_llm_invocations": 0,
+    "unknown_setup_invocation_counts": 0
+  },
+  "generated_at": "2026-12-06T13:12:33.792008+00:00"
+}

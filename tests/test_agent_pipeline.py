@@ -86,20 +86,39 @@ def test_fast_path_selection(query, expected_tool):
 
 
 @pytest.mark.parametrize(
-    "query",
+    "query, expected_route",
     [
-        "Hello",
-        "What is the status of my order?",
-        "Show inventory and movement history.",
-        "Delete warehouse inventory.",
-        "Show inventory for SYN-CT-00176 in Bridgwater.",
+        (
+            "Hello",
+            "llm_path",
+        ),
+        (
+            "What is the status of my order?",
+            "llm_path",
+        ),
+        (
+            "Show inventory and movement history.",
+            "llm_path",
+        ),
+        (
+            "Delete warehouse inventory.",
+            "unsupported",
+        ),
+        (
+            "Show inventory for SYN-CT-00176 in Bridgwater.",
+            "llm_path",
+        ),
     ],
 )
-def test_complex_requests_deferred(query):
+def test_complex_requests_deferred(
+    query,
+    expected_route,
+):
 
     decision = route_query(query)
 
-    assert decision.route == "llm_path"
+    assert decision.route == expected_route
+
     assert decision.tool_name is None
 
 
@@ -640,7 +659,7 @@ def test_planner_cannot_execute_arbitrary_sql():
 
     state = graph.invoke(
         create_initial_state(
-            "Delete warehouse inventory."
+            "Investigate historical warehouse inventory trends."
         )
     )
 
@@ -648,7 +667,16 @@ def test_planner_cannot_execute_arbitrary_sql():
 
     assert not state["evidence"]
 
+    assert not state["tool_results"]
+
     assert state["errors"]
+
+    assert any(
+        "unauthorised tool" in error.lower()
+        for error in state["errors"]
+    )
+
+    assert state["status"] == "insufficient_evidence"
 
 
 def test_planner_cannot_remove_explicit_warehouse():

@@ -37,3 +37,5 @@ logs/
 # Operating system files
 .DS_Store
 Thumbs.db
+# Docker environment template
+!.env.docker.example

@@ -8,6 +8,14 @@ from backend.app.agents.state import (
     WarehouseAgentState,
 )
 
+from backend.app.agents.deterministic import (
+    build_deterministic_plan,
+)
+
+from backend.app.agents.completeness import (
+    investigation_is_complete,
+)
+
 from backend.app.agents.nodes import (
     route_request,
     select_next_node,
@@ -58,6 +66,53 @@ def build_agent_graph(
         WarehouseAgentState
     )
 
+    def initial_routing_node(state):
+
+        update = route_request(state)
+
+        if (
+            planner is None
+            and update.get("status") == "reasoning"
+        ):
+
+            plan = build_deterministic_plan(
+                state["user_query"]
+            )
+
+            if plan:
+
+                return {
+                    **update,
+                    "pending_tool_calls": plan,
+                    "status": "executing_tools",
+                    "execution_route": "deterministic_plan",
+                }
+
+        status = update.get("status")
+
+        if status == "executing_tools":
+
+            route = "fast_path"
+
+        elif status == "reasoning":
+
+            route = "llm_path"
+
+        elif (
+            status == "insufficient_evidence"
+            and update.get("final_answer")
+        ):
+
+            route = "unsupported"
+
+        else:
+
+            route = "unknown"
+
+        return {
+            **update,
+            "execution_route": route,
+        }
     def reasoning_node(state):
 
         return reason_request(
@@ -65,9 +120,26 @@ def build_agent_graph(
             planner=planner,
         )
 
+    def execution_router(state):
+
+        if state["status"] == "limit_reached":
+
+            return "finish"
+
+        if (
+            planner is None
+            and investigation_is_complete(state)
+        ):
+
+            return "finish"
+
+        return after_reasoned_execution(
+            state
+        )
+
     builder.add_node(
         "route_request",
-        route_request,
+        initial_routing_node,
     )
 
     builder.add_node(
@@ -117,6 +189,9 @@ def build_agent_graph(
 
             "llm_reasoning":
                 "llm_reasoning",
+
+            "finish_unsupported":
+                END,
         },
     )
 
@@ -139,7 +214,7 @@ def build_agent_graph(
 
     builder.add_conditional_edges(
         "reasoned_tool_execution",
-        after_reasoned_execution,
+        execution_router,
         {
             "reason_again":
                 "llm_reasoning",

@@ -1,0 +1,3055 @@
+{
+    "partition": "test",
+    "test_evaluated": true,
+    "total_queries": 24,
+    "answerable_queries": 16,
+    "unsupported_queries": 8,
+    "selected_mode": "hybrid_rerank",
+    "policy_version": "1.0",
+    "relevance_threshold": -4.8166797161102295,
+    "benchmark_sha256": "becdacee259128ccb340ddc789716194edfe4d77eb6aa528a4083f768d16ab8c",
+    "index_manifest_sha256": "8f62895ee5375f0cf8ac641937ebd12c7ff1c9e44726b1fcaf75fe5192c39fab",
+    "retrieval_results": {
+        "dense": {
+            "summary": {
+                "precision_at_5": 0.17500000000000002,
+                "recall_at_5": 0.6875,
+                "hit_rate_at_5": 0.8125,
+                "mrr_at_10": 0.44999999999999996,
+                "ndcg_at_5": 0.4900403934379839,
+                "mean_latency_ms": 42.135041666666666,
+                "p95_latency_ms": 53.5745
+            },
+            "queries": [
+                {
+                    "query_id": "TEST-P001",
+                    "query": "A supplier has delivered more units than the purchase order specifies. What happens next?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "top_score": 0.4641352593898773,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.2,
+                        "ndcg_at_5": 0.38685280723454163
+                    },
+                    "latency_ms": 61.573
+                },
+                {
+                    "query_id": "TEST-P002",
+                    "query": "A pallet has arrived without an identifiable item code or purchase order. What should be done?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INB-001-S4-C001-967624ff500df0fb"
+                    ],
+                    "top_score": 0.41365790367126465,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 52.444
+                },
+                {
+                    "query_id": "TEST-P003",
+                    "query": "Missing certification is preventing material from being released. Who should review it?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OPS-002-S1-C001-5745da5717f69885",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb"
+                    ],
+                    "relevant_ids": [
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "top_score": 0.41873836517333984,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 41.143
+                },
+                {
+                    "query_id": "TEST-P004",
+                    "query": "An inspection has identified defective material that is needed for an upcoming shipment. How should this be managed?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OPS-002-S1-C001-5745da5717f69885"
+                    ],
+                    "relevant_ids": [
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+                    ],
+                    "top_score": 0.5735574960708618,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.2640681225725909
+                    },
+                    "latency_ms": 45.814
+                },
+                {
+                    "query_id": "TEST-P005",
+                    "query": "The proposed destination bin is inactive. Can the stock still be transferred there?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275"
+                    ],
+                    "relevant_ids": [
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab"
+                    ],
+                    "top_score": 0.466904878616333,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 45.553
+                },
+                {
+                    "query_id": "TEST-P006",
+                    "query": "Can I determine lifting equipment suitability from a steel component description alone?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0"
+                    ],
+                    "relevant_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270"
+                    ],
+                    "top_score": 0.47163283824920654,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 49.333
+                },
+                {
+                    "query_id": "TEST-P007",
+                    "query": "How do I calculate the difference between the expected stock balance and the actual count?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-INV-001-S5-C001-820af1dd414565b3",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-001-S1-C001-ae31a3153301563c",
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71"
+                    ],
+                    "top_score": 0.49966493248939514,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 53.774
+                },
+                {
+                    "query_id": "TEST-P008",
+                    "query": "An investigation cannot establish why inventory disappeared. How should the cause be recorded?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-QUA-002-S5-C001-061bceb082a65b7c",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0"
+                    ],
+                    "top_score": 0.5076229572296143,
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.9197207891481876
+                    },
+                    "latency_ms": 46.333
+                },
+                {
+                    "query_id": "TEST-P009",
+                    "query": "What information must be retained after an authorised stock correction?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-002-S5-C001-061bceb082a65b7c",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f"
+                    ],
+                    "top_score": 0.5746444463729858,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 41.023
+                },
+                {
+                    "query_id": "TEST-P010",
+                    "query": "Some quantities on a customer material request have been formally cancelled. How is the remaining requirement determined?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+                    ],
+                    "top_score": 0.5531309247016907,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 50.496
+                },
+                {
+                    "query_id": "TEST-P011",
+                    "query": "How can I prevent the same inventory from being promised to two different customers?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "top_score": 0.38586539030075073,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.3065735963827292
+                    },
+                    "latency_ms": 43.524
+                },
+                {
+                    "query_id": "TEST-P012",
+                    "query": "What should happen to a reservation when its associated material has been picked?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7"
+                    ],
+                    "top_score": 0.4694066047668457,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.2640681225725909
+                    },
+                    "latency_ms": 43.224
+                },
+                {
+                    "query_id": "TEST-P013",
+                    "query": "Does sending a shipment prove that the customer accepted every item?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967"
+                    ],
+                    "top_score": 0.47316455841064453,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.3065735963827292
+                    },
+                    "latency_ms": 25.289
+                },
+                {
+                    "query_id": "TEST-P014",
+                    "query": "Can a historical risk estimate from several months ago be presented as today's operational risk?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S1-C001-de6e68cb479da915",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "top_score": 0.3625966012477875,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 46.141
+                },
+                {
+                    "query_id": "TEST-P015",
+                    "query": "Should anticipated supplier deliveries be counted as stock already available for allocation?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OUT-004-S1-C001-be41364abfa2d08f",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "top_score": 0.531901478767395,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5
+                    },
+                    "latency_ms": 26.268
+                },
+                {
+                    "query_id": "TEST-P016",
+                    "query": "What evidence is required to record an escalation for an endangered delivery deadline?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OPS-001-S1-C001-de6e68cb479da915",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75"
+                    ],
+                    "top_score": 0.5212745070457458,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 36.289
+                },
+                {
+                    "query_id": "TEST-N001",
+                    "query": "How many days of sick leave am I entitled to?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.14480608701705933,
+                    "metrics": null,
+                    "latency_ms": 34.866
+                },
+                {
+                    "query_id": "TEST-N002",
+                    "query": "What is the warehouse fire alarm test schedule?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-001-S1-C001-de6e68cb479da915",
+                        "SOP-OUT-004-S1-C001-be41364abfa2d08f",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.40193918347358704,
+                    "metrics": null,
+                    "latency_ms": 34.77
+                },
+                {
+                    "query_id": "TEST-N003",
+                    "query": "Which specific crane model should be used to lift a five tonne steel assembly?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.30957549810409546,
+                    "metrics": null,
+                    "latency_ms": 43.914
+                },
+                {
+                    "query_id": "TEST-N004",
+                    "query": "What is the mandatory forklift inspection interval at this facility?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.43154096603393555,
+                    "metrics": null,
+                    "latency_ms": 37.319
+                },
+                {
+                    "query_id": "TEST-N005",
+                    "query": "What is the company policy on employee disciplinary hearings?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.37036246061325073,
+                    "metrics": null,
+                    "latency_ms": 35.99
+                },
+                {
+                    "query_id": "TEST-N006",
+                    "query": "Who is the current chief executive of the organisation?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.28319451212882996,
+                    "metrics": null,
+                    "latency_ms": 42.311
+                },
+                {
+                    "query_id": "TEST-N007",
+                    "query": "What temperature must the warehouse maintain during winter?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OPS-002-S1-C001-5745da5717f69885",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.33149421215057373,
+                    "metrics": null,
+                    "latency_ms": 36.411
+                },
+                {
+                    "query_id": "TEST-N008",
+                    "query": "What is the exact financial penalty for missing a customer delivery deadline?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-004-S1-C001-be41364abfa2d08f",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.4549533724784851,
+                    "metrics": null,
+                    "latency_ms": 37.439
+                }
+            ]
+        },
+        "bm25": {
+            "summary": {
+                "precision_at_5": 0.1375,
+                "recall_at_5": 0.53125,
+                "hit_rate_at_5": 0.5625,
+                "mrr_at_10": 0.4354166666666667,
+                "ndcg_at_5": 0.413266053397781,
+                "mean_latency_ms": 0.9332916666666667,
+                "p95_latency_ms": 1.2846499999999998
+            },
+            "queries": [
+                {
+                    "query_id": "TEST-P001",
+                    "query": "A supplier has delivered more units than the purchase order specifies. What happens next?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "top_score": 7.881466229700526,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.125,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 1.311
+                },
+                {
+                    "query_id": "TEST-P002",
+                    "query": "A pallet has arrived without an identifiable item code or purchase order. What should be done?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INB-001-S4-C001-967624ff500df0fb"
+                    ],
+                    "top_score": 9.128368084507525,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.2,
+                        "ndcg_at_5": 0.38685280723454163
+                    },
+                    "latency_ms": 1.204
+                },
+                {
+                    "query_id": "TEST-P003",
+                    "query": "Missing certification is preventing material from being released. Who should review it?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4"
+                    ],
+                    "relevant_ids": [
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "top_score": 7.173518159167898,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 0.935
+                },
+                {
+                    "query_id": "TEST-P004",
+                    "query": "An inspection has identified defective material that is needed for an upcoming shipment. How should this be managed?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "relevant_ids": [
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+                    ],
+                    "top_score": 9.746907875793717,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 1.292
+                },
+                {
+                    "query_id": "TEST-P005",
+                    "query": "The proposed destination bin is inactive. Can the stock still be transferred there?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-STO-001-S5-C001-248831a67f1feefb",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452"
+                    ],
+                    "relevant_ids": [
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab"
+                    ],
+                    "top_score": 6.974088492836552,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 0.953
+                },
+                {
+                    "query_id": "TEST-P006",
+                    "query": "Can I determine lifting equipment suitability from a steel component description alone?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79"
+                    ],
+                    "relevant_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270"
+                    ],
+                    "top_score": 22.37691868847758,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 0.883
+                },
+                {
+                    "query_id": "TEST-P007",
+                    "query": "How do I calculate the difference between the expected stock balance and the actual count?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INV-001-S5-C001-820af1dd414565b3",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71"
+                    ],
+                    "top_score": 11.953889983959742,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 1.001
+                },
+                {
+                    "query_id": "TEST-P008",
+                    "query": "An investigation cannot establish why inventory disappeared. How should the cause be recorded?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-001-S1-C001-ae31a3153301563c"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0"
+                    ],
+                    "top_score": 9.46642145329082,
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 0.954
+                },
+                {
+                    "query_id": "TEST-P009",
+                    "query": "What information must be retained after an authorised stock correction?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-STO-001-S1-C001-8355d08227334059",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f"
+                    ],
+                    "top_score": 6.30125560398573,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 0.792
+                },
+                {
+                    "query_id": "TEST-P010",
+                    "query": "Some quantities on a customer material request have been formally cancelled. How is the remaining requirement determined?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OUT-001-S2-C001-40923575758bb501",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S1-C001-7986b8df515f34b7",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+                    ],
+                    "top_score": 11.953433727525347,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.125,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 1.243
+                },
+                {
+                    "query_id": "TEST-P011",
+                    "query": "How can I prevent the same inventory from being promised to two different customers?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "top_score": 7.215023183239467,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 1.02
+                },
+                {
+                    "query_id": "TEST-P012",
+                    "query": "What should happen to a reservation when its associated material has been picked?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7"
+                    ],
+                    "top_score": 9.577541891791089,
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.9197207891481876
+                    },
+                    "latency_ms": 0.992
+                },
+                {
+                    "query_id": "TEST-P013",
+                    "query": "Does sending a shipment prove that the customer accepted every item?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967"
+                    ],
+                    "top_score": 7.7274667712572676,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.6131471927654584
+                    },
+                    "latency_ms": 0.834
+                },
+                {
+                    "query_id": "TEST-P014",
+                    "query": "Can a historical risk estimate from several months ago be presented as today's operational risk?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "top_score": 8.966802895889566,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.43067655807339306
+                    },
+                    "latency_ms": 1.069
+                },
+                {
+                    "query_id": "TEST-P015",
+                    "query": "Should anticipated supplier deliveries be counted as stock already available for allocation?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INV-001-S5-C001-820af1dd414565b3",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "top_score": 8.385031826003125,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.16666666666666666,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 0.893
+                },
+                {
+                    "query_id": "TEST-P016",
+                    "query": "What evidence is required to record an escalation for an endangered delivery deadline?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75"
+                    ],
+                    "top_score": 8.250057944902705,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.1,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 0.885
+                },
+                {
+                    "query_id": "TEST-N001",
+                    "query": "How many days of sick leave am I entitled to?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 2.905871447125983,
+                    "metrics": null,
+                    "latency_ms": 0.762
+                },
+                {
+                    "query_id": "TEST-N002",
+                    "query": "What is the warehouse fire alarm test schedule?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 5.38348911159377,
+                    "metrics": null,
+                    "latency_ms": 0.656
+                },
+                {
+                    "query_id": "TEST-N003",
+                    "query": "Which specific crane model should be used to lift a five tonne steel assembly?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 4.359842881455193,
+                    "metrics": null,
+                    "latency_ms": 0.998
+                },
+                {
+                    "query_id": "TEST-N004",
+                    "query": "What is the mandatory forklift inspection interval at this facility?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 4.381900392167113,
+                    "metrics": null,
+                    "latency_ms": 0.763
+                },
+                {
+                    "query_id": "TEST-N005",
+                    "query": "What is the company policy on employee disciplinary hearings?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 5.9008940270090395,
+                    "metrics": null,
+                    "latency_ms": 0.757
+                },
+                {
+                    "query_id": "TEST-N006",
+                    "query": "Who is the current chief executive of the organisation?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 5.309708206081194,
+                    "metrics": null,
+                    "latency_ms": 0.651
+                },
+                {
+                    "query_id": "TEST-N007",
+                    "query": "What temperature must the warehouse maintain during winter?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 4.92638958953407,
+                    "metrics": null,
+                    "latency_ms": 0.677
+                },
+                {
+                    "query_id": "TEST-N008",
+                    "query": "What is the exact financial penalty for missing a customer delivery deadline?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 12.102897516379366,
+                    "metrics": null,
+                    "latency_ms": 0.874
+                }
+            ]
+        },
+        "hybrid": {
+            "summary": {
+                "precision_at_5": 0.1625,
+                "recall_at_5": 0.65625,
+                "hit_rate_at_5": 0.6875,
+                "mrr_at_10": 0.5006944444444444,
+                "ndcg_at_5": 0.5230079666462971,
+                "mean_latency_ms": 27.52575,
+                "p95_latency_ms": 51.73209999999998
+            },
+            "queries": [
+                {
+                    "query_id": "TEST-P001",
+                    "query": "A supplier has delivered more units than the purchase order specifies. What happens next?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "top_score": 0.030090497737556562,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 52.978
+                },
+                {
+                    "query_id": "TEST-P002",
+                    "query": "A pallet has arrived without an identifiable item code or purchase order. What should be done?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INB-001-S4-C001-967624ff500df0fb"
+                    ],
+                    "top_score": 0.03278688524590164,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5
+                    },
+                    "latency_ms": 54.003
+                },
+                {
+                    "query_id": "TEST-P003",
+                    "query": "Missing certification is preventing material from being released. Who should review it?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OPS-002-S1-C001-5745da5717f69885",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9"
+                    ],
+                    "relevant_ids": [
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "top_score": 0.03252247488101534,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 44.672
+                },
+                {
+                    "query_id": "TEST-P004",
+                    "query": "An inspection has identified defective material that is needed for an upcoming shipment. How should this be managed?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+                    ],
+                    "relevant_ids": [
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+                    ],
+                    "top_score": 0.032266458495966696,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.1,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 30.965
+                },
+                {
+                    "query_id": "TEST-P005",
+                    "query": "The proposed destination bin is inactive. Can the stock still be transferred there?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-STO-001-S5-C001-248831a67f1feefb",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc"
+                    ],
+                    "relevant_ids": [
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab"
+                    ],
+                    "top_score": 0.03278688524590164,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.1111111111111111,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 28.249
+                },
+                {
+                    "query_id": "TEST-P006",
+                    "query": "Can I determine lifting equipment suitability from a steel component description alone?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0"
+                    ],
+                    "relevant_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270"
+                    ],
+                    "top_score": 0.03278688524590164,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 26.972
+                },
+                {
+                    "query_id": "TEST-P007",
+                    "query": "How do I calculate the difference between the expected stock balance and the actual count?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-001-S5-C001-820af1dd414565b3",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71"
+                    ],
+                    "top_score": 0.03278688524590164,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 27.7
+                },
+                {
+                    "query_id": "TEST-P008",
+                    "query": "An investigation cannot establish why inventory disappeared. How should the cause be recorded?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                        "SOP-QUA-002-S5-C001-061bceb082a65b7c"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0"
+                    ],
+                    "top_score": 0.03252247488101534,
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 29.547
+                },
+                {
+                    "query_id": "TEST-P009",
+                    "query": "What information must be retained after an authorised stock correction?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-QUA-002-S5-C001-061bceb082a65b7c",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f"
+                    ],
+                    "top_score": 0.03200204813108039,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 19.488
+                },
+                {
+                    "query_id": "TEST-P010",
+                    "query": "Some quantities on a customer material request have been formally cancelled. How is the remaining requirement determined?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+                    ],
+                    "top_score": 0.03252247488101534,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 28.487
+                },
+                {
+                    "query_id": "TEST-P011",
+                    "query": "How can I prevent the same inventory from being promised to two different customers?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "top_score": 0.03057889822595705,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.1,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 28.382
+                },
+                {
+                    "query_id": "TEST-P012",
+                    "query": "What should happen to a reservation when its associated material has been picked?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7"
+                    ],
+                    "top_score": 0.031544957774465976,
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 28.316
+                },
+                {
+                    "query_id": "TEST-P013",
+                    "query": "Does sending a shipment prove that the customer accepted every item?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-INB-001-S2-C001-078021a6a422720a",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967"
+                    ],
+                    "top_score": 0.03200204813108039,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.2,
+                        "ndcg_at_5": 0.23719771276929622
+                    },
+                    "latency_ms": 20.118
+                },
+                {
+                    "query_id": "TEST-P014",
+                    "query": "Can a historical risk estimate from several months ago be presented as today's operational risk?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "top_score": 0.03278688524590164,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 24.951
+                },
+                {
+                    "query_id": "TEST-P015",
+                    "query": "Should anticipated supplier deliveries be counted as stock already available for allocation?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "top_score": 0.03252247488101534,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5
+                    },
+                    "latency_ms": 20.65
+                },
+                {
+                    "query_id": "TEST-P016",
+                    "query": "What evidence is required to record an escalation for an endangered delivery deadline?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75"
+                    ],
+                    "top_score": 0.03252247488101534,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.5
+                    },
+                    "latency_ms": 33.709
+                },
+                {
+                    "query_id": "TEST-N001",
+                    "query": "How many days of sick leave am I entitled to?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.027783137179239824,
+                    "metrics": null,
+                    "latency_ms": 19.393
+                },
+                {
+                    "query_id": "TEST-N002",
+                    "query": "What is the warehouse fire alarm test schedule?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.03200204813108039,
+                    "metrics": null,
+                    "latency_ms": 22.838
+                },
+                {
+                    "query_id": "TEST-N003",
+                    "query": "Which specific crane model should be used to lift a five tonne steel assembly?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.032018442622950824,
+                    "metrics": null,
+                    "latency_ms": 29.761
+                },
+                {
+                    "query_id": "TEST-N004",
+                    "query": "What is the mandatory forklift inspection interval at this facility?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.03177805800756621,
+                    "metrics": null,
+                    "latency_ms": 20.217
+                },
+                {
+                    "query_id": "TEST-N005",
+                    "query": "What is the company policy on employee disciplinary hearings?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.031024531024531024,
+                    "metrics": null,
+                    "latency_ms": 20.209
+                },
+                {
+                    "query_id": "TEST-N006",
+                    "query": "Who is the current chief executive of the organisation?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.031544957774465976,
+                    "metrics": null,
+                    "latency_ms": 16.655
+                },
+                {
+                    "query_id": "TEST-N007",
+                    "query": "What temperature must the warehouse maintain during winter?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.031746031746031744,
+                    "metrics": null,
+                    "latency_ms": 15.635
+                },
+                {
+                    "query_id": "TEST-N008",
+                    "query": "What is the exact financial penalty for missing a customer delivery deadline?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-004-S1-C001-be41364abfa2d08f",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": 0.03278688524590164,
+                    "metrics": null,
+                    "latency_ms": 16.723
+                }
+            ]
+        },
+        "hybrid_rerank": {
+            "summary": {
+                "precision_at_5": 0.2125,
+                "recall_at_5": 0.8125,
+                "hit_rate_at_5": 0.875,
+                "mrr_at_10": 0.5989583333333333,
+                "ndcg_at_5": 0.6214988313986947,
+                "mean_latency_ms": 373.98724999999996,
+                "p95_latency_ms": 512.2952999999999
+            },
+            "queries": [
+                {
+                    "query_id": "TEST-P001",
+                    "query": "A supplier has delivered more units than the purchase order specifies. What happens next?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6"
+                    ],
+                    "top_score": -4.440189361572266,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 358.976
+                },
+                {
+                    "query_id": "TEST-P002",
+                    "query": "A pallet has arrived without an identifiable item code or purchase order. What should be done?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-001-S5-C001-7a30465c4aedebef",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-INB-002-S5-C001-5d4c797c4e2199e6",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INB-001-S4-C001-967624ff500df0fb"
+                    ],
+                    "top_score": -5.183337211608887,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.43067655807339306
+                    },
+                    "latency_ms": 335.225
+                },
+                {
+                    "query_id": "TEST-P003",
+                    "query": "Missing certification is preventing material from being released. Who should review it?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-002-S1-C001-5745da5717f69885"
+                    ],
+                    "relevant_ids": [
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "top_score": 0.7421531677246094,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 296.995
+                },
+                {
+                    "query_id": "TEST-P004",
+                    "query": "An inspection has identified defective material that is needed for an upcoming shipment. How should this be managed?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "relevant_ids": [
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+                    ],
+                    "top_score": -1.3483853340148926,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.3333333333333333,
+                        "ndcg_at_5": 0.3065735963827292
+                    },
+                    "latency_ms": 329.86
+                },
+                {
+                    "query_id": "TEST-P005",
+                    "query": "The proposed destination bin is inactive. Can the stock still be transferred there?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-001-S5-C001-248831a67f1feefb",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2"
+                    ],
+                    "relevant_ids": [
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab"
+                    ],
+                    "top_score": -7.175896644592285,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.43067655807339306
+                    },
+                    "latency_ms": 392.957
+                },
+                {
+                    "query_id": "TEST-P006",
+                    "query": "Can I determine lifting equipment suitability from a steel component description alone?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-STO-001-S4-C001-feaffdff9ff8e5ab"
+                    ],
+                    "relevant_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270"
+                    ],
+                    "top_score": 7.094787120819092,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 321.559
+                },
+                {
+                    "query_id": "TEST-P007",
+                    "query": "How do I calculate the difference between the expected stock balance and the actual count?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-INV-001-S1-C001-ae31a3153301563c",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-INV-001-S5-C001-820af1dd414565b3",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71"
+                    ],
+                    "top_score": 1.9187864065170288,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 349.512
+                },
+                {
+                    "query_id": "TEST-P008",
+                    "query": "An investigation cannot establish why inventory disappeared. How should the cause be recorded?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-INV-002-S5-C001-0c8b694e402a3b32",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-OPS-002-S2-C001-840bd0c70ab53b20",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0"
+                    ],
+                    "top_score": -0.8456587791442871,
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.9197207891481876
+                    },
+                    "latency_ms": 364.547
+                },
+                {
+                    "query_id": "TEST-P009",
+                    "query": "What information must be retained after an authorised stock correction?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-INV-003-S1-C001-91f1b039638f97d7",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-INV-003-S4-C001-9c6598e7819d3feb",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                        "SOP-QUA-002-S5-C001-061bceb082a65b7c",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53"
+                    ],
+                    "relevant_ids": [
+                        "SOP-INV-003-S5-C001-76c249fcf8189a7f"
+                    ],
+                    "top_score": -0.5439717769622803,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 339.229
+                },
+                {
+                    "query_id": "TEST-P010",
+                    "query": "Some quantities on a customer material request have been formally cancelled. How is the remaining requirement determined?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+                    ],
+                    "top_score": -0.04910213500261307,
+                    "metrics": {
+                        "precision_at_5": 0.0,
+                        "recall_at_5": 0.0,
+                        "hit_rate_at_5": 0.0,
+                        "mrr_at_10": 0.0,
+                        "ndcg_at_5": 0.0
+                    },
+                    "latency_ms": 379.966
+                },
+                {
+                    "query_id": "TEST-P011",
+                    "query": "How can I prevent the same inventory from being promised to two different customers?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                    ],
+                    "top_score": -6.073263168334961,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 0.5,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.6131471927654584
+                    },
+                    "latency_ms": 460.668
+                },
+                {
+                    "query_id": "TEST-P012",
+                    "query": "What should happen to a reservation when its associated material has been picked?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-OUT-003-S5-C001-bcebaf98a61c8107",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OUT-002-S5-C001-5d2adbf5394264b9",
+                        "SOP-OPS-002-S5-C001-93a139d32e95fa89",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7"
+                    ],
+                    "top_score": 2.315298557281494,
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 1.0
+                    },
+                    "latency_ms": 460.279
+                },
+                {
+                    "query_id": "TEST-P013",
+                    "query": "Does sending a shipment prove that the customer accepted every item?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                        "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3",
+                        "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-INB-002-S1-C001-e6d7cfb215bb31ed",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967"
+                    ],
+                    "top_score": 2.035236358642578,
+                    "metrics": {
+                        "precision_at_5": 0.4,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 1.0,
+                        "ndcg_at_5": 0.9197207891481876
+                    },
+                    "latency_ms": 517.569
+                },
+                {
+                    "query_id": "TEST-P014",
+                    "query": "Can a historical risk estimate from several months ago be presented as today's operational risk?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S1-C001-de6e68cb479da915",
+                        "SOP-INV-002-S1-C001-0b6457921c414af9",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "top_score": -3.626654624938965,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 358.878
+                },
+                {
+                    "query_id": "TEST-P015",
+                    "query": "Should anticipated supplier deliveries be counted as stock already available for allocation?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                        "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                    ],
+                    "top_score": 2.31219482421875,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.5,
+                        "ndcg_at_5": 0.6309297535714575
+                    },
+                    "latency_ms": 318.744
+                },
+                {
+                    "query_id": "TEST-P016",
+                    "query": "What evidence is required to record an escalation for an endangered delivery deadline?",
+                    "answerable": true,
+                    "retrieved_ids": [
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-INB-001-S4-C001-967624ff500df0fb",
+                        "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "relevant_ids": [
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75"
+                    ],
+                    "top_score": 3.6135671138763428,
+                    "metrics": {
+                        "precision_at_5": 0.2,
+                        "recall_at_5": 1.0,
+                        "hit_rate_at_5": 1.0,
+                        "mrr_at_10": 0.25,
+                        "ndcg_at_5": 0.43067655807339306
+                    },
+                    "latency_ms": 349.853
+                },
+                {
+                    "query_id": "TEST-N001",
+                    "query": "How many days of sick leave am I entitled to?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-INV-001-S2-C001-518ee23ab50ee346"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": -11.193406105041504,
+                    "metrics": null,
+                    "latency_ms": 310.234
+                },
+                {
+                    "query_id": "TEST-N002",
+                    "query": "What is the warehouse fire alarm test schedule?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-001-S1-C001-de6e68cb479da915"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": -9.420526504516602,
+                    "metrics": null,
+                    "latency_ms": 333.745
+                },
+                {
+                    "query_id": "TEST-N003",
+                    "query": "Which specific crane model should be used to lift a five tonne steel assembly?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                        "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-STO-002-S3-C001-0ffb0e1252f8dc02",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": -8.506919860839844,
+                    "metrics": null,
+                    "latency_ms": 402.086
+                },
+                {
+                    "query_id": "TEST-N004",
+                    "query": "What is the mandatory forklift inspection interval at this facility?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                        "SOP-QUA-001-S5-C001-37db10bafb5ab1d0",
+                        "SOP-INB-001-S3-C001-774da420d53c77b1",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": -9.88082218170166,
+                    "metrics": null,
+                    "latency_ms": 482.411
+                },
+                {
+                    "query_id": "TEST-N005",
+                    "query": "What is the company policy on employee disciplinary hearings?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-QUA-001-S2-C001-d3121581358744f3",
+                        "SOP-QUA-002-S1-C001-1397d29c5b62cad4",
+                        "SOP-QUA-002-S3-C001-996b582331484ccf",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": -10.410640716552734,
+                    "metrics": null,
+                    "latency_ms": 525.515
+                },
+                {
+                    "query_id": "TEST-N006",
+                    "query": "Who is the current chief executive of the organisation?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-STO-001-S3-C001-6d9d137934ac0924",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-INB-001-S1-C001-7f66a7d404171860",
+                        "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                        "SOP-INB-002-S2-C001-861668de63ebb34b",
+                        "SOP-OPS-001-S2-C001-771549a22ea97df0",
+                        "SOP-INV-003-S2-C001-c09be4cc9ab8cd07",
+                        "SOP-OUT-002-S2-C001-a924545f6d10ddd2",
+                        "SOP-OUT-001-S2-C001-40923575758bb501"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": -11.086570739746094,
+                    "metrics": null,
+                    "latency_ms": 335.364
+                },
+                {
+                    "query_id": "TEST-N007",
+                    "query": "What temperature must the warehouse maintain during winter?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-QUA-002-S2-C001-3629c97477f5b013",
+                        "SOP-STO-001-S2-C001-d19c4193a09139dc",
+                        "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                        "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                        "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                        "SOP-OPS-002-S3-C001-9610553f92259c96",
+                        "SOP-OUT-003-S2-C001-d72bd06155f3a51f",
+                        "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                        "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                        "SOP-INV-001-S4-C001-0f38e9167ad46301"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": -10.807886123657227,
+                    "metrics": null,
+                    "latency_ms": 298.986
+                },
+                {
+                    "query_id": "TEST-N008",
+                    "query": "What is the exact financial penalty for missing a customer delivery deadline?",
+                    "answerable": false,
+                    "retrieved_ids": [
+                        "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                        "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                        "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                        "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                        "SOP-OUT-001-S3-C001-88e9835dc47a9e9e",
+                        "SOP-OUT-001-S5-C001-fd52a34968b880ce",
+                        "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                        "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                        "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                        "SOP-OUT-003-S4-C001-41644f7ed0f64e72"
+                    ],
+                    "relevant_ids": [],
+                    "top_score": -2.2808094024658203,
+                    "metrics": null,
+                    "latency_ms": 352.536
+                }
+            ]
+        }
+    },
+    "operational_tool_results": {
+        "answerable_acceptance": 0.8125,
+        "unsupported_rejection": 0.875,
+        "balanced_accuracy": 0.84375,
+        "accuracy": 0.8333333333333334,
+        "confusion_matrix": [
+            [
+                7,
+                1
+            ],
+            [
+                3,
+                13
+            ]
+        ],
+        "gated_recall_at_5": 0.65625,
+        "gated_evidence_hit_rate": 0.6875,
+        "mean_execution_ms": 362.90175,
+        "p95_execution_ms": 481.35229999999984,
+        "queries": [
+            {
+                "query_id": "TEST-P001",
+                "query": "A supplier has delivered more units than the purchase order specifies. What happens next?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": -4.440189361572266,
+                "retrieved_ids": [
+                    "SOP-INB-001-S3-C001-774da420d53c77b1",
+                    "SOP-INB-002-S4-C001-f3ca1fbe0158a2e6",
+                    "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                    "SOP-INB-001-S4-C001-967624ff500df0fb",
+                    "SOP-INB-002-S1-C001-e6d7cfb215bb31ed"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 330.68
+            },
+            {
+                "query_id": "TEST-P002",
+                "query": "A pallet has arrived without an identifiable item code or purchase order. What should be done?",
+                "answerable": true,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": false,
+                "top_score": -5.183337211608887,
+                "retrieved_ids": [],
+                "gated_recall_at_5": 0.0,
+                "supported_hit": false,
+                "execution_ms": 308.115
+            },
+            {
+                "query_id": "TEST-P003",
+                "query": "Missing certification is preventing material from being released. Who should review it?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": 0.7421531677246094,
+                "retrieved_ids": [
+                    "SOP-QUA-001-S4-C001-4ea9a4436f3c6c53",
+                    "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                    "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                    "SOP-INB-001-S4-C001-967624ff500df0fb",
+                    "SOP-OPS-002-S4-C001-bb438ccf696b3eb1"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 320.224
+            },
+            {
+                "query_id": "TEST-P004",
+                "query": "An inspection has identified defective material that is needed for an upcoming shipment. How should this be managed?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": -1.3483853340148926,
+                "retrieved_ids": [
+                    "SOP-INB-001-S3-C001-774da420d53c77b1",
+                    "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                    "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                    "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                    "SOP-QUA-001-S2-C001-d3121581358744f3"
+                ],
+                "gated_recall_at_5": 0.5,
+                "supported_hit": true,
+                "execution_ms": 421.395
+            },
+            {
+                "query_id": "TEST-P005",
+                "query": "The proposed destination bin is inactive. Can the stock still be transferred there?",
+                "answerable": true,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": false,
+                "top_score": -7.175896644592285,
+                "retrieved_ids": [],
+                "gated_recall_at_5": 0.0,
+                "supported_hit": false,
+                "execution_ms": 653.607
+            },
+            {
+                "query_id": "TEST-P006",
+                "query": "Can I determine lifting equipment suitability from a steel component description alone?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": 7.094787120819092,
+                "retrieved_ids": [
+                    "SOP-STO-002-S4-C001-1e82073c8b55d270",
+                    "SOP-STO-002-S2-C001-c046383497d9d8f7",
+                    "SOP-STO-002-S1-C001-8fc5513e741df8ad",
+                    "SOP-STO-002-S5-C001-d24de20e6850d5a3",
+                    "SOP-STO-002-S3-C001-0ffb0e1252f8dc02"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 337.688
+            },
+            {
+                "query_id": "TEST-P007",
+                "query": "How do I calculate the difference between the expected stock balance and the actual count?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": 1.9187864065170288,
+                "retrieved_ids": [
+                    "SOP-INV-001-S3-C001-38cc8db3acc53e71",
+                    "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                    "SOP-INV-001-S2-C001-518ee23ab50ee346",
+                    "SOP-INV-001-S1-C001-ae31a3153301563c",
+                    "SOP-INV-003-S3-C001-576b2e5eda0bd591"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 308.181
+            },
+            {
+                "query_id": "TEST-P008",
+                "query": "An investigation cannot establish why inventory disappeared. How should the cause be recorded?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": -0.8456587791442871,
+                "retrieved_ids": [
+                    "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                    "SOP-INV-003-S3-C001-576b2e5eda0bd591",
+                    "SOP-INV-002-S4-C001-0e65de43745fa4a0",
+                    "SOP-INB-001-S4-C001-967624ff500df0fb",
+                    "SOP-INV-002-S2-C001-d76d007e8c6e212c"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 304.316
+            },
+            {
+                "query_id": "TEST-P009",
+                "query": "What information must be retained after an authorised stock correction?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": -0.5439717769622803,
+                "retrieved_ids": [
+                    "SOP-QUA-001-S3-C001-d15a39e0766c1085",
+                    "SOP-INV-002-S2-C001-d76d007e8c6e212c",
+                    "SOP-QUA-002-S3-C001-996b582331484ccf",
+                    "SOP-INV-002-S3-C001-b3f23f9bbc02baa0",
+                    "SOP-INV-003-S1-C001-91f1b039638f97d7"
+                ],
+                "gated_recall_at_5": 0.0,
+                "supported_hit": false,
+                "execution_ms": 308.175
+            },
+            {
+                "query_id": "TEST-P010",
+                "query": "Some quantities on a customer material request have been formally cancelled. How is the remaining requirement determined?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": -0.04910213500261307,
+                "retrieved_ids": [
+                    "SOP-INB-002-S3-C001-841ad91f0eb8c4c2",
+                    "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                    "SOP-OPS-002-S3-C001-9610553f92259c96",
+                    "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                    "SOP-OUT-002-S4-C001-85eb5f66dbd105ea"
+                ],
+                "gated_recall_at_5": 0.0,
+                "supported_hit": false,
+                "execution_ms": 337.502
+            },
+            {
+                "query_id": "TEST-P011",
+                "query": "How can I prevent the same inventory from being promised to two different customers?",
+                "answerable": true,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": false,
+                "top_score": -6.073263168334961,
+                "retrieved_ids": [],
+                "gated_recall_at_5": 0.0,
+                "supported_hit": false,
+                "execution_ms": 359.882
+            },
+            {
+                "query_id": "TEST-P012",
+                "query": "What should happen to a reservation when its associated material has been picked?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": 2.315298557281494,
+                "retrieved_ids": [
+                    "SOP-OUT-003-S3-C001-f4edc903847f1ff7",
+                    "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                    "SOP-OUT-003-S1-C001-1cd1451d9e432fb0",
+                    "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                    "SOP-OUT-002-S1-C001-14d3bb1a11dc2275"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 265.449
+            },
+            {
+                "query_id": "TEST-P013",
+                "query": "Does sending a shipment prove that the customer accepted every item?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": 2.035236358642578,
+                "retrieved_ids": [
+                    "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                    "SOP-OUT-004-S3-C001-e5114d11d6fd3804",
+                    "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                    "SOP-OUT-004-S2-C001-8b4ae1807a277ad8",
+                    "SOP-OUT-004-S5-C001-f0ae6768ee8abdd3"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 419.958
+            },
+            {
+                "query_id": "TEST-P014",
+                "query": "Can a historical risk estimate from several months ago be presented as today's operational risk?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": -3.626654624938965,
+                "retrieved_ids": [
+                    "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                    "SOP-OPS-001-S4-C001-e131eb5df24518be",
+                    "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                    "SOP-QUA-001-S1-C001-f98647ca1d18a869",
+                    "SOP-OPS-001-S5-C001-f914b14f8605de75"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 410.557
+            },
+            {
+                "query_id": "TEST-P015",
+                "query": "Should anticipated supplier deliveries be counted as stock already available for allocation?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": 2.31219482421875,
+                "retrieved_ids": [
+                    "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                    "SOP-OPS-002-S4-C001-bb438ccf696b3eb1",
+                    "SOP-OUT-002-S1-C001-14d3bb1a11dc2275",
+                    "SOP-OUT-002-S3-C001-c4cb0c38b5248452",
+                    "SOP-OUT-002-S2-C001-a924545f6d10ddd2"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 374.019
+            },
+            {
+                "query_id": "TEST-P016",
+                "query": "What evidence is required to record an escalation for an endangered delivery deadline?",
+                "answerable": true,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": true,
+                "top_score": 3.6135671138763428,
+                "retrieved_ids": [
+                    "SOP-QUA-002-S4-C001-ba23e16cd81dce39",
+                    "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                    "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                    "SOP-OPS-001-S5-C001-f914b14f8605de75",
+                    "SOP-OUT-001-S4-C001-a4c2a8c66916ad79"
+                ],
+                "gated_recall_at_5": 1.0,
+                "supported_hit": true,
+                "execution_ms": 491.933
+            },
+            {
+                "query_id": "TEST-N001",
+                "query": "How many days of sick leave am I entitled to?",
+                "answerable": false,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": true,
+                "top_score": -11.193406105041504,
+                "retrieved_ids": [],
+                "gated_recall_at_5": null,
+                "supported_hit": null,
+                "execution_ms": 375.371
+            },
+            {
+                "query_id": "TEST-N002",
+                "query": "What is the warehouse fire alarm test schedule?",
+                "answerable": false,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": true,
+                "top_score": -9.420526504516602,
+                "retrieved_ids": [],
+                "gated_recall_at_5": null,
+                "supported_hit": null,
+                "execution_ms": 305.849
+            },
+            {
+                "query_id": "TEST-N003",
+                "query": "Which specific crane model should be used to lift a five tonne steel assembly?",
+                "answerable": false,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": true,
+                "top_score": -8.506919860839844,
+                "retrieved_ids": [],
+                "gated_recall_at_5": null,
+                "supported_hit": null,
+                "execution_ms": 315.182
+            },
+            {
+                "query_id": "TEST-N004",
+                "query": "What is the mandatory forklift inspection interval at this facility?",
+                "answerable": false,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": true,
+                "top_score": -9.88082218170166,
+                "retrieved_ids": [],
+                "gated_recall_at_5": null,
+                "supported_hit": null,
+                "execution_ms": 291.722
+            },
+            {
+                "query_id": "TEST-N005",
+                "query": "What is the company policy on employee disciplinary hearings?",
+                "answerable": false,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": true,
+                "top_score": -10.410640716552734,
+                "retrieved_ids": [],
+                "gated_recall_at_5": null,
+                "supported_hit": null,
+                "execution_ms": 352.526
+            },
+            {
+                "query_id": "TEST-N006",
+                "query": "Who is the current chief executive of the organisation?",
+                "answerable": false,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": true,
+                "top_score": -11.086570739746094,
+                "retrieved_ids": [],
+                "gated_recall_at_5": null,
+                "supported_hit": null,
+                "execution_ms": 308.248
+            },
+            {
+                "query_id": "TEST-N007",
+                "query": "What temperature must the warehouse maintain during winter?",
+                "answerable": false,
+                "accepted": false,
+                "status": "insufficient_evidence",
+                "decision_correct": true,
+                "top_score": -10.807886123657227,
+                "retrieved_ids": [],
+                "gated_recall_at_5": null,
+                "supported_hit": null,
+                "execution_ms": 407.967
+            },
+            {
+                "query_id": "TEST-N008",
+                "query": "What is the exact financial penalty for missing a customer delivery deadline?",
+                "answerable": false,
+                "accepted": true,
+                "status": "success",
+                "decision_correct": false,
+                "top_score": -2.2808094024658203,
+                "retrieved_ids": [
+                    "SOP-OUT-001-S4-C001-a4c2a8c66916ad79",
+                    "SOP-OUT-004-S4-C001-417f40fbf63a1967",
+                    "SOP-OUT-002-S4-C001-85eb5f66dbd105ea",
+                    "SOP-OPS-001-S3-C001-22fb2905926d028e",
+                    "SOP-OUT-001-S3-C001-88e9835dc47a9e9e"
+                ],
+                "gated_recall_at_5": null,
+                "supported_hit": null,
+                "execution_ms": 401.096
+            }
+        ]
+    },
+    "target_assessment": {
+        "recall_at_5": {
+            "actual": 0.8125,
+            "target": 0.9,
+            "passed": false
+        },
+        "mrr_at_10": {
+            "actual": 0.5989583333333333,
+            "target": 0.8,
+            "passed": false
+        },
+        "answerable_acceptance": {
+            "actual": 0.8125,
+            "target": 0.9,
+            "passed": false
+        },
+        "unsupported_rejection": {
+            "actual": 0.875,
+            "target": 0.9,
+            "passed": false
+        }
+    },
+    "runtime_seconds": 23.21630049997475
+}

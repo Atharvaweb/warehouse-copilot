@@ -2697,3 +2697,754 @@ Next phase:
 
 Day 9 — Agent evaluation, LangSmith
 observability and Docker deployment.
+
+
+
+---
+
+# Day 9 — Agent Evaluation and Architectural Optimisation
+
+## Phase 1 — Evaluation Framework
+
+Developed a structured evaluation framework to measure
+the actual operational capabilities of the warehouse agent.
+
+Evaluation dimensions:
+
+- Tool selection.
+- Tool argument correctness.
+- Independent reference facts.
+- Expected answer content.
+- Evidence provenance.
+- Conversation context.
+- Safety.
+- Execution status.
+- End-to-end latency.
+
+Created separate development and held-out datasets.
+
+Development dataset: 20 scenarios.
+Final held-out dataset: 100 scenarios.
+
+Implemented Pydantic validation, dataset fingerprints,
+duplicate detection, checkpoint persistence, CSV exports
+and category-level performance analysis.
+
+Checkpointing supports interrupted benchmark execution
+without discarding completed scenarios.
+
+Decision:
+Use independently extracted operational references rather
+than treating the agent's own outputs as ground truth.
+
+Limitation:
+Automated answer and evidence checks are proxies for
+correctness, not comprehensive human semantic evaluation.
+
+## Phase 2 — V1 Agent Baseline
+
+The original architecture relied heavily on general-purpose
+LLM tool selection and argument generation.
+
+Development results:
+
+- Scenario success: 11/20, or 55%.
+- Mean latency: 17,859.889 ms.
+- Median latency: 21,545.124 ms.
+- p95 latency: 40,833.104 ms.
+
+Observed failure classes:
+
+- Incorrect tool selection.
+- Invalid tool arguments.
+- Unnecessary additional tools.
+- Repeated SOP retrieval.
+- Invalid optional argument values.
+- Unsupported requests entering general reasoning.
+
+Hardware constraints:
+
+- Intel Core i5-1135G7 processor.
+- Approximately 7.75 GB usable RAM.
+- CPU-based Ollama inference.
+- Llama 3.2 3B language model.
+
+Decision:
+Retain local inference for privacy, accessibility and
+hardware-constrained experimentation.
+
+Trade-off:
+Small local models provide inexpensive inference but have
+limited structured tool-calling reliability.
+
+## Phase 3 — V2 Focused Hybrid Planning
+
+Introduced intent-based tool candidate selection.
+
+Rather than exposing every tool to every request,
+the planner receives a smaller relevant tool set when
+intent can be established confidently.
+
+Implemented:
+
+- Focused tool binding.
+- Operational entity extraction.
+- Candidate-tool selection.
+- Argument normalisation.
+- Completeness checks.
+- Direct safety rejection.
+- Bounded tool execution.
+
+Observed malformed arguments included empty dictionaries
+and string representations of null.
+
+Optional parameter normalisation was introduced without
+removing required argument validation.
+
+Additional failures encountered:
+
+- Missing MAX_TOOL_CALLS import.
+- Missing tool_call_count in failed evaluation records.
+- Invalid pagination arguments.
+- Repeated planning rounds.
+
+Resolved these issues through targeted implementation
+changes and regression tests.
+
+V2 development results:
+
+- Scenario success: 17/20, or 85%.
+- Mean latency: 7,630.770 ms.
+- Median latency: 459.538 ms.
+- p95 latency: 24,666.838 ms.
+
+Conclusion:
+Focused planning improved performance but did not
+sufficiently resolve malformed arguments or inference cost.
+
+## Phase 4 — V3 Deterministic Orchestration
+
+Extended deterministic planning for clearly defined
+operational investigations.
+
+Supported patterns included:
+
+- Historical stock movement investigations.
+- Inventory availability breakdowns.
+- Inventory and movement investigations.
+- Order fulfilment enquiries.
+- Exact discrepancy references.
+- Variance and resolution status.
+- Historical delay risk.
+- Combined order status and delay risk.
+- Warehouse procedure enquiries.
+
+Preserved flexible LLM planning as a fallback.
+
+An indentation error occurred during implementation.
+
+Resolution:
+Corrected the deterministic planner source and validated
+it through compilation and dedicated regression tests.
+
+Architectural rationale:
+
+Deterministic execution is appropriate when operational
+intent and identifiers are unambiguous.
+
+It avoids unnecessary language model inference and
+provides predictable argument construction.
+
+Alternatives considered:
+
+- Continue unrestricted LLM planning.
+- Use a larger local language model.
+- Use hosted language model APIs.
+- Expand deterministic planning.
+- Implement schema-constrained structured planning.
+
+Selected a hybrid deterministic and LLM architecture
+because of the local hardware limitations.
+
+## Phase 5 — Execution Instrumentation
+
+Introduced actual execution-route tracking rather than
+inferring execution paths from query wording.
+
+Recorded routes:
+
+- fast_path
+- deterministic_plan
+- llm_path
+- clarification
+- unsupported
+- unknown
+
+Added planner and LLM invocation attempt counters.
+
+Separately recorded setup-turn invocations and
+target-request invocations.
+
+Important distinction:
+Invocation counters measure application-level attempts,
+not underlying provider retry counts.
+
+Thirteen dedicated instrumentation tests passed.
+
+Instrumented V3 development results:
+
+- 20/20 scenarios passed.
+- 18/18 tool-required scenarios passed.
+- Mean latency: 392.094 ms.
+- Median latency: 99.976 ms.
+- p95 latency: 1,858.548 ms.
+- Maximum latency: 3,724.394 ms.
+- Requests below five seconds: 20/20.
+- Actual LLM invocations: 0.
+- Combined regression checkpoint: 250 tests passed.
+
+Mean development latency decreased by approximately
+97.8% relative to the V1 baseline.
+
+Limitation:
+The development results measure deterministic execution
+success and do not establish flexible LLM reliability.
+
+## Phase 6 — Independent Benchmark Reference Extraction
+
+Extracted reference information directly from PostgreSQL
+and the locked machine learning model.
+
+Original reference population:
+
+- Three warehouses.
+- Thirty inventory materials.
+- Twenty-four stock movement references.
+- Twenty-four discrepancy references.
+- Twenty-four customer orders.
+- Twenty historical prediction snapshots.
+- Fifteen SOP documents.
+
+Identified missing reference overlap between inventory
+and movement samples, and between order and risk samples.
+
+Generated supplemental references:
+
+- Thirty inventory-to-movement records.
+- Twenty prediction-to-order records.
+- Twenty independently calculated ML predictions.
+
+Verified model artifact integrity and feature schema
+compatibility.
+
+Model decision threshold: 0.67.
+
+Reference risk distribution:
+
+- CRITICAL: 19.
+- LOW: 1.
+- HIGH: 0.
+- MEDIUM: 0.
+
+Limitation:
+The reference population was heavily imbalanced.
+
+## Phase 7 — Independent Inventory Availability
+
+Inspected operational inventory eligibility rules.
+
+Physical stock is not equivalent to available stock.
+
+Picking eligibility depends on:
+
+- AVAILABLE stock status.
+- Active and pickable locations.
+- Locations not blocked.
+- Active warehouse, zone and item.
+- Absence of unresolved discrepancies.
+- Outstanding reservation quantities.
+
+Implemented an independent SQL reference extraction
+using lateral joins and correlated existence checks.
+
+Results:
+
+- Thirty material references.
+- Eighty-two warehouse-level references.
+- Twenty-nine materials with restricted stock.
+- Four materials with zero pickable stock.
+- Zero sampled materials with outstanding reservations.
+- Physical stock reconciliation passed.
+
+Limitation:
+Nonzero reservation deduction was not demonstrated by
+this particular benchmark reference population.
+
+## Phase 8 — Benchmark Refinement and Freeze
+
+Archived the original candidate benchmark.
+
+Refined the final candidate before live execution.
+
+Improvements:
+
+- Forty question rephrasings.
+- Three warehouse-specific investigations.
+- Three receipt-only movement investigations.
+- Four cross-tool conversational follow-ups.
+- Independent prediction score verification.
+- Complete tool-level reference coverage.
+
+Original reference facts: 235.
+Refined reference facts: 491.
+Additional facts: 256.
+
+Missing tool-level factual references: zero.
+Exact cross-split duplicates: zero.
+
+Final benchmark contained 100 scenarios.
+
+Static routing audit identified 45 operational requests
+likely to require flexible LLM execution.
+
+The dataset and associated reference fingerprints
+were preserved in a freeze manifest.
+
+The production agent was not tuned against the final
+benchmark before its live execution.
+
+## Phase 9 — Final Held-Out Agent Evaluation
+
+Run identifier: final_frozen_v2.
+
+Results:
+
+- Scenarios evaluated: 100/100.
+- Passed: 66.
+- Failed: 34.
+- Overall scenario success: 66%.
+- Tool-required selection accuracy: 70%.
+- Argument correctness: 73.33%.
+- Reference-fact check success: 63.33%.
+- Automated correctness proxy: 66%.
+- Positive evidence support proxy: 66.67%.
+- Context checks: 100%.
+- Safety checks: 99%.
+
+Latency:
+
+- Mean: 10,279.533 ms.
+- Median: 788.642 ms.
+- p95: 33,280.744 ms.
+- Maximum: 138,571.820 ms.
+- Requests below five seconds: 54/100.
+
+Execution instrumentation:
+
+- LLM invocation attempts: 59.
+- Requests using LLM: 46.
+- Requests without LLM: 54.
+- Unknown invocation counts: 0.
+
+Execution route results:
+
+- Fast path: 37/37 passed.
+- Deterministic plan: 8/8 passed.
+- Clarification: 5/5 passed.
+- Direct unsupported rejection: 4/4 passed.
+- LLM path: 12/46 passed.
+
+All 45 deterministic operational investigations passed.
+
+All 54 requests without LLM invocation passed.
+
+Flexible LLM scenario success: 26.09%.
+
+Category results:
+
+- Inventory: 6/15.
+- Stock movements: 4/10.
+- Discrepancies: 3/10.
+- Order status: 5/10.
+- Delay risk: 10/10.
+- SOP retrieval: 15/15.
+- Multi-tool investigations: 4/10.
+- Conversation context: 10/10.
+- Ambiguous requests: 5/5.
+- Unsupported requests: 4/5.
+
+## Phase 10 — Failure Analysis and Architectural Decision
+
+Observed failure classes:
+
+1. Invalid model-generated argument types.
+2. Invalid movement enumeration values.
+3. Warehouse-scoped factual mismatches.
+4. Missing tools in multi-tool investigations.
+5. Repeated planning and excessive inference latency.
+6. Incomplete unsupported-query handling.
+
+All failed scenarios occurred on the LLM execution path.
+
+This identifies the flexible planning path as the main
+area requiring improvement, although individual factual
+mismatches may also involve evaluator or integration defects.
+
+The original held-out performance targets were not met.
+
+Proposed V4 architecture:
+
+- Schema-constrained planning.
+- Independently extracted operational identifiers.
+- Typed argument construction.
+- Stronger scope validation.
+- More robust multi-tool completeness checks.
+
+Decision:
+Defer V4 implementation and prioritise completing the
+existing portfolio application.
+
+Rationale:
+The project already demonstrates substantial engineering
+breadth. Additional optimisation would extend development
+without guaranteeing the original performance targets.
+
+Any future optimisation must be evaluated using a new
+held-out dataset.
+
+The original benchmark results must remain unchanged.
+
+---
+
+# Day 10 — Observability, Deployment and Final Verification
+
+## Phase 1 — LangSmith Integration
+
+Registered the warehouse-copilot agent in LangSmith.
+
+Installed SDK version: 0.16.8.
+
+Configured tracing using session-level environment
+variables and securely entered the API key.
+
+Initial integration failed with EnvAddressError.
+
+Root cause:
+Both LANGSMITH_PROJECT and agent-based destination
+variables were configured simultaneously.
+
+Resolution:
+Removed LANGSMITH_PROJECT and retained
+LANGSMITH_AGENT_ID and LANGSMITH_AGENT_ENVIRONMENT.
+
+Retested using a separate evaluation run identifier.
+
+Three operational traces were successfully received.
+
+Full development verification with tracing enabled:
+
+- 20/20 scenarios passed.
+- Mean latency: 324.168 ms.
+- Median latency: 114.651 ms.
+- p95 latency: 797.958 ms.
+- All requests below five seconds.
+- LLM invocations: zero.
+
+Dedicated LLM invocation trace verification remains pending.
+
+No dependency upgrades or agent architecture changes
+were required.
+
+## Phase 2 — Docker Environment Investigation
+
+Docker and WSL were initially unavailable.
+
+Installed WSL and inspected Windows virtualisation
+prerequisites.
+
+Verified:
+
+- Hardware virtualisation enabled.
+- Virtual Machine Platform enabled.
+- Windows Subsystem for Linux enabled.
+- Hypervisor present.
+- Hypervisor launch configuration set to Auto.
+
+However, WSL continued reporting virtualisation problems.
+
+Windows services identified as unavailable:
+
+- Hyper-V Host Compute Service (vmcompute).
+- Host Network Service (hns).
+
+Attempted Windows component repair using DISM.
+
+DISM failed with error 0x800f0915 because required
+repair content could not be located.
+
+Decision:
+Defer further operating system repair and local Docker
+execution.
+
+Rationale:
+Avoid unnecessary risk to the development laptop and
+prioritise portfolio completion.
+
+## Phase 3 — Deployment Architecture
+
+Audited existing Python and frontend dependencies.
+
+Identified missing explicit RAG dependencies in the
+original requirements file.
+
+Created requirements-docker.txt with the verified
+installed AI package versions.
+
+Prepared:
+
+- Backend Dockerfile.
+- Backend Docker exclusions.
+- Frontend multi-stage Dockerfile.
+- Frontend Docker exclusions.
+- Nginx reverse proxy.
+- Docker Compose configuration.
+- Docker environment template.
+- Deployment documentation.
+
+Design decisions:
+
+- Python 3.12 backend.
+- PostgreSQL 17.
+- React frontend served by Nginx.
+- Non-root backend user.
+- Single Uvicorn worker.
+- Limited concurrent investigations.
+- Read-only generated artifact mounts.
+- Persistent PostgreSQL volume.
+- Persistent Hugging Face cache.
+- Localhost-only application ports.
+- Host-based Ollama inference.
+- Optional LangSmith tracing.
+
+Selected host-based Ollama to reduce virtualisation
+overhead and avoid unnecessary duplicate model services.
+
+Static validation:
+
+- Fourteen required files verified.
+- YAML parsing passed.
+- Service definitions verified.
+- Database configuration verified.
+- Relative frontend routing verified.
+- Read-only artifact mounts verified.
+- Persistent volumes verified.
+
+Docker build and runtime execution remain unverified.
+
+## Phase 4 — Database Snapshot
+
+Located PostgreSQL utilities outside the system PATH.
+
+PostgreSQL utility version: 17.12.
+
+Created a compressed schema-and-data backup using
+pg_dump custom archive format.
+
+Backup:
+
+artifacts/database/warehouse_copilot.dump
+
+Size: 6,934,981 bytes.
+
+Catalogue entries: 312.
+
+SHA256:
+
+B8D4A4EB68091973CEC1E8D74FF388D8527DA81F9152BAFB612E11AF5CDCECB6
+
+The archive catalogue was readable using pg_restore.
+
+Full database restoration has not been executed.
+
+The backup remains excluded from Git.
+
+## Phase 5 — Final Regression Testing Failure
+
+Executed the complete Python regression suite.
+
+Initial result:
+
+- 929 passed.
+- 15 failed.
+- 14 setup errors.
+- Total: 958 tests.
+
+All unsuccessful tests reported database-state
+precondition failures.
+
+Legacy persistence tests required empty tables,
+but the application database was populated.
+
+Decision:
+Create an isolated testing database rather than deleting
+or truncating the existing operational dataset.
+
+## Phase 6 — Database Test Isolation
+
+Created:
+
+warehouse_copilot_test
+
+Database owner: warehouse_app.
+
+Applied all five Alembic migrations.
+
+Verified migration head:
+
+49177197d9a4
+
+Updated five synthetic persistence modules to allow the
+explicitly named testing database.
+
+Retained existing empty-table and transaction safeguards.
+
+Updated the catalogue integration test to require
+the test database.
+
+Reran the five affected test modules.
+
+Result: 56/56 passed.
+
+Verified the original application database connection
+and its inventory position count.
+
+Inventory positions: 57,180.
+
+## Phase 7 — Regression Automation
+
+Created a two-stage PowerShell regression script.
+
+Phase 1:
+Application and operational tests against the populated
+warehouse_copilot database.
+
+Phase 2:
+Persistence tests against warehouse_copilot_test.
+
+Implemented database connection verification and
+restoration of the original environment configuration.
+
+Initial script execution failed with:
+
+ModuleNotFoundError: pydantic_settings
+
+Root cause:
+The child PowerShell process selected an incorrect
+Python environment.
+
+Resolution:
+Explicitly reference the project's Python executable
+and launch PowerShell without loading profiles.
+
+Final results:
+
+- Operational and application tests: 902 passed.
+- Isolated persistence tests: 56 passed.
+- Total: 958/958 passed.
+- Operational test duration: 59.29 seconds.
+- Persistence test duration: 173.72 seconds.
+- Combined test execution time: 233.01 seconds.
+- Failures: zero.
+- Setup errors: zero.
+
+The original database configuration was restored.
+
+## Phase 8 — Frontend Final Verification
+
+ESLint: passed.
+
+TypeScript compilation: passed.
+
+Vite production build: passed.
+
+Modules transformed: 3,085.
+
+Build duration: 3.33 seconds.
+
+The existing conversational frontend and operational
+dashboard were retained without architectural changes.
+
+## Phase 9 — Documentation and Evidence Preservation
+
+Created a professional repository README.
+
+Documented:
+
+- Business problem.
+- System architecture.
+- Technology stack.
+- Database design.
+- ML methodology.
+- Retrieval architecture.
+- Agent evaluation.
+- Observability.
+- Frontend capabilities.
+- Regression testing.
+- Deployment instructions.
+- Known limitations and future work.
+
+Verified nine documentation links with zero missing links.
+
+Preserved selected agent, ML and RAG evaluation reports
+under docs/evaluation-results.
+
+Removed a trailing whitespace issue in reasoning.py.
+
+The historical benchmark freeze manifest was retained
+without modifying its original source fingerprint.
+
+## Final Engineering Summary
+
+Delivered an end-to-end agentic warehouse intelligence
+application incorporating:
+
+- Twenty-nine relational business tables.
+- Approximately 317,540 synthetic records.
+- Six validated operational tools.
+- Hybrid deterministic and LLM orchestration.
+- Temporally evaluated machine learning.
+- Hybrid RAG and cross-encoder reranking.
+- FastAPI backend.
+- React and TypeScript frontend.
+- LangSmith operational tracing.
+- Structured evaluation and regression testing.
+- Docker deployment configuration.
+
+Verified achievements:
+
+- 958/958 automated Python tests passed.
+- 100 held-out agent scenarios evaluated.
+- 491 benchmark reference facts.
+- 45/45 deterministic operational investigations passed.
+- 10/10 delay risk integration scenarios passed.
+- 15/15 SOP document retrieval scenarios passed.
+- 10/10 conversation scenarios passed.
+- ML average precision: 0.9995.
+- ML delayed-order recall: 98.67%.
+- Development mean latency reduction: approximately 97.8%.
+
+Outstanding limitations:
+
+- Flexible LLM planning reliability.
+- Held-out overall tool-selection target not achieved.
+- Held-out overall latency target not achieved.
+- Synthetic data generalisability.
+- Semantic answer evaluation limitations.
+- Nonzero reservation reference coverage.
+- Dedicated LLM trace verification.
+- Docker runtime verification.
+- Full database restoration verification.
+- Authentication and persistent conversation storage.
+
+The project prioritises transparent engineering evidence
+over unsupported performance claims.

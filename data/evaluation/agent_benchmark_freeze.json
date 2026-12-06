@@ -1,0 +1,64 @@
+{
+  "freeze_version": "1.0.0",
+  "frozen_at": "2026-12-06T12:53:25.113295+00:00",
+  "benchmark_version": "2.0.0",
+  "benchmark_sha256": "092ad89f27b204602b23f5f6905b6a972f572ab184e142de0281d4f33970e20d",
+  "original_candidate_sha256": "fd0f9bbb55da0613c05c9e5951043007abdc723e66efd8280bb5859706851e95",
+  "development_sha256": "31114def4991b8378ec2133cdb7ea91d667d7d24c035624fa95b256e975b649d",
+  "source_sha256": "bda04d9eb27ba2cb4f23256151b0039e3db8a5681448480b6f60decbf188f5b1",
+  "git_commit": "af9c8c84c2d173c98cf443a5d59f2358ce450783",
+  "agent_version": "1.0.0",
+  "synthetic_data": true,
+  "scenario_count": 100,
+  "reference_fact_count": 491,
+  "category_distribution": {
+    "inventory": 15,
+    "stock_movements": 10,
+    "discrepancies": 10,
+    "order_status": 10,
+    "delay_risk": 10,
+    "sop_retrieval": 15,
+    "multi_tool": 10,
+    "conversation_context": 10,
+    "ambiguous": 5,
+    "unsupported": 5
+  },
+  "reference_sha256": {
+    "agent_reference_data.json": "e52aeea319f75b558a6d31051b8210a676ffc01c200268e8f60858080ae86317",
+    "agent_reference_supplement.json": "36dbc03f596c8f0f5c216a548dce94b5e63e3c3c7bea14d8629d258495b069c2",
+    "agent_inventory_availability_references.json": "953211b494ed931d75717fcb72370562f56e582c14a47ac1e9305ae71a1f6a0f",
+    "agent_ml_score_references.json": "d7f83638d60a2b0a762886416d6ef673c55041f637e8722eebce835c83ba26c6"
+  },
+  "model_artifact_sha256": "0c3455a2ea7cd38f8e906b065403b04a3725105a5f0b5533ab6021e608710528",
+  "llm_configuration": {
+    "model": "llama3.2:3b",
+    "provider": "ollama",
+    "temperature": 0.0,
+    "context_window": 4096
+  },
+  "evaluation_targets": {
+    "scenario_success": 0.9,
+    "tool_required_selection_accuracy": 0.9,
+    "positive_evidence_support_proxy": 0.9,
+    "automated_correctness_proxy": 0.9,
+    "p95_latency_ms_exclusive": 5000
+  },
+  "evaluation_protocol": {
+    "execution_mode": "live",
+    "include_failed_requests": true,
+    "include_cold_start_latency": true,
+    "report_actual_execution_routes": true,
+    "report_llm_invocation_attempts": true,
+    "post_freeze_tuning": false
+  },
+  "known_limitations": [
+    "Synthetic warehouse dataset.",
+    "Benchmark partly derived from reusable templates.",
+    "SOP checks primarily measure document retrieval.",
+    "Evidence support and correctness are automated proxies.",
+    "ML reference scores are strongly imbalanced.",
+    "Inventory references lack nonzero reservations.",
+    "Temporal filtering coverage is limited.",
+    "Multi-entity comparative investigations are limited."
+  ]
+}

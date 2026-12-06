@@ -2,11 +2,51 @@ from typing import Any
 
 
 NORMALISABLE_OPTIONAL_FIELDS = {
+
     "inventory_lookup": {
+        "sku",
+        "search",
+        "category",
         "warehouse",
+        "limit",
+        "offset",
     },
+
     "stock_movement_analysis": {
+        "sku",
         "warehouse",
+        "movement_reference",
+        "movement_type",
+        "batch_number",
+        "lpn",
+        "reference_number",
+        "start_at",
+        "end_at",
+        "limit",
+        "offset",
+    },
+
+    "discrepancy_investigation": {
+        "discrepancy_reference",
+        "sku",
+        "warehouse",
+        "severity",
+        "status",
+        "root_cause_code",
+        "limit",
+        "offset",
+    },
+
+    "order_status_investigation": set(),
+
+    "order_delay_risk_prediction": {
+        "as_of",
+    },
+
+    "warehouse_sop_retrieval": {
+        "domain",
+        "document_id",
+        "top_k",
     },
 }
 

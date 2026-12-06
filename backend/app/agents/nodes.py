@@ -1,4 +1,5 @@
 from uuid import uuid4
+from langchain_core.messages import AIMessage
 
 from backend.app.agents.router import (
     route_query,
@@ -7,7 +8,21 @@ from backend.app.agents.router import (
 from backend.app.agents.state import (
     WarehouseAgentState,
 )
+from backend.app.agents.config import (
+    MAX_AGENT_ITERATIONS,
+    MAX_TOOL_CALLS,
+    MAX_TOOL_CALLS_PER_ITERATION,
+)
 
+from backend.app.agents.executor import (
+    execute_tool_call,
+    tool_call_fingerprint,
+)
+
+from backend.app.agents.evidence import (
+    collect_evidence,
+    collect_citations,
+)
 
 def route_request(
     state: WarehouseAgentState,
@@ -16,7 +31,22 @@ def route_request(
     decision = route_query(
         state["user_query"]
     )
+    if decision.route == "unsupported":
 
+        return {
+
+            "pending_tool_calls": [],
+
+            "status": "insufficient_evidence",
+
+            "final_answer": decision.reason,
+
+            "messages": [
+                AIMessage(
+                    content=decision.reason
+                )
+            ],
+        }
     if decision.route == "fast_path":
 
         if decision.tool_name is None:
@@ -65,27 +95,18 @@ def select_next_node(
 
         return "llm_reasoning"
 
+    if (
+        state["status"] == "insufficient_evidence"
+        and state["final_answer"]
+    ):
+
+        return "finish_unsupported"
+
     raise RuntimeError(
 
         f"Unexpected routing status: "
         f"{state['status']}"
     )
-
-from backend.app.agents.config import (
-    MAX_AGENT_ITERATIONS,
-    MAX_TOOL_CALLS,
-    MAX_TOOL_CALLS_PER_ITERATION,
-)
-
-from backend.app.agents.executor import (
-    execute_tool_call,
-    tool_call_fingerprint,
-)
-
-from backend.app.agents.evidence import (
-    collect_evidence,
-    collect_citations,
-)
 
 
 def execute_tools(

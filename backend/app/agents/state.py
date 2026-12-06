@@ -24,6 +24,16 @@ AgentStatus = Literal[
 ]
 
 
+AgentExecutionRoute = Literal[
+    "unknown",
+    "fast_path",
+    "deterministic_plan",
+    "llm_path",
+    "clarification",
+    "unsupported",
+]
+
+
 class AgentToolCall(TypedDict):
 
     call_id: str
@@ -97,6 +107,12 @@ class WarehouseAgentState(TypedDict):
     iteration_count: int
 
     tool_call_count: int
+
+    execution_route: AgentExecutionRoute
+
+    planner_invocation_count: int
+
+    llm_invocation_count: int
 
     # Evidence
 
@@ -173,6 +189,12 @@ def create_initial_state(
         "iteration_count": 0,
 
         "tool_call_count": 0,
+
+        "execution_route": "unknown",
+
+        "planner_invocation_count": 0,
+
+        "llm_invocation_count": 0,
 
         "evidence": [],
 

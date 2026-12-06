@@ -1,0 +1,471 @@
+{
+  "reference_version": "1.1.0-supplement",
+  "generated_at": "2026-12-06T12:35:54.844096+00:00",
+  "synthetic_data": true,
+  "original_reference_sha256": "e52aeea319f75b558a6d31051b8210a676ffc01c200268e8f60858080ae86317",
+  "reference_method": "Independent read-only SQL extraction",
+  "inventory_movement_references": [
+    {
+      "sku": "SYN-CT-00001",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "total_movements": 34,
+      "first_movement_at": "2025-12-21T04:08:54.123390+00:00",
+      "last_movement_at": "2026-11-24T03:31:08.341603+00:00",
+      "receipt_count": 10,
+      "dispatch_count": 7
+    },
+    {
+      "sku": "SYN-CT-00002",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "total_movements": 15,
+      "first_movement_at": "2026-01-04T13:44:00.747446+00:00",
+      "last_movement_at": "2026-11-29T05:10:22.291102+00:00",
+      "receipt_count": 7,
+      "dispatch_count": 2
+    },
+    {
+      "sku": "SYN-CT-00003",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "total_movements": 10,
+      "first_movement_at": "2026-02-28T16:31:11.580696+00:00",
+      "last_movement_at": "2026-09-08T18:37:00.258163+00:00",
+      "receipt_count": 10,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-CT-00004",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "total_movements": 22,
+      "first_movement_at": "2025-12-28T17:50:49.965637+00:00",
+      "last_movement_at": "2026-11-22T09:40:46.545318+00:00",
+      "receipt_count": 21,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-CT-00005",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "total_movements": 13,
+      "first_movement_at": "2026-01-15T10:14:03.684051+00:00",
+      "last_movement_at": "2026-06-08T17:16:26+00:00",
+      "receipt_count": 5,
+      "dispatch_count": 2
+    },
+    {
+      "sku": "SYN-EC-00001",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "total_movements": 31,
+      "first_movement_at": "2026-01-07T16:49:17.953229+00:00",
+      "last_movement_at": "2026-11-04T01:16:26.955817+00:00",
+      "receipt_count": 12,
+      "dispatch_count": 6
+    },
+    {
+      "sku": "SYN-EC-00002",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "total_movements": 62,
+      "first_movement_at": "2025-12-27T20:23:23.707931+00:00",
+      "last_movement_at": "2026-11-26T19:17:17+00:00",
+      "receipt_count": 15,
+      "dispatch_count": 19
+    },
+    {
+      "sku": "SYN-EC-00003",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "total_movements": 15,
+      "first_movement_at": "2026-01-04T21:44:42.295651+00:00",
+      "last_movement_at": "2026-11-04T18:51:20.484756+00:00",
+      "receipt_count": 9,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-EC-00004",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "total_movements": 26,
+      "first_movement_at": "2026-01-20T17:35:32.967911+00:00",
+      "last_movement_at": "2026-11-27T10:09:27.336143+00:00",
+      "receipt_count": 9,
+      "dispatch_count": 6
+    },
+    {
+      "sku": "SYN-EC-00005",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "total_movements": 70,
+      "first_movement_at": "2026-01-04T21:44:42.295651+00:00",
+      "last_movement_at": "2026-11-25T01:04:44.553103+00:00",
+      "receipt_count": 21,
+      "dispatch_count": 18
+    },
+    {
+      "sku": "SYN-FT-00001",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "total_movements": 118,
+      "first_movement_at": "2026-03-07T07:18:41.730816+00:00",
+      "last_movement_at": "2026-11-30T19:03:00+00:00",
+      "receipt_count": 45,
+      "dispatch_count": 12
+    },
+    {
+      "sku": "SYN-FT-00002",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "total_movements": 195,
+      "first_movement_at": "2025-12-19T01:35:05.867862+00:00",
+      "last_movement_at": "2026-11-26T14:50:44+00:00",
+      "receipt_count": 52,
+      "dispatch_count": 34
+    },
+    {
+      "sku": "SYN-FT-00003",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "total_movements": 99,
+      "first_movement_at": "2026-01-06T00:42:12.115532+00:00",
+      "last_movement_at": "2026-11-28T10:19:28+00:00",
+      "receipt_count": 19,
+      "dispatch_count": 24
+    },
+    {
+      "sku": "SYN-FT-00004",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "total_movements": 264,
+      "first_movement_at": "2025-12-17T02:22:36.874612+00:00",
+      "last_movement_at": "2026-11-24T23:30:38.116841+00:00",
+      "receipt_count": 71,
+      "dispatch_count": 32
+    },
+    {
+      "sku": "SYN-FT-00005",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "total_movements": 74,
+      "first_movement_at": "2026-01-03T01:54:42.966461+00:00",
+      "last_movement_at": "2026-11-18T18:14:25+00:00",
+      "receipt_count": 9,
+      "dispatch_count": 23
+    },
+    {
+      "sku": "SYN-MC-00001",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "total_movements": 16,
+      "first_movement_at": "2026-02-13T14:59:30.831245+00:00",
+      "last_movement_at": "2026-10-31T07:12:11.093144+00:00",
+      "receipt_count": 8,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-MC-00002",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "total_movements": 13,
+      "first_movement_at": "2026-03-22T15:38:02.355024+00:00",
+      "last_movement_at": "2026-11-10T22:11:20.678373+00:00",
+      "receipt_count": 10,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-MC-00003",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "total_movements": 106,
+      "first_movement_at": "2025-12-22T15:07:14.189353+00:00",
+      "last_movement_at": "2026-11-25T02:18:48.700972+00:00",
+      "receipt_count": 19,
+      "dispatch_count": 34
+    },
+    {
+      "sku": "SYN-MC-00004",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "total_movements": 90,
+      "first_movement_at": "2025-12-28T23:31:25.546020+00:00",
+      "last_movement_at": "2026-11-16T22:52:05.786112+00:00",
+      "receipt_count": 20,
+      "dispatch_count": 23
+    },
+    {
+      "sku": "SYN-MC-00005",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "total_movements": 67,
+      "first_movement_at": "2025-12-30T15:56:35.897194+00:00",
+      "last_movement_at": "2026-09-16T18:56:26.480518+00:00",
+      "receipt_count": 15,
+      "dispatch_count": 16
+    },
+    {
+      "sku": "SYN-SB-00001",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "total_movements": 10,
+      "first_movement_at": "2026-03-23T06:57:43.309862+00:00",
+      "last_movement_at": "2026-08-19T06:36:52.307896+00:00",
+      "receipt_count": 4,
+      "dispatch_count": 2
+    },
+    {
+      "sku": "SYN-SB-00002",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "total_movements": 75,
+      "first_movement_at": "2026-01-25T15:14:50.920694+00:00",
+      "last_movement_at": "2026-11-20T21:28:58+00:00",
+      "receipt_count": 14,
+      "dispatch_count": 22
+    },
+    {
+      "sku": "SYN-SB-00003",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "total_movements": 74,
+      "first_movement_at": "2026-02-24T09:43:04.079458+00:00",
+      "last_movement_at": "2026-11-09T10:40:39.519511+00:00",
+      "receipt_count": 17,
+      "dispatch_count": 18
+    },
+    {
+      "sku": "SYN-SB-00004",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "total_movements": 28,
+      "first_movement_at": "2026-02-04T21:45:06.344799+00:00",
+      "last_movement_at": "2026-11-29T04:06:41.375637+00:00",
+      "receipt_count": 13,
+      "dispatch_count": 4
+    },
+    {
+      "sku": "SYN-SB-00005",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "total_movements": 37,
+      "first_movement_at": "2025-12-31T16:45:20.145979+00:00",
+      "last_movement_at": "2026-11-04T10:07:16+00:00",
+      "receipt_count": 8,
+      "dispatch_count": 10
+    },
+    {
+      "sku": "SYN-SS-00001",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "total_movements": 16,
+      "first_movement_at": "2026-04-03T00:58:58.463864+00:00",
+      "last_movement_at": "2026-11-30T09:54:11+00:00",
+      "receipt_count": 8,
+      "dispatch_count": 2
+    },
+    {
+      "sku": "SYN-SS-00002",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "total_movements": 29,
+      "first_movement_at": "2026-01-11T11:55:04.881622+00:00",
+      "last_movement_at": "2026-11-09T15:10:05.214548+00:00",
+      "receipt_count": 7,
+      "dispatch_count": 6
+    },
+    {
+      "sku": "SYN-SS-00003",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "total_movements": 3,
+      "first_movement_at": "2026-01-19T08:09:26.182342+00:00",
+      "last_movement_at": "2026-10-22T15:49:11.712536+00:00",
+      "receipt_count": 3,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-SS-00004",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "total_movements": 27,
+      "first_movement_at": "2026-05-27T10:58:24.528768+00:00",
+      "last_movement_at": "2026-11-01T12:16:18.465422+00:00",
+      "receipt_count": 15,
+      "dispatch_count": 2
+    },
+    {
+      "sku": "SYN-SS-00005",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "total_movements": 47,
+      "first_movement_at": "2026-01-23T14:34:47.463053+00:00",
+      "last_movement_at": "2026-11-11T17:23:21.855925+00:00",
+      "receipt_count": 13,
+      "dispatch_count": 11
+    }
+  ],
+  "snapshot_order_references": [
+    {
+      "call_off_number": "SYN-CO-00005932",
+      "status": "OPEN",
+      "priority": "CRITICAL",
+      "required_delivery_at": "2026-11-25T23:27:46+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005945",
+      "status": "OPEN",
+      "priority": "CRITICAL",
+      "required_delivery_at": "2026-11-26T19:57:52+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00005972",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "CRITICAL",
+      "required_delivery_at": "2026-11-28T19:34:40+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00005973",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "CRITICAL",
+      "required_delivery_at": "2026-11-28T20:30:39+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005981",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "CRITICAL",
+      "required_delivery_at": "2026-11-29T21:14:06+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00005977",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "HIGH",
+      "required_delivery_at": "2026-11-29T06:55:29+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005986",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "HIGH",
+      "required_delivery_at": "2026-11-30T22:38:16+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005990",
+      "status": "OPEN",
+      "priority": "HIGH",
+      "required_delivery_at": "2026-12-01T09:04:19+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00005991",
+      "status": "DELIVERED",
+      "priority": "HIGH",
+      "required_delivery_at": "2026-12-03T01:09:02+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005992",
+      "status": "OPEN",
+      "priority": "HIGH",
+      "required_delivery_at": "2026-12-02T14:25:14+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005959",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "LOW",
+      "required_delivery_at": "2026-12-05T01:15:28+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005963",
+      "status": "OPEN",
+      "priority": "LOW",
+      "required_delivery_at": "2026-12-05T00:18:15+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005964",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "LOW",
+      "required_delivery_at": "2026-12-04T09:28:40+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005982",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "LOW",
+      "required_delivery_at": "2026-12-07T17:30:29+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00006000",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "LOW",
+      "required_delivery_at": "2026-12-07T11:56:21+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00005995",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2026-12-03T22:10:10+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005996",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2026-12-03T16:21:44+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00005997",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2026-12-05T22:34:00+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00005998",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2026-12-04T19:18:06+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00005999",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2026-12-03T17:54:44+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    }
+  ]
+}

@@ -114,6 +114,8 @@ class WarehouseConversation:
                 resolution.clarification
             )
 
+            state["execution_route"] = "clarification"
+
         else:
 
             state = initial_state

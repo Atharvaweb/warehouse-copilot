@@ -67,7 +67,7 @@ def ensure_empty_master_tables(
         "SELECT current_database()"
     ).scalar_one()
 
-    if database_name != "warehouse_copilot":
+    if database_name not in {"warehouse_copilot", "warehouse_copilot_test"}:
 
         raise RuntimeError(
             f"Unexpected database: {database_name}"

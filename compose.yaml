@@ -1,0 +1,116 @@
+name: warehouse-copilot
+
+services:
+
+  postgres:
+
+    image: postgres:17
+
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: ${DB_NAME:-warehouse_copilot}
+      POSTGRES_USER: ${DB_USER:-warehouse_app}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+    mem_limit: 768m
+
+
+  backend:
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    restart: unless-stopped
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+    environment:
+
+      APP_ENV: deployment
+      APP_DEBUG: "false"
+
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_NAME: ${DB_NAME:-warehouse_copilot}
+      DB_USER: ${DB_USER:-warehouse_app}
+      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
+
+      DB_POOL_SIZE: "3"
+      DB_MAX_OVERFLOW: "2"
+      DB_POOL_TIMEOUT: "30"
+
+      APP_TIMEZONE: UTC
+      LOG_LEVEL: INFO
+
+      WAREHOUSE_API_ENVIRONMENT: deployment
+      WAREHOUSE_API_HOST: "0.0.0.0"
+      WAREHOUSE_API_PORT: "8000"
+      WAREHOUSE_API_DEBUG: "false"
+      WAREHOUSE_API_MAX_CONCURRENT_INVESTIGATIONS: "1"
+
+      WAREHOUSE_LLM_PROVIDER: ollama
+      WAREHOUSE_LLM_MODEL: llama3.2:3b
+      WAREHOUSE_OLLAMA_URL: http://host.docker.internal:11434
+
+      LANGSMITH_TRACING: ${LANGSMITH_TRACING:-false}
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}
+      LANGSMITH_ENDPOINT: https://api.smith.langchain.com
+      LANGSMITH_AGENT_ID: warehouse-copilot
+      LANGSMITH_AGENT_ENVIRONMENT: local
+
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+      - huggingface_cache:/home/warehouse/.cache/huggingface
+
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    mem_limit: 2500m
+
+    cpus: 2.0
+
+
+  frontend:
+
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+      args:
+        VITE_API_BASE_URL: /backend
+
+    restart: unless-stopped
+
+    depends_on:
+      backend:
+        condition: service_healthy
+
+    ports:
+      - "127.0.0.1:8080:80"
+
+    mem_limit: 128m
+
+
+volumes:
+
+  postgres_data:
+
+  huggingface_cache:

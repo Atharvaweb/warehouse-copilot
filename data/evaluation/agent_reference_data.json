@@ -1,0 +1,1582 @@
+{
+  "reference_version": "1.0.0",
+  "generated_at": "2026-12-06T10:13:31.444516+00:00",
+  "synthetic_data": true,
+  "warehouses": [
+    {
+      "warehouse_code": "SYN-WH-001",
+      "name": "Westbridge Logistics Centre",
+      "city": "Bridgwater",
+      "is_active": true
+    },
+    {
+      "warehouse_code": "SYN-WH-002",
+      "name": "Northfield Engineering Warehouse",
+      "city": "Bristol",
+      "is_active": true
+    },
+    {
+      "warehouse_code": "SYN-WH-003",
+      "name": "Severn Materials Distribution Centre",
+      "city": "Avonmouth",
+      "is_active": true
+    }
+  ],
+  "inventory": [
+    {
+      "sku": "SYN-CT-00001",
+      "item_name": "Cable ladder 900x150x3000 mm - 2.5 mm",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "inventory_positions": 27,
+      "physical_stock": "310.000"
+    },
+    {
+      "sku": "SYN-CT-00002",
+      "item_name": "Perforated cable tray 100x100x3000 mm - 2.0 mm",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "inventory_positions": 13,
+      "physical_stock": "383.000"
+    },
+    {
+      "sku": "SYN-CT-00003",
+      "item_name": "Perforated cable tray 600x150x3000 mm - 2.5 mm",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "inventory_positions": 10,
+      "physical_stock": "483.000"
+    },
+    {
+      "sku": "SYN-CT-00004",
+      "item_name": "Perforated cable tray 900x150x6000 mm - 2.0 mm",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "inventory_positions": 22,
+      "physical_stock": "497.000"
+    },
+    {
+      "sku": "SYN-CT-00005",
+      "item_name": "Perforated cable tray 600x75x3000 mm - 1.5 mm",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "inventory_positions": 11,
+      "physical_stock": "213.000"
+    },
+    {
+      "sku": "SYN-EC-00001",
+      "item_name": "Unarmoured control cable 4-core 2.5 mm2",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 25,
+      "physical_stock": "6123.701"
+    },
+    {
+      "sku": "SYN-EC-00002",
+      "item_name": "Unarmoured power cable 3-core 16 mm2",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 43,
+      "physical_stock": "7031.020"
+    },
+    {
+      "sku": "SYN-EC-00003",
+      "item_name": "Unarmoured power cable 4-core 2.5 mm2",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 15,
+      "physical_stock": "2800.000"
+    },
+    {
+      "sku": "SYN-EC-00004",
+      "item_name": "Armoured power cable 4-core 35 mm2",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 20,
+      "physical_stock": "2350.713"
+    },
+    {
+      "sku": "SYN-EC-00005",
+      "item_name": "Unarmoured control cable 19-core 2.5 mm2",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 51,
+      "physical_stock": "8096.013"
+    },
+    {
+      "sku": "SYN-FT-00001",
+      "item_name": "Hex bolt M20x40 mm - grade 8.8",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 105,
+      "physical_stock": "4693.000"
+    },
+    {
+      "sku": "SYN-FT-00002",
+      "item_name": "Hex bolt M12x200 mm - grade 8.8",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 161,
+      "physical_stock": "3601.000"
+    },
+    {
+      "sku": "SYN-FT-00003",
+      "item_name": "Hex bolt M8x30 mm - grade 8.8",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 75,
+      "physical_stock": "7851.000"
+    },
+    {
+      "sku": "SYN-FT-00004",
+      "item_name": "Hex bolt M16x120 mm - grade A4-80",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 230,
+      "physical_stock": "4796.000"
+    },
+    {
+      "sku": "SYN-FT-00005",
+      "item_name": "Hex bolt M10x30 mm - grade 10.9",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 50,
+      "physical_stock": "2574.000"
+    },
+    {
+      "sku": "SYN-MC-00001",
+      "item_name": "Stainless steel pipe OD 219.1 mm x 3.0 mm wall",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 16,
+      "physical_stock": "815.000"
+    },
+    {
+      "sku": "SYN-MC-00002",
+      "item_name": "Carbon steel pipe OD 114.3 mm x 6.0 mm wall",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 13,
+      "physical_stock": "788.000"
+    },
+    {
+      "sku": "SYN-MC-00003",
+      "item_name": "Carbon steel pipe OD 114.3 mm x 8.0 mm wall",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 72,
+      "physical_stock": "977.068"
+    },
+    {
+      "sku": "SYN-MC-00004",
+      "item_name": "Carbon steel pipe OD 168.3 mm x 5.0 mm wall",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 67,
+      "physical_stock": "1189.175"
+    },
+    {
+      "sku": "SYN-MC-00005",
+      "item_name": "Stainless steel pipe OD 168.3 mm x 3.0 mm wall",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "inventory_positions": 51,
+      "physical_stock": "1110.943"
+    },
+    {
+      "sku": "SYN-SB-00001",
+      "item_name": "S275 support bracket 900x100x200 mm - 6 mm",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 8,
+      "physical_stock": "358.000"
+    },
+    {
+      "sku": "SYN-SB-00002",
+      "item_name": "S275 support bracket 900x40x100 mm - 10 mm",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 53,
+      "physical_stock": "474.000"
+    },
+    {
+      "sku": "SYN-SB-00003",
+      "item_name": "S275 support bracket 200x100x150 mm - 8 mm",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 55,
+      "physical_stock": "1670.000"
+    },
+    {
+      "sku": "SYN-SB-00004",
+      "item_name": "S275 support bracket 200x100x200 mm - 10 mm",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 24,
+      "physical_stock": "960.000"
+    },
+    {
+      "sku": "SYN-SB-00005",
+      "item_name": "S275 support bracket 900x40x250 mm - 4 mm",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "inventory_positions": 27,
+      "physical_stock": "276.000"
+    },
+    {
+      "sku": "SYN-SS-00001",
+      "item_name": "S355 structural steel plate 3000x100x6 mm",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "inventory_positions": 14,
+      "physical_stock": "72.000"
+    },
+    {
+      "sku": "SYN-SS-00002",
+      "item_name": "S355 structural steel plate 200x750x15 mm",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "inventory_positions": 23,
+      "physical_stock": "97.000"
+    },
+    {
+      "sku": "SYN-SS-00003",
+      "item_name": "S275 structural steel plate 3000x150x20 mm",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "inventory_positions": 3,
+      "physical_stock": "46.000"
+    },
+    {
+      "sku": "SYN-SS-00004",
+      "item_name": "S275 structural steel plate 3000x750x25 mm",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "inventory_positions": 25,
+      "physical_stock": "124.000"
+    },
+    {
+      "sku": "SYN-SS-00005",
+      "item_name": "S275 structural steel plate 1500x200x6 mm",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "inventory_positions": 36,
+      "physical_stock": "190.000"
+    }
+  ],
+  "stock_movements": [
+    {
+      "sku": "SYN-CT-00197",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "total_movements": 25,
+      "first_movement_at": "2026-01-04 08:12:42.172903+00:00",
+      "last_movement_at": "2026-11-18 09:37:21.282397+00:00",
+      "receipt_count": 19,
+      "dispatch_count": 1
+    },
+    {
+      "sku": "SYN-CT-00198",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "total_movements": 23,
+      "first_movement_at": "2026-02-06 03:14:33.788260+00:00",
+      "last_movement_at": "2026-11-29 06:00:07.349697+00:00",
+      "receipt_count": 14,
+      "dispatch_count": 3
+    },
+    {
+      "sku": "SYN-CT-00199",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "total_movements": 16,
+      "first_movement_at": "2026-05-21 12:31:22.223731+00:00",
+      "last_movement_at": "2026-10-19 00:47:41.135088+00:00",
+      "receipt_count": 6,
+      "dispatch_count": 4
+    },
+    {
+      "sku": "SYN-CT-00200",
+      "category": "CABLE_MANAGEMENT",
+      "unit_of_measure": "EA",
+      "total_movements": 25,
+      "first_movement_at": "2025-12-31 15:16:22.284614+00:00",
+      "last_movement_at": "2026-09-07 21:48:34.020826+00:00",
+      "receipt_count": 21,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-EC-00117",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "total_movements": 66,
+      "first_movement_at": "2026-01-03 14:10:31.875034+00:00",
+      "last_movement_at": "2026-11-24 09:55:02+00:00",
+      "receipt_count": 19,
+      "dispatch_count": 16
+    },
+    {
+      "sku": "SYN-EC-00118",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "total_movements": 18,
+      "first_movement_at": "2026-01-02 20:18:28.050248+00:00",
+      "last_movement_at": "2026-11-27 10:09:27.336143+00:00",
+      "receipt_count": 17,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-EC-00119",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "total_movements": 21,
+      "first_movement_at": "2026-02-04 05:55:07.475944+00:00",
+      "last_movement_at": "2026-10-29 07:21:34.697975+00:00",
+      "receipt_count": 19,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-EC-00120",
+      "category": "ELECTRICAL",
+      "unit_of_measure": "M",
+      "total_movements": 80,
+      "first_movement_at": "2026-01-04 21:44:42.295651+00:00",
+      "last_movement_at": "2026-11-27 08:59:28+00:00",
+      "receipt_count": 10,
+      "dispatch_count": 31
+    },
+    {
+      "sku": "SYN-FT-00117",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "total_movements": 353,
+      "first_movement_at": "2025-12-25 21:18:01.076383+00:00",
+      "last_movement_at": "2026-11-30 15:44:35.761570+00:00",
+      "receipt_count": 87,
+      "dispatch_count": 59
+    },
+    {
+      "sku": "SYN-FT-00118",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "total_movements": 292,
+      "first_movement_at": "2025-12-25 21:18:01.076383+00:00",
+      "last_movement_at": "2026-11-19 10:51:02+00:00",
+      "receipt_count": 80,
+      "dispatch_count": 36
+    },
+    {
+      "sku": "SYN-FT-00119",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "total_movements": 658,
+      "first_movement_at": "2026-01-08 10:18:57.179244+00:00",
+      "last_movement_at": "2026-11-18 16:00:00+00:00",
+      "receipt_count": 152,
+      "dispatch_count": 115
+    },
+    {
+      "sku": "SYN-FT-00120",
+      "category": "FASTENERS",
+      "unit_of_measure": "EA",
+      "total_movements": 216,
+      "first_movement_at": "2026-01-16 23:24:22.863678+00:00",
+      "last_movement_at": "2026-11-24 16:00:00+00:00",
+      "receipt_count": 42,
+      "dispatch_count": 49
+    },
+    {
+      "sku": "SYN-MC-00077",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "total_movements": 100,
+      "first_movement_at": "2025-12-22 15:07:14.189353+00:00",
+      "last_movement_at": "2026-11-10 22:11:20.678373+00:00",
+      "receipt_count": 13,
+      "dispatch_count": 37
+    },
+    {
+      "sku": "SYN-MC-00078",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "total_movements": 10,
+      "first_movement_at": "2026-03-29 13:04:43.121831+00:00",
+      "last_movement_at": "2026-11-08 10:51:37.234537+00:00",
+      "receipt_count": 9,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-MC-00079",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "total_movements": 80,
+      "first_movement_at": "2026-03-03 20:15:49.077458+00:00",
+      "last_movement_at": "2026-11-16 22:52:05.786112+00:00",
+      "receipt_count": 12,
+      "dispatch_count": 28
+    },
+    {
+      "sku": "SYN-MC-00080",
+      "category": "MECHANICAL",
+      "unit_of_measure": "M",
+      "total_movements": 21,
+      "first_movement_at": "2025-12-21 16:26:45.430441+00:00",
+      "last_movement_at": "2026-10-11 21:38:31.071127+00:00",
+      "receipt_count": 17,
+      "dispatch_count": 0
+    },
+    {
+      "sku": "SYN-SB-00157",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "total_movements": 28,
+      "first_movement_at": "2026-02-05 00:43:59.170149+00:00",
+      "last_movement_at": "2026-11-24 14:01:06+00:00",
+      "receipt_count": 9,
+      "dispatch_count": 5
+    },
+    {
+      "sku": "SYN-SB-00158",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "total_movements": 55,
+      "first_movement_at": "2026-01-05 15:21:06.725539+00:00",
+      "last_movement_at": "2026-11-19 00:58:44.995985+00:00",
+      "receipt_count": 13,
+      "dispatch_count": 15
+    },
+    {
+      "sku": "SYN-SB-00159",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "total_movements": 58,
+      "first_movement_at": "2026-04-06 17:20:47.253994+00:00",
+      "last_movement_at": "2026-11-03 21:39:28+00:00",
+      "receipt_count": 14,
+      "dispatch_count": 17
+    },
+    {
+      "sku": "SYN-SB-00160",
+      "category": "STEEL_SUPPORTS",
+      "unit_of_measure": "EA",
+      "total_movements": 21,
+      "first_movement_at": "2026-01-21 23:44:11.669930+00:00",
+      "last_movement_at": "2026-10-22 14:15:26+00:00",
+      "receipt_count": 5,
+      "dispatch_count": 5
+    },
+    {
+      "sku": "SYN-SS-00117",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "total_movements": 51,
+      "first_movement_at": "2026-01-15 04:24:57.216965+00:00",
+      "last_movement_at": "2026-10-19 02:53:24.711581+00:00",
+      "receipt_count": 13,
+      "dispatch_count": 13
+    },
+    {
+      "sku": "SYN-SS-00118",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "total_movements": 37,
+      "first_movement_at": "2025-12-31 22:17:12.469114+00:00",
+      "last_movement_at": "2026-11-01 00:56:19+00:00",
+      "receipt_count": 11,
+      "dispatch_count": 8
+    },
+    {
+      "sku": "SYN-SS-00119",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "total_movements": 50,
+      "first_movement_at": "2026-01-12 02:34:24.490476+00:00",
+      "last_movement_at": "2026-11-11 02:25:11+00:00",
+      "receipt_count": 14,
+      "dispatch_count": 13
+    },
+    {
+      "sku": "SYN-SS-00120",
+      "category": "STRUCTURAL_STEEL",
+      "unit_of_measure": "EA",
+      "total_movements": 19,
+      "first_movement_at": "2026-02-15 16:49:39.753946+00:00",
+      "last_movement_at": "2026-08-29 15:57:25.652498+00:00",
+      "receipt_count": 8,
+      "dispatch_count": 3
+    }
+  ],
+  "discrepancies": [
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000259-005",
+      "severity": "CRITICAL",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "4.000",
+      "root_cause_code": null,
+      "detected_at": "2026-03-24 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000454-007",
+      "severity": "CRITICAL",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "3.000",
+      "root_cause_code": null,
+      "detected_at": "2026-04-30 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000765-003",
+      "severity": "CRITICAL",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "-1.000",
+      "root_cause_code": null,
+      "detected_at": "2026-07-01 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000042-017",
+      "severity": "CRITICAL",
+      "status": "RESOLVED",
+      "variance_quantity": "-5.000",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-02-02 08:00:00+00:00",
+      "resolved_at": "2026-02-02 16:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000085-024",
+      "severity": "CRITICAL",
+      "status": "RESOLVED",
+      "variance_quantity": "-3.000",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-02-16 08:00:00+00:00",
+      "resolved_at": "2026-02-16 16:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000105-011",
+      "severity": "CRITICAL",
+      "status": "RESOLVED",
+      "variance_quantity": "-2.000",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-02-19 08:00:00+00:00",
+      "resolved_at": "2026-02-19 16:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000004-010",
+      "severity": "HIGH",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "12.000",
+      "root_cause_code": null,
+      "detected_at": "2026-01-13 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000034-013",
+      "severity": "HIGH",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "2.000",
+      "root_cause_code": null,
+      "detected_at": "2026-01-29 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000050-007",
+      "severity": "HIGH",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "4.000",
+      "root_cause_code": null,
+      "detected_at": "2026-02-03 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000002-023",
+      "severity": "HIGH",
+      "status": "RESOLVED",
+      "variance_quantity": "-1.000",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-01-12 08:00:00+00:00",
+      "resolved_at": "2026-01-12 16:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000018-007",
+      "severity": "HIGH",
+      "status": "RESOLVED",
+      "variance_quantity": "1.000",
+      "root_cause_code": "COUNTING_ERROR",
+      "detected_at": "2026-01-26 08:00:00+00:00",
+      "resolved_at": "2026-01-26 12:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000018-023",
+      "severity": "HIGH",
+      "status": "RESOLVED",
+      "variance_quantity": "2.000",
+      "root_cause_code": "COUNTING_ERROR",
+      "detected_at": "2026-01-26 08:00:00+00:00",
+      "resolved_at": "2026-01-26 12:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000081-004",
+      "severity": "LOW",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "2.000",
+      "root_cause_code": null,
+      "detected_at": "2026-02-12 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000320-016",
+      "severity": "LOW",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "1.000",
+      "root_cause_code": null,
+      "detected_at": "2026-04-06 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000790-008",
+      "severity": "LOW",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "2.000",
+      "root_cause_code": null,
+      "detected_at": "2026-07-06 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000248-023",
+      "severity": "LOW",
+      "status": "RESOLVED",
+      "variance_quantity": "-2.959",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-03-20 08:00:00+00:00",
+      "resolved_at": "2026-03-20 16:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000297-013",
+      "severity": "LOW",
+      "status": "RESOLVED",
+      "variance_quantity": "-2.866",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-03-31 08:00:00+00:00",
+      "resolved_at": "2026-03-31 16:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000459-022",
+      "severity": "LOW",
+      "status": "RESOLVED",
+      "variance_quantity": "-2.103",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-05-01 08:00:00+00:00",
+      "resolved_at": "2026-05-01 16:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000020-016",
+      "severity": "MEDIUM",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "2.000",
+      "root_cause_code": null,
+      "detected_at": "2026-01-26 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000020-017",
+      "severity": "MEDIUM",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "2.000",
+      "root_cause_code": null,
+      "detected_at": "2026-01-26 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000037-023",
+      "severity": "MEDIUM",
+      "status": "AWAITING_APPROVAL",
+      "variance_quantity": "11.890",
+      "root_cause_code": null,
+      "detected_at": "2026-01-30 08:00:00+00:00",
+      "resolved_at": null
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000008-001",
+      "severity": "MEDIUM",
+      "status": "RESOLVED",
+      "variance_quantity": "-16.000",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-01-19 08:00:00+00:00",
+      "resolved_at": "2026-01-19 16:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000019-004",
+      "severity": "MEDIUM",
+      "status": "RESOLVED",
+      "variance_quantity": "-4.000",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-01-26 08:00:00+00:00",
+      "resolved_at": "2026-01-26 16:00:00+00:00"
+    },
+    {
+      "discrepancy_reference": "SYN-DISC-SYN-CC-00000020-001",
+      "severity": "MEDIUM",
+      "status": "RESOLVED",
+      "variance_quantity": "-0.676",
+      "root_cause_code": "UNKNOWN",
+      "detected_at": "2026-01-26 08:00:00+00:00",
+      "resolved_at": "2026-01-26 16:00:00+00:00"
+    }
+  ],
+  "discrepancy_counts": [
+    {
+      "severity": "CRITICAL",
+      "status": "AWAITING_APPROVAL",
+      "discrepancy_count": 14
+    },
+    {
+      "severity": "CRITICAL",
+      "status": "RESOLVED",
+      "discrepancy_count": 77
+    },
+    {
+      "severity": "HIGH",
+      "status": "AWAITING_APPROVAL",
+      "discrepancy_count": 117
+    },
+    {
+      "severity": "HIGH",
+      "status": "RESOLVED",
+      "discrepancy_count": 383
+    },
+    {
+      "severity": "LOW",
+      "status": "AWAITING_APPROVAL",
+      "discrepancy_count": 3
+    },
+    {
+      "severity": "LOW",
+      "status": "RESOLVED",
+      "discrepancy_count": 20
+    },
+    {
+      "severity": "MEDIUM",
+      "status": "AWAITING_APPROVAL",
+      "discrepancy_count": 57
+    },
+    {
+      "severity": "MEDIUM",
+      "status": "RESOLVED",
+      "discrepancy_count": 245
+    }
+  ],
+  "orders": [
+    {
+      "call_off_number": "SYN-CO-00000214",
+      "status": "DELIVERED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-15 09:27:00+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000258",
+      "status": "DELIVERED",
+      "priority": "HIGH",
+      "required_delivery_at": "2025-12-17 02:41:59+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000320",
+      "status": "DELIVERED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-24 10:21:03+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000439",
+      "status": "DELIVERED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-30 16:46:37+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00000480",
+      "status": "DELIVERED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2026-01-03 01:02:42+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000504",
+      "status": "DELIVERED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2026-01-05 16:11:32+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00000652",
+      "status": "DISPATCHED",
+      "priority": "LOW",
+      "required_delivery_at": "2026-01-17 04:26:03+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000858",
+      "status": "DISPATCHED",
+      "priority": "HIGH",
+      "required_delivery_at": "2026-01-23 22:42:22+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00001363",
+      "status": "DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2026-02-25 11:55:13+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00001593",
+      "status": "DISPATCHED",
+      "priority": "HIGH",
+      "required_delivery_at": "2026-03-08 05:07:36+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00001775",
+      "status": "DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2026-03-21 02:55:20+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00002078",
+      "status": "DISPATCHED",
+      "priority": "LOW",
+      "required_delivery_at": "2026-04-11 09:18:23+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00000001",
+      "status": "OPEN",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-06 22:23:06+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000002",
+      "status": "OPEN",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-07 05:25:35+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000003",
+      "status": "OPEN",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-06 22:30:37+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000004",
+      "status": "OPEN",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-08 03:04:58+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00000005",
+      "status": "OPEN",
+      "priority": "HIGH",
+      "required_delivery_at": "2025-12-03 16:19:53+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000006",
+      "status": "OPEN",
+      "priority": "CRITICAL",
+      "required_delivery_at": "2025-12-01 21:08:49+00:00",
+      "warehouse_code": "SYN-WH-002",
+      "warehouse_name": "Northfield Engineering Warehouse"
+    },
+    {
+      "call_off_number": "SYN-CO-00000076",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-11 07:10:49+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000121",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "CRITICAL",
+      "required_delivery_at": "2025-12-07 11:19:41+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000126",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-11 05:20:54+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000128",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-13 09:27:04+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000132",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "HIGH",
+      "required_delivery_at": "2025-12-10 14:37:39+00:00",
+      "warehouse_code": "SYN-WH-003",
+      "warehouse_name": "Severn Materials Distribution Centre"
+    },
+    {
+      "call_off_number": "SYN-CO-00000151",
+      "status": "PARTIALLY_DISPATCHED",
+      "priority": "NORMAL",
+      "required_delivery_at": "2025-12-12 11:34:15+00:00",
+      "warehouse_code": "SYN-WH-001",
+      "warehouse_name": "Westbridge Logistics Centre"
+    }
+  ],
+  "prediction_snapshots": [
+    {
+      "call_off_number": "SYN-CO-00005932",
+      "call_off_id": 6697,
+      "snapshot_id": 17432,
+      "snapshot_at": "2026-11-25 21:27:46+00:00",
+      "deadline_at": "2026-11-25 23:27:46+00:00",
+      "priority": "CRITICAL",
+      "hours_until_deadline": "2.000000",
+      "active_line_count": 2,
+      "allocation_ratio": "0.000000",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.000000",
+      "quality_hold_line_count": 2,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 1,
+      "priority_rank": 5
+    },
+    {
+      "call_off_number": "SYN-CO-00005945",
+      "call_off_id": 6710,
+      "snapshot_id": 17474,
+      "snapshot_at": "2026-11-26 17:57:52+00:00",
+      "deadline_at": "2026-11-26 19:57:52+00:00",
+      "priority": "CRITICAL",
+      "hours_until_deadline": "2.000000",
+      "active_line_count": 2,
+      "allocation_ratio": "0.000000",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.000000",
+      "quality_hold_line_count": 1,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 0,
+      "priority_rank": 4
+    },
+    {
+      "call_off_number": "SYN-CO-00005972",
+      "call_off_id": 6737,
+      "snapshot_id": 17544,
+      "snapshot_at": "2026-11-28 17:34:40+00:00",
+      "deadline_at": "2026-11-28 19:34:40+00:00",
+      "priority": "CRITICAL",
+      "hours_until_deadline": "2.000000",
+      "active_line_count": 2,
+      "allocation_ratio": "0.500000",
+      "picking_ratio": "0.500000",
+      "dispatch_ratio": "0.500000",
+      "acceptance_ratio": "0.378788",
+      "stock_coverage_ratio": "0.500000",
+      "quality_hold_line_count": 0,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 4,
+      "priority_rank": 3
+    },
+    {
+      "call_off_number": "SYN-CO-00005973",
+      "call_off_id": 6738,
+      "snapshot_id": 17547,
+      "snapshot_at": "2026-11-28 18:30:39+00:00",
+      "deadline_at": "2026-11-28 20:30:39+00:00",
+      "priority": "CRITICAL",
+      "hours_until_deadline": "2.000000",
+      "active_line_count": 2,
+      "allocation_ratio": "0.492593",
+      "picking_ratio": "0.492593",
+      "dispatch_ratio": "0.492593",
+      "acceptance_ratio": "0.314815",
+      "stock_coverage_ratio": "0.492593",
+      "quality_hold_line_count": 2,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 1,
+      "priority_rank": 2
+    },
+    {
+      "call_off_number": "SYN-CO-00005981",
+      "call_off_id": 6746,
+      "snapshot_id": 17568,
+      "snapshot_at": "2026-11-29 19:14:06+00:00",
+      "deadline_at": "2026-11-29 21:14:06+00:00",
+      "priority": "CRITICAL",
+      "hours_until_deadline": "2.000000",
+      "active_line_count": 4,
+      "allocation_ratio": "0.500000",
+      "picking_ratio": "0.500000",
+      "dispatch_ratio": "0.500000",
+      "acceptance_ratio": "0.500000",
+      "stock_coverage_ratio": "0.500000",
+      "quality_hold_line_count": 1,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 1,
+      "priority_rank": 1
+    },
+    {
+      "call_off_number": "SYN-CO-00005977",
+      "call_off_id": 6742,
+      "snapshot_id": 17558,
+      "snapshot_at": "2026-11-29 04:55:29+00:00",
+      "deadline_at": "2026-11-29 06:55:29+00:00",
+      "priority": "HIGH",
+      "hours_until_deadline": "2.000000",
+      "active_line_count": 6,
+      "allocation_ratio": "0.500000",
+      "picking_ratio": "0.500000",
+      "dispatch_ratio": "0.500000",
+      "acceptance_ratio": "0.500000",
+      "stock_coverage_ratio": "0.500000",
+      "quality_hold_line_count": 3,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 7,
+      "priority_rank": 5
+    },
+    {
+      "call_off_number": "SYN-CO-00005986",
+      "call_off_id": 6751,
+      "snapshot_id": 17605,
+      "snapshot_at": "2026-11-30 20:38:16+00:00",
+      "deadline_at": "2026-11-30 22:38:16+00:00",
+      "priority": "HIGH",
+      "hours_until_deadline": "2.000000",
+      "active_line_count": 3,
+      "allocation_ratio": "0.333333",
+      "picking_ratio": "0.333333",
+      "dispatch_ratio": "0.333333",
+      "acceptance_ratio": "0.333333",
+      "stock_coverage_ratio": "0.333333",
+      "quality_hold_line_count": 2,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 1,
+      "priority_rank": 4
+    },
+    {
+      "call_off_number": "SYN-CO-00005990",
+      "call_off_id": 6755,
+      "snapshot_id": 17609,
+      "snapshot_at": "2026-11-30 23:04:19+00:00",
+      "deadline_at": "2026-12-01 09:04:19+00:00",
+      "priority": "HIGH",
+      "hours_until_deadline": "10.000000",
+      "active_line_count": 2,
+      "allocation_ratio": "0.000000",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.000000",
+      "quality_hold_line_count": 2,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 1,
+      "priority_rank": 3
+    },
+    {
+      "call_off_number": "SYN-CO-00005991",
+      "call_off_id": 6756,
+      "snapshot_id": 17588,
+      "snapshot_at": "2026-11-30 13:09:02+00:00",
+      "deadline_at": "2026-12-03 01:09:02+00:00",
+      "priority": "HIGH",
+      "hours_until_deadline": "60.000000",
+      "active_line_count": 1,
+      "allocation_ratio": "1.000000",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "1.000000",
+      "quality_hold_line_count": 0,
+      "pending_picking_tasks": 1,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 8,
+      "priority_rank": 2
+    },
+    {
+      "call_off_number": "SYN-CO-00005992",
+      "call_off_id": 6757,
+      "snapshot_id": 17589,
+      "snapshot_at": "2026-11-30 13:25:14+00:00",
+      "deadline_at": "2026-12-02 14:25:14+00:00",
+      "priority": "HIGH",
+      "hours_until_deadline": "49.000000",
+      "active_line_count": 1,
+      "allocation_ratio": "0.000000",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.000000",
+      "quality_hold_line_count": 1,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 1,
+      "priority_rank": 1
+    },
+    {
+      "call_off_number": "SYN-CO-00005959",
+      "call_off_id": 6724,
+      "snapshot_id": 17512,
+      "snapshot_at": "2026-11-27 18:15:28+00:00",
+      "deadline_at": "2026-12-05 01:15:28+00:00",
+      "priority": "LOW",
+      "hours_until_deadline": "175.000000",
+      "active_line_count": 6,
+      "allocation_ratio": "0.500000",
+      "picking_ratio": "0.500000",
+      "dispatch_ratio": "0.500000",
+      "acceptance_ratio": "0.333333",
+      "stock_coverage_ratio": "0.500000",
+      "quality_hold_line_count": 3,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 12,
+      "priority_rank": 5
+    },
+    {
+      "call_off_number": "SYN-CO-00005963",
+      "call_off_id": 6728,
+      "snapshot_id": 17523,
+      "snapshot_at": "2026-11-28 01:18:15+00:00",
+      "deadline_at": "2026-12-05 00:18:15+00:00",
+      "priority": "LOW",
+      "hours_until_deadline": "167.000000",
+      "active_line_count": 4,
+      "allocation_ratio": "0.000000",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.000000",
+      "quality_hold_line_count": 2,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 7,
+      "priority_rank": 4
+    },
+    {
+      "call_off_number": "SYN-CO-00005964",
+      "call_off_id": 6729,
+      "snapshot_id": 17524,
+      "snapshot_at": "2026-11-28 01:28:40+00:00",
+      "deadline_at": "2026-12-04 09:28:40+00:00",
+      "priority": "LOW",
+      "hours_until_deadline": "152.000000",
+      "active_line_count": 5,
+      "allocation_ratio": "0.200000",
+      "picking_ratio": "0.200000",
+      "dispatch_ratio": "0.200000",
+      "acceptance_ratio": "0.200000",
+      "stock_coverage_ratio": "0.200000",
+      "quality_hold_line_count": 4,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 1,
+      "priority_rank": 3
+    },
+    {
+      "call_off_number": "SYN-CO-00005982",
+      "call_off_id": 6747,
+      "snapshot_id": 17577,
+      "snapshot_at": "2026-11-30 06:30:29+00:00",
+      "deadline_at": "2026-12-07 17:30:29+00:00",
+      "priority": "LOW",
+      "hours_until_deadline": "179.000000",
+      "active_line_count": 3,
+      "allocation_ratio": "0.333333",
+      "picking_ratio": "0.333333",
+      "dispatch_ratio": "0.333333",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.333333",
+      "quality_hold_line_count": 2,
+      "pending_picking_tasks": 0,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 0,
+      "priority_rank": 2
+    },
+    {
+      "call_off_number": "SYN-CO-00006000",
+      "call_off_id": 6765,
+      "snapshot_id": 17603,
+      "snapshot_at": "2026-11-30 19:56:21+00:00",
+      "deadline_at": "2026-12-07 11:56:21+00:00",
+      "priority": "LOW",
+      "hours_until_deadline": "160.000000",
+      "active_line_count": 3,
+      "allocation_ratio": "0.666667",
+      "picking_ratio": "0.097701",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.666667",
+      "quality_hold_line_count": 1,
+      "pending_picking_tasks": 8,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 10,
+      "priority_rank": 1
+    },
+    {
+      "call_off_number": "SYN-CO-00005995",
+      "call_off_id": 6760,
+      "snapshot_id": 17594,
+      "snapshot_at": "2026-11-30 15:10:10+00:00",
+      "deadline_at": "2026-12-03 22:10:10+00:00",
+      "priority": "NORMAL",
+      "hours_until_deadline": "79.000000",
+      "active_line_count": 3,
+      "allocation_ratio": "0.333333",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.333333",
+      "quality_hold_line_count": 2,
+      "pending_picking_tasks": 1,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 2,
+      "priority_rank": 5
+    },
+    {
+      "call_off_number": "SYN-CO-00005996",
+      "call_off_id": 6761,
+      "snapshot_id": 17595,
+      "snapshot_at": "2026-11-30 15:21:44+00:00",
+      "deadline_at": "2026-12-03 16:21:44+00:00",
+      "priority": "NORMAL",
+      "hours_until_deadline": "73.000000",
+      "active_line_count": 5,
+      "allocation_ratio": "0.400000",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.400000",
+      "quality_hold_line_count": 3,
+      "pending_picking_tasks": 2,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 9,
+      "priority_rank": 4
+    },
+    {
+      "call_off_number": "SYN-CO-00005997",
+      "call_off_id": 6762,
+      "snapshot_id": 17597,
+      "snapshot_at": "2026-11-30 17:34:00+00:00",
+      "deadline_at": "2026-12-05 22:34:00+00:00",
+      "priority": "NORMAL",
+      "hours_until_deadline": "125.000000",
+      "active_line_count": 4,
+      "allocation_ratio": "0.750000",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.750000",
+      "quality_hold_line_count": 1,
+      "pending_picking_tasks": 4,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 6,
+      "priority_rank": 3
+    },
+    {
+      "call_off_number": "SYN-CO-00005998",
+      "call_off_id": 6763,
+      "snapshot_id": 17598,
+      "snapshot_at": "2026-11-30 18:18:06+00:00",
+      "deadline_at": "2026-12-04 19:18:06+00:00",
+      "priority": "NORMAL",
+      "hours_until_deadline": "97.000000",
+      "active_line_count": 3,
+      "allocation_ratio": "0.566667",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.566667",
+      "quality_hold_line_count": 2,
+      "pending_picking_tasks": 2,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 7,
+      "priority_rank": 2
+    },
+    {
+      "call_off_number": "SYN-CO-00005999",
+      "call_off_id": 6764,
+      "snapshot_id": 17601,
+      "snapshot_at": "2026-11-30 18:54:44+00:00",
+      "deadline_at": "2026-12-03 17:54:44+00:00",
+      "priority": "NORMAL",
+      "hours_until_deadline": "71.000000",
+      "active_line_count": 2,
+      "allocation_ratio": "0.500000",
+      "picking_ratio": "0.000000",
+      "dispatch_ratio": "0.000000",
+      "acceptance_ratio": "0.000000",
+      "stock_coverage_ratio": "0.500000",
+      "quality_hold_line_count": 0,
+      "pending_picking_tasks": 1,
+      "blocked_picking_tasks": 0,
+      "overdue_picking_tasks": 0,
+      "warehouse_task_backlog": 5,
+      "priority_rank": 1
+    }
+  ],
+  "sop_documents": [
+    {
+      "document_id": "SOP-INB-001",
+      "filename": "SOP-INB-001.md",
+      "sha256": "383c6bbd1105fa8228bac8a216d8889934b314b6ab69e1292f46b8d35ec49fbc",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-INB-001\",\n  \"title\": \"Inbound Material Receiving\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"INB\",\n  \"department\": \"Inbound Operations\",\n  \"owner\": \"Inbound Operations Supervisor\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Inbound Material Receiving\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nControl the receipt of engineering materials, including cable trays, brackets, steel components and associated handling units.\n\n## 2. Responsibilities\n\n- The inbound coordinator verifies the expected shipment.\n- Receiving personnel record physical quantities and condition.\n- The inbound supervisor reviews unresolved receiving exceptions.\n\n## 3. Operational Procedure\n\n1. Identify the inbound shipment using its shipment reference and expected purchase order.\n2. Verify the supplier, delivery documentation, item identifiers and expected quantities.\n3. Count received materials by SKU and handling unit. Record batch identification where applicable.\n4. Record actual received quantities separately from expected quantities.\n5. Create a goods receipt record containing the relevant purchase order and shipment references.\n6. Route materials requiring inspection to the designated inspection process before unrestricted availability.\n7. Confirm that physical material and recorded inventory movements are reconciled.\n\n## 4. Exception Handling and Escalation\n\n- Record unexpected material as an exception rather than assigning it to an unrelated purchase order.\n- Escalate missing documentation, damaged packaging or unidentified items to the inbound supervisor.\n- Do not treat unverified receipts as unrestricted available inventory.\n\n## 5. Required Records\n\n- Inbound shipment reference\n- Purchase order and purchase order line\n- Goods receipt and goods receipt line\n- SKU, batch and handling unit\n- Received quantity and receipt timestamp\n- Receiving exception reference\n"
+    },
+    {
+      "document_id": "SOP-INB-002",
+      "filename": "SOP-INB-002.md",
+      "sha256": "bacbde1ba35fc474006de22bffda49c73c8f615ae18116672098d89347b7b7fe",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-INB-002\",\n  \"title\": \"ASN and Goods Receipt Verification\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"INB\",\n  \"department\": \"Inbound Operations\",\n  \"owner\": \"Inbound Coordinator\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# ASN and Goods Receipt Verification\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nReconcile advance shipment notifications, purchase order quantities and actual material receipts.\n\n## 2. Responsibilities\n\n- The inbound coordinator performs document reconciliation.\n- Receiving personnel confirm the physical quantity.\n- The supervisor authorises the resolution of receiving discrepancies.\n\n## 3. Operational Procedure\n\n1. Retrieve the advance shipment notification (ASN) or expected shipment record.\n2. Match each expected item against the associated purchase order line.\n3. Compare ordered, previously received, expected and physically received quantities.\n4. Calculate shortages and excess quantities without altering the original ordered quantity.\n5. Record partial receipts against the appropriate purchase order lines.\n6. Maintain the remaining outstanding quantity until fulfilled or formally cancelled.\n7. Verify the resulting purchase order status as open, partially received or received.\n\n## 4. Exception Handling and Escalation\n\n- Investigate duplicate delivery documentation before posting another goods receipt.\n- Escalate over-delivery or item substitution for an authorised decision.\n- Do not artificially increase received quantities to close a purchase order.\n\n## 5. Required Records\n\n- ASN or inbound shipment reference\n- Purchase order reference\n- Expected and actual receipt quantities\n- Outstanding purchase order quantity\n- Goods receipt reference\n- Discrepancy resolution record\n"
+    },
+    {
+      "document_id": "SOP-INV-001",
+      "filename": "SOP-INV-001.md",
+      "sha256": "90566dbc3ebb0f0433c47331f4f24124846ec1281587ac29dba18de328ce347c",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-INV-001\",\n  \"title\": \"Cycle Counting\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"INV\",\n  \"department\": \"Inventory Control\",\n  \"owner\": \"Inventory Control Supervisor\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Cycle Counting\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nVerify physical inventory against recorded stock balances through controlled cycle counting.\n\n## 2. Responsibilities\n\n- The stock coordinator prepares the count scope.\n- The assigned counter records the observed quantity.\n- An authorised reviewer investigates count differences.\n\n## 3. Operational Procedure\n\n1. Create a cycle count identifying the warehouse, locations and inventory positions.\n2. Record the expected inventory balance at the relevant count reference time.\n3. Coordinate stock movement controls during the counting activity.\n4. Record the actual physical quantity for each cycle count line.\n5. Calculate the variance as counted quantity minus expected quantity.\n6. Create a discrepancy record for unexplained non-zero variances.\n7. Complete any required recount and review before closing the cycle count.\n\n## 4. Exception Handling and Escalation\n\n- Investigate movements occurring during the count window.\n- Escalate uncertain counts or unidentified handling units for further verification.\n- Do not overwrite physical count results to match the expected quantity.\n\n## 5. Required Records\n\n- Cycle count reference\n- Cycle count line\n- Inventory position and location\n- Expected quantity\n- Counted quantity and variance\n- Count timestamp and assigned counter\n- Associated discrepancy reference\n"
+    },
+    {
+      "document_id": "SOP-INV-002",
+      "filename": "SOP-INV-002.md",
+      "sha256": "f9e687702cce6c1ea11b4265bd3bbb87fcdc109e575331acd501e0c9d4dddb5c",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-INV-002\",\n  \"title\": \"Stock Discrepancy Investigation\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"INV\",\n  \"department\": \"Inventory Control\",\n  \"owner\": \"Inventory Control Supervisor\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Stock Discrepancy Investigation\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nInvestigate differences between physical stock and system inventory while preserving an audit trail.\n\n## 2. Responsibilities\n\n- The inventory controller investigates count variances.\n- Warehouse personnel assist with physical verification.\n- The authorised supervisor approves any required correction.\n\n## 3. Operational Procedure\n\n1. Retrieve the stock discrepancy and associated cycle count line.\n2. Verify the expected quantity, counted quantity and recorded variance.\n3. Check SKU, location, batch, handling unit and stock status.\n4. Review inbound receipts, putaway, transfers, picking, dispatch and inventory adjustment movements.\n5. Investigate transactions around the original count timestamp.\n6. Arrange a recount where the physical quantity remains uncertain.\n7. Record the supported root cause or retain an unknown root cause when evidence is insufficient.\n8. Submit any required inventory adjustment through the authorised approval process.\n9. Verify the adjustment movement and retain the investigation evidence before resolution.\n\n## 4. Exception Handling and Escalation\n\n- Escalate critical discrepancies and unresolved material shortages to inventory control supervision.\n- Restrict affected stock from unrestricted allocation where an unresolved discrepancy makes the balance unreliable.\n- Do not invent a root cause or close a discrepancy without adequate evidence.\n\n## 5. Required Records\n\n- Stock discrepancy reference\n- Associated cycle count line\n- Original and recounted quantities\n- Related stock movement references\n- Root cause classification\n- Investigation notes\n- Approval and adjustment reference\n"
+    },
+    {
+      "document_id": "SOP-INV-003",
+      "filename": "SOP-INV-003.md",
+      "sha256": "7bd20edaf676ec0226fbf386a6109e99bcda184361da6a980eac9626a0b0b6c4",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-INV-003\",\n  \"title\": \"Inventory Adjustment and Approval\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"INV\",\n  \"department\": \"Inventory Control\",\n  \"owner\": \"Inventory Control Manager\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Inventory Adjustment and Approval\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nEnsure inventory balance corrections are supported by verified evidence and authorised approval.\n\n## 2. Responsibilities\n\n- The inventory controller proposes the adjustment.\n- An authorised reviewer assesses the supporting evidence.\n- The approving supervisor verifies the resulting transaction.\n\n## 3. Operational Procedure\n\n1. Identify the affected inventory position and originating discrepancy.\n2. Confirm the physical quantity using the relevant count and recount evidence.\n3. Calculate the required correction and identify its direction.\n4. Record the adjustment reason and supporting investigation references.\n5. Obtain the applicable approval before posting the correction.\n6. Create a traceable inventory adjustment stock movement.\n7. Verify that the resulting inventory balance agrees with the approved quantity.\n8. Update the discrepancy resolution record without deleting the original count evidence.\n\n## 4. Exception Handling and Escalation\n\n- Reject unsupported adjustments or requests without an identifiable inventory position.\n- Investigate any correction that would produce an invalid negative stock balance.\n- Do not permit an AI-generated recommendation to substitute for adjustment approval.\n\n## 5. Required Records\n\n- Discrepancy and count references\n- Adjustment reason\n- Original and corrected balances\n- Approved adjustment quantity\n- Approving worker\n- Adjustment movement reference\n"
+    },
+    {
+      "document_id": "SOP-OPS-001",
+      "filename": "SOP-OPS-001.md",
+      "sha256": "330fc9b836faae7b0688e0d428c58ffdc1d5813b308939311ebf8270ce76d8e8",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-OPS-001\",\n  \"title\": \"Order Delay Escalation\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"OPS\",\n  \"department\": \"Operational Management\",\n  \"owner\": \"Warehouse Operations Manager\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Order Delay Escalation\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nIdentify potential fulfilment delays early and coordinate evidence-supported intervention.\n\n## 2. Responsibilities\n\n- The outbound coordinator monitors order deadlines.\n- The stock team investigates allocation and coverage shortages.\n- The operations supervisor reviews escalation decisions.\n\n## 3. Operational Procedure\n\n1. Retrieve the customer call-off, required delivery deadline and current operational progress.\n2. Review incomplete allocations, stock coverage, pending picking tasks and dispatch status.\n3. Identify the outstanding material lines and relevant operational constraints.\n4. When available, review the historical ML risk estimate together with its snapshot timestamp.\n5. Treat model risk scores as supporting evidence rather than confirmed delivery outcomes.\n6. Prioritise investigation of high-priority orders with inadequate stock coverage or imminent deadlines.\n7. Assign follow-up actions and record the responsible operational owner.\n8. Communicate supported risks and revised expectations through authorised channels.\n9. Review the final delivery confirmation and record the actual outcome.\n\n## 4. Exception Handling and Escalation\n\n- Do not present an old feature snapshot as current operational information.\n- Escalate critical material shortages or unresolved blockers to the operations supervisor.\n- Do not use an ML risk score as authority to bypass quality or inventory controls.\n- Apply additional human review where model confidence or source evidence is insufficient.\n\n## 5. Required Records\n\n- Call-off reference and delivery deadline\n- Outstanding order lines\n- Allocation and stock coverage indicators\n- Picking and dispatch status\n- Risk estimate and snapshot timestamp\n- Escalation owner and follow-up actions\n"
+    },
+    {
+      "document_id": "SOP-OPS-002",
+      "filename": "SOP-OPS-002.md",
+      "sha256": "2285701349039e42b77265275534fc3b5851ef2f90d211ae710fc69c3f5d0420",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-OPS-002\",\n  \"title\": \"Material Shortage Management\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"OPS\",\n  \"department\": \"Operational Management\",\n  \"owner\": \"Materials Coordination Manager\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Material Shortage Management\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nInvestigate insufficient material availability and identify controlled resolution options.\n\n## 2. Responsibilities\n\n- The materials coordinator identifies shortages.\n- Inventory control verifies recorded availability.\n- Operational planning coordinates authorised resolution options.\n\n## 3. Operational Procedure\n\n1. Identify the affected SKU and outstanding order-line quantity.\n2. Review warehouse inventory balances by location, batch and stock status.\n3. Distinguish physical on-hand stock from freely available stock.\n4. Identify active reservations, quality holds and unresolved stock discrepancies.\n5. Review outstanding inbound purchase order quantities and expected receipt information.\n6. Evaluate eligible alternative warehouse stock or approved replenishment options.\n7. Escalate required transfers, substitutions or procurement actions for authorisation.\n8. Monitor the shortage until sufficient eligible material is available or the requirement is formally revised.\n\n## 4. Exception Handling and Escalation\n\n- Do not count expected inbound receipts as physically available stock.\n- Do not substitute engineering components without the appropriate approval.\n- Do not release restricted material to resolve a shortage without authorised disposition.\n\n## 5. Required Records\n\n- Affected SKU and call-off line\n- Outstanding required quantity\n- Available and restricted stock quantities\n- Relevant reservation references\n- Outstanding purchase order information\n- Approved resolution and responsible owner\n"
+    },
+    {
+      "document_id": "SOP-OUT-001",
+      "filename": "SOP-OUT-001.md",
+      "sha256": "e54dba1ea511be85ffe253f08d4f0423e1066f4542e52b583a7b5abe5f4f5708",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-OUT-001\",\n  \"title\": \"Customer Call-Off Processing\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"OUT\",\n  \"department\": \"Outbound Operations\",\n  \"owner\": \"Outbound Coordinator\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Customer Call-Off Processing\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nControl customer material requests from order creation through fulfilment and confirmation.\n\n## 2. Responsibilities\n\n- The outbound coordinator validates the call-off.\n- The stock team reviews material availability.\n- The dispatch coordinator monitors fulfilment progress.\n\n## 3. Operational Procedure\n\n1. Create or retrieve the customer call-off reference.\n2. Validate the customer, project reference, work package and delivery destination.\n3. Confirm the required delivery deadline and operational priority.\n4. Review each order line and calculate its net required quantity after authorised cancellations.\n5. Assess stock coverage and initiate material reservations.\n6. Monitor allocation, picking, dispatch and accepted delivery progress.\n7. Maintain the order status according to confirmed operational events.\n8. Close the order only when the applicable fulfilment and confirmation requirements are satisfied.\n\n## 4. Exception Handling and Escalation\n\n- Escalate missing delivery information or inconsistent requested quantities.\n- Review incomplete allocations before the required delivery deadline.\n- Do not interpret a dispatched order as a confirmed accepted delivery.\n\n## 5. Required Records\n\n- Call-off number\n- Customer and project reference\n- Work package and delivery destination\n- Order lines and net required quantities\n- Delivery deadline and priority\n- Fulfilment status\n"
+    },
+    {
+      "document_id": "SOP-OUT-002",
+      "filename": "SOP-OUT-002.md",
+      "sha256": "69f98bfe21ea0d9020739435fedb0e6302514a6e1771d78e14f5c79514e9c8b2",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-OUT-002\",\n  \"title\": \"Material Reservation and Allocation\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"OUT\",\n  \"department\": \"Outbound Operations\",\n  \"owner\": \"Stock Allocation Coordinator\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Material Reservation and Allocation\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nAllocate eligible inventory to customer order lines without double-counting or over-reserving stock.\n\n## 2. Responsibilities\n\n- The stock coordinator reviews eligible inventory.\n- The allocation coordinator records reservations.\n- The outbound supervisor reviews incomplete allocations.\n\n## 3. Operational Procedure\n\n1. Retrieve the call-off line and its outstanding required quantity.\n2. Identify available inventory matching the required SKU and warehouse.\n3. Exclude restricted, blocked and otherwise ineligible inventory positions.\n4. Calculate free stock after accounting for active reservation commitments.\n5. Create reservations against eligible inventory positions without exceeding available quantities.\n6. Record partial allocation when sufficient material is unavailable.\n7. Maintain reservation consumption and release records as picking progresses.\n8. Reassess incomplete allocations when eligible stock becomes available.\n\n## 4. Exception Handling and Escalation\n\n- Do not allocate quality-held stock without authorised release.\n- Do not count inventory reserved for another customer order as freely available.\n- Escalate persistent allocation shortages that threaten the delivery deadline.\n\n## 5. Required Records\n\n- Call-off and call-off line\n- Reservation reference\n- Inventory position\n- Reserved quantity\n- Consumed and released quantities\n- Reservation status and timestamps\n"
+    },
+    {
+      "document_id": "SOP-OUT-003",
+      "filename": "SOP-OUT-003.md",
+      "sha256": "4e8f5632f41016780b590908144a3e3a8c2890ff9965773bae304ba2d659aa31",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-OUT-003\",\n  \"title\": \"Picking and Dispatch\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"OUT\",\n  \"department\": \"Outbound Operations\",\n  \"owner\": \"Outbound Operations Supervisor\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Picking and Dispatch\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nMaintain traceability between material reservations, picking tasks and outbound shipments.\n\n## 2. Responsibilities\n\n- The picking coordinator assigns warehouse tasks.\n- Assigned warehouse personnel record actual picked quantities.\n- The dispatch coordinator confirms shipment documentation.\n\n## 3. Operational Procedure\n\n1. Identify the authorised reservation and associated picking task.\n2. Verify the required SKU, quantity and source inventory position.\n3. Record the actual picking outcome and any identified exception.\n4. Update reservation consumption according to the confirmed picked quantity.\n5. Record the associated movement to the designated staging position.\n6. Match staged material against the outbound shipment lines.\n7. Confirm the actual dispatched quantities and dispatch movement references.\n8. Maintain the distinction between picked, dispatched and accepted quantities.\n\n## 4. Exception Handling and Escalation\n\n- Record blocked or interrupted picking tasks rather than marking them completed.\n- Escalate missing stock, inconsistent quantities or unresolved quality restrictions.\n- Do not dispatch unverified material merely to meet a planned deadline.\n\n## 5. Required Records\n\n- Reservation reference\n- Picking task reference\n- Assigned worker and task status\n- Picked and dispatched quantities\n- Outbound shipment and shipment line\n- Dispatch movement reference\n"
+    },
+    {
+      "document_id": "SOP-OUT-004",
+      "filename": "SOP-OUT-004.md",
+      "sha256": "90732f3bfc649b2c8d1553af3cdeb515c0f30ffd0585d980d5bd0746a789c70b",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-OUT-004\",\n  \"title\": \"Delivery Confirmation\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"OUT\",\n  \"department\": \"Outbound Operations\",\n  \"owner\": \"Delivery Coordination Supervisor\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Delivery Confirmation\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nRecord delivery outcomes accurately and distinguish physical dispatch from customer acceptance.\n\n## 2. Responsibilities\n\n- The delivery coordinator obtains confirmation evidence.\n- The responsible recorder enters accepted and rejected quantities.\n- The supervisor investigates incomplete or disputed deliveries.\n\n## 3. Operational Procedure\n\n1. Identify the outbound shipment and relevant shipment line.\n2. Verify the actual delivery timestamp and recipient reference.\n3. Record delivered, accepted and rejected quantities separately.\n4. Associate proof of delivery or equivalent confirmation evidence.\n5. Compare cumulative accepted quantities against the net required order-line quantities.\n6. Determine whether all active order lines were completely accepted by the required delivery deadline.\n7. Maintain incomplete or disputed delivery outcomes until the relevant exceptions are resolved.\n\n## 4. Exception Handling and Escalation\n\n- Do not infer acceptance solely from shipment dispatch status.\n- Escalate missing proof of delivery or rejected material.\n- Treat acceptance after the required deadline as late fulfilment for historical delivery-performance assessment.\n\n## 5. Required Records\n\n- Outbound shipment line\n- Delivery confirmation reference\n- Delivery timestamp\n- Delivered, accepted and rejected quantities\n- Recipient reference\n- Proof of delivery reference\n- Delivery exception reason\n"
+    },
+    {
+      "document_id": "SOP-QUA-001",
+      "filename": "SOP-QUA-001.md",
+      "sha256": "9fc9a2ee6cdf169da9b92fe27feee7a471b1a74a78d7694d40de76da9045e9f9",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-QUA-001\",\n  \"title\": \"Material Inspection and Quality Hold\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"QUA\",\n  \"department\": \"Quality Management\",\n  \"owner\": \"Quality Coordinator\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Material Inspection and Quality Hold\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nPrevent unverified or non-conforming material from entering unrestricted operational stock.\n\n## 2. Responsibilities\n\n- Receiving personnel identify inspection requirements.\n- Quality personnel review material condition and documentation.\n- Authorised quality personnel determine material disposition.\n\n## 3. Operational Procedure\n\n1. Identify materials requiring inspection using the receipt and item records.\n2. Maintain the relationship between the material, batch and handling unit.\n3. Record the inspection outcome and any identified non-conformance.\n4. Assign quality-held stock to the QUALITY_HOLD inventory status when release requirements are not satisfied.\n5. Exclude quality-held quantities from unrestricted allocation calculations.\n6. Release material only after an authorised disposition has been recorded.\n7. Record the resulting stock-status movement and preserve the original inspection evidence.\n\n## 4. Exception Handling and Escalation\n\n- Escalate missing certification or uncertain inspection results to the quality coordinator.\n- Operational urgency must not override an unresolved quality hold.\n- Do not change stock status merely to satisfy an outstanding call-off.\n\n## 5. Required Records\n\n- Goods receipt line reference\n- SKU and batch identification\n- Inspection result\n- Quality hold reason\n- Disposition decision and authorisation\n- Stock-status movement reference\n"
+    },
+    {
+      "document_id": "SOP-QUA-002",
+      "filename": "SOP-QUA-002.md",
+      "sha256": "cf7c0ee9f31e6e056939fb3b4de7fdbd783a4838ac5e1aea89b0a6a02b169290",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-QUA-002\",\n  \"title\": \"Non-Conformance Management\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"QUA\",\n  \"department\": \"Quality Management\",\n  \"owner\": \"Quality Supervisor\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Non-Conformance Management\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nDocument and control material non-conformances until an authorised resolution is available.\n\n## 2. Responsibilities\n\n- Warehouse personnel report suspected non-conformances.\n- Quality personnel assess the affected material.\n- The quality supervisor coordinates authorised disposition.\n\n## 3. Operational Procedure\n\n1. Identify affected material using SKU, batch, handling unit and location.\n2. Record the observed condition and supporting documentation.\n3. Determine the affected quantity without changing unrelated inventory balances.\n4. Maintain the material under the appropriate restricted stock status.\n5. Identify outstanding reservations or customer orders potentially affected by the restriction.\n6. Record the authorised disposition and associated corrective actions.\n7. Verify that the final stock movement agrees with the approved disposition.\n\n## 4. Exception Handling and Escalation\n\n- Escalate unidentified material or conflicting inspection evidence.\n- Do not return non-conforming material to available stock without authorisation.\n- Notify operational planning when a quality restriction threatens a delivery deadline.\n\n## 5. Required Records\n\n- Non-conformance reference\n- Affected item and quantity\n- Batch and handling unit\n- Supporting evidence\n- Disposition authorisation\n- Corrective stock movement\n"
+    },
+    {
+      "document_id": "SOP-STO-001",
+      "filename": "SOP-STO-001.md",
+      "sha256": "6f5fced4b4473aab4b8ad598827224da939ea682d7b95f0dd6774d8e152d03d5",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-STO-001\",\n  \"title\": \"Material Putaway and Storage\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"STO\",\n  \"department\": \"Storage and Handling\",\n  \"owner\": \"Warehouse Supervisor\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Material Putaway and Storage\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nMaintain accurate storage locations and traceable inventory movements after receipt.\n\n## 2. Responsibilities\n\n- The stock coordinator identifies suitable storage locations.\n- Warehouse personnel confirm completed putaway movements.\n- The supervisor resolves storage capacity exceptions.\n\n## 3. Operational Procedure\n\n1. Identify the material, handling unit and current inventory position.\n2. Select a compatible active storage location using item and location attributes.\n3. Check location availability, restrictions and recorded storage capacity.\n4. Confirm that the destination is permitted for the material and its stock status.\n5. Record the movement from the source position to the destination position.\n6. Preserve SKU, batch, handling unit and quantity throughout the movement.\n7. Reconcile the source and destination inventory balances.\n\n## 4. Exception Handling and Escalation\n\n- Escalate unavailable or incompatible storage locations.\n- Do not assign material to blocked or inactive locations.\n- Refer physical handling and equipment requirements to approved site instructions and competent personnel.\n\n## 5. Required Records\n\n- SKU and handling unit\n- Source and destination locations\n- Stock movement reference\n- Moved quantity\n- Movement timestamp\n- Responsible worker\n"
+    },
+    {
+      "document_id": "SOP-STO-002",
+      "filename": "SOP-STO-002.md",
+      "sha256": "3266a635f568cac85a83ea3a73545a6c4f66dad9b0b38c3d5cf03c8c3322f568",
+      "headings": [
+        "## 1. Purpose and Scope",
+        "## 2. Responsibilities",
+        "## 3. Operational Procedure",
+        "## 4. Exception Handling and Escalation",
+        "## 5. Required Records"
+      ],
+      "original_content": "---\n{\n  \"document_id\": \"SOP-STO-002\",\n  \"title\": \"Cable Tray and Steel Component Handling\",\n  \"version\": \"1.0\",\n  \"schema_version\": \"1.0\",\n  \"domain\": \"STO\",\n  \"department\": \"Storage and Handling\",\n  \"owner\": \"Materials Handling Supervisor\",\n  \"effective_date\": \"2025-12-01\",\n  \"classification\": \"SYNTHETIC_DEMONSTRATION\",\n  \"synthetic\": true\n}\n---\n\n# Cable Tray and Steel Component Handling\n\n> Synthetic demonstration document. Not an authorised workplace procedure. Actual operational and safety decisions require approved site procedures and competent personnel.\n\n## 1. Purpose and Scope\n\nMaintain material identification, condition and traceability for engineering components.\n\n## 2. Responsibilities\n\n- Warehouse personnel verify material identification.\n- The materials supervisor reviews storage suitability.\n- Competent authorised personnel determine physical handling methods.\n\n## 3. Operational Procedure\n\n1. Identify cable trays, support brackets, structural steel components and associated accessories by SKU.\n2. Verify batch, packaging and handling-unit identifiers against warehouse records.\n3. Review documented material dimensions, weight and storage requirements.\n4. Confirm compatibility with the designated cable, general or heavy-material storage zone.\n5. Preserve identification labels during authorised handling and relocation.\n6. Record any change in material location, quantity or condition.\n7. Refer damaged, unidentified or suspect material for inspection.\n\n## 4. Exception Handling and Escalation\n\n- Do not infer lifting capacity or equipment suitability from item descriptions alone.\n- Refer handling methods, lifting arrangements and safety requirements to approved local procedures.\n- Escalate damaged packaging, missing identification or uncertain material condition.\n\n## 5. Required Records\n\n- Material SKU and description\n- Handling-unit reference\n- Batch identification\n- Storage location\n- Condition observation\n- Stock movement reference\n"
+    }
+  ]
+}

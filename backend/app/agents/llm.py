@@ -67,11 +67,67 @@ def get_llm() -> BaseChatModel:
     )
 
 
-@lru_cache(maxsize=1)
-def get_tool_calling_llm():
+@lru_cache(maxsize=64)
+def get_tool_calling_llm(
+    candidate_tools: tuple[str, ...] | None = None,
+):
+
+    registered = {
+
+        tool.name: tool
+
+        for tool in get_registered_tools()
+    }
+
+    if candidate_tools is None:
+
+        selected_names = tuple(
+            registered
+        )
+
+    else:
+
+        selected_names = tuple(
+            dict.fromkeys(candidate_tools)
+        )
+
+    if not selected_names:
+
+        raise ValueError(
+            "At least one tool is required"
+        )
+
+    unknown = (
+        set(selected_names)
+        - set(registered)
+    )
+
+    if unknown:
+
+        raise ValueError(
+            "Unknown or unauthorised "
+            "candidate tools"
+        )
+
+    selected_tools = [
+
+        registered[name]
+
+        for name in selected_names
+    ]
+
+    logger.info(
+
+        "Binding focused LLM tools | "
+        "count=%s | tools=%s",
+
+        len(selected_tools),
+
+        selected_names,
+    )
 
     llm = get_llm()
 
     return llm.bind_tools(
-        list(get_registered_tools())
+        selected_tools
     )

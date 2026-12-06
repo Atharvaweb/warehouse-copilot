@@ -1,0 +1,1219 @@
+{
+  "reference_version": "1.0.0",
+  "generated_at": "2026-12-06T12:48:56.178343+00:00",
+  "synthetic_data": true,
+  "source_reference_sha256": "e52aeea319f75b558a6d31051b8210a676ffc01c200268e8f60858080ae86317",
+  "reference_method": "Independent SQL with correlated reservation aggregation and discrepancy existence checks",
+  "materials": [
+    {
+      "sku": "SYN-CT-00001",
+      "category": "CABLE_MANAGEMENT",
+      "network": {
+        "physical_stock": "310.000",
+        "reserved_stock": "0",
+        "restricted_stock": "246.000",
+        "available_to_pick": "64.000",
+        "inventory_positions": 9
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-CT-00001",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 3,
+          "physical_stock": "141.000",
+          "reserved_stock": "0",
+          "restricted_stock": "141.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-CT-00001",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 6,
+          "physical_stock": "169.000",
+          "reserved_stock": "0",
+          "restricted_stock": "105.000",
+          "available_to_pick": "64.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-CT-00002",
+      "category": "CABLE_MANAGEMENT",
+      "network": {
+        "physical_stock": "383.000",
+        "reserved_stock": "0",
+        "restricted_stock": "254.000",
+        "available_to_pick": "129.000",
+        "inventory_positions": 7
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-CT-00002",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 1,
+          "physical_stock": "100.000",
+          "reserved_stock": "0",
+          "restricted_stock": "100.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-CT-00002",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 4,
+          "physical_stock": "169.000",
+          "reserved_stock": "0",
+          "restricted_stock": "126.000",
+          "available_to_pick": "43.000"
+        },
+        {
+          "sku": "SYN-CT-00002",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 2,
+          "physical_stock": "114.000",
+          "reserved_stock": "0",
+          "restricted_stock": "28.000",
+          "available_to_pick": "86.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-CT-00003",
+      "category": "CABLE_MANAGEMENT",
+      "network": {
+        "physical_stock": "483.000",
+        "reserved_stock": "0",
+        "restricted_stock": "483.000",
+        "available_to_pick": "0",
+        "inventory_positions": 10
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-CT-00003",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 2,
+          "physical_stock": "82.000",
+          "reserved_stock": "0",
+          "restricted_stock": "82.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-CT-00003",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 7,
+          "physical_stock": "385.000",
+          "reserved_stock": "0",
+          "restricted_stock": "385.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-CT-00003",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 1,
+          "physical_stock": "16.000",
+          "reserved_stock": "0",
+          "restricted_stock": "16.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-CT-00004",
+      "category": "CABLE_MANAGEMENT",
+      "network": {
+        "physical_stock": "497.000",
+        "reserved_stock": "0",
+        "restricted_stock": "497.000",
+        "available_to_pick": "0",
+        "inventory_positions": 22
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-CT-00004",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 9,
+          "physical_stock": "197.000",
+          "reserved_stock": "0",
+          "restricted_stock": "197.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-CT-00004",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 10,
+          "physical_stock": "221.000",
+          "reserved_stock": "0",
+          "restricted_stock": "221.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-CT-00004",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 3,
+          "physical_stock": "79.000",
+          "reserved_stock": "0",
+          "restricted_stock": "79.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-CT-00005",
+      "category": "CABLE_MANAGEMENT",
+      "network": {
+        "physical_stock": "213.000",
+        "reserved_stock": "0",
+        "restricted_stock": "213.000",
+        "available_to_pick": "0",
+        "inventory_positions": 5
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-CT-00005",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 1,
+          "physical_stock": "5.000",
+          "reserved_stock": "0",
+          "restricted_stock": "5.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-CT-00005",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 3,
+          "physical_stock": "145.000",
+          "reserved_stock": "0",
+          "restricted_stock": "145.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-CT-00005",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 1,
+          "physical_stock": "63.000",
+          "reserved_stock": "0",
+          "restricted_stock": "63.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-EC-00001",
+      "category": "ELECTRICAL",
+      "network": {
+        "physical_stock": "6123.701",
+        "reserved_stock": "0",
+        "restricted_stock": "2910.000",
+        "available_to_pick": "3213.701",
+        "inventory_positions": 12
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-EC-00001",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 1,
+          "physical_stock": "310.000",
+          "reserved_stock": "0",
+          "restricted_stock": "310.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-EC-00001",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 1,
+          "physical_stock": "350.000",
+          "reserved_stock": "0",
+          "restricted_stock": "350.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-EC-00001",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 10,
+          "physical_stock": "5463.701",
+          "reserved_stock": "0",
+          "restricted_stock": "2250.000",
+          "available_to_pick": "3213.701"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-EC-00002",
+      "category": "ELECTRICAL",
+      "network": {
+        "physical_stock": "7031.020",
+        "reserved_stock": "0",
+        "restricted_stock": "5609.000",
+        "available_to_pick": "1422.020",
+        "inventory_positions": 14
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-EC-00002",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 7,
+          "physical_stock": "3515.998",
+          "reserved_stock": "0",
+          "restricted_stock": "2200.000",
+          "available_to_pick": "1315.998"
+        },
+        {
+          "sku": "SYN-EC-00002",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 3,
+          "physical_stock": "2360.000",
+          "reserved_stock": "0",
+          "restricted_stock": "2360.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-EC-00002",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 4,
+          "physical_stock": "1155.022",
+          "reserved_stock": "0",
+          "restricted_stock": "1049.000",
+          "available_to_pick": "106.022"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-EC-00003",
+      "category": "ELECTRICAL",
+      "network": {
+        "physical_stock": "2800.000",
+        "reserved_stock": "0",
+        "restricted_stock": "1925.000",
+        "available_to_pick": "875.000",
+        "inventory_positions": 10
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-EC-00003",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 1,
+          "physical_stock": "190.000",
+          "reserved_stock": "0",
+          "restricted_stock": "190.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-EC-00003",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 9,
+          "physical_stock": "2610.000",
+          "reserved_stock": "0",
+          "restricted_stock": "1735.000",
+          "available_to_pick": "875.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-EC-00004",
+      "category": "ELECTRICAL",
+      "network": {
+        "physical_stock": "2350.713",
+        "reserved_stock": "0",
+        "restricted_stock": "1334.000",
+        "available_to_pick": "1016.713",
+        "inventory_positions": 10
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-EC-00004",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 2,
+          "physical_stock": "350.000",
+          "reserved_stock": "0",
+          "restricted_stock": "350.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-EC-00004",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 3,
+          "physical_stock": "164.000",
+          "reserved_stock": "0",
+          "restricted_stock": "164.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-EC-00004",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 5,
+          "physical_stock": "1836.713",
+          "reserved_stock": "0",
+          "restricted_stock": "820.000",
+          "available_to_pick": "1016.713"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-EC-00005",
+      "category": "ELECTRICAL",
+      "network": {
+        "physical_stock": "8096.013",
+        "reserved_stock": "0",
+        "restricted_stock": "5255.000",
+        "available_to_pick": "2841.013",
+        "inventory_positions": 21
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-EC-00005",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 6,
+          "physical_stock": "3499.000",
+          "reserved_stock": "0",
+          "restricted_stock": "1976.000",
+          "available_to_pick": "1523.000"
+        },
+        {
+          "sku": "SYN-EC-00005",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 8,
+          "physical_stock": "3559.000",
+          "reserved_stock": "0",
+          "restricted_stock": "2369.000",
+          "available_to_pick": "1190.000"
+        },
+        {
+          "sku": "SYN-EC-00005",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 7,
+          "physical_stock": "1038.013",
+          "reserved_stock": "0",
+          "restricted_stock": "910.000",
+          "available_to_pick": "128.013"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-FT-00001",
+      "category": "FASTENERS",
+      "network": {
+        "physical_stock": "4693.000",
+        "reserved_stock": "0",
+        "restricted_stock": "2506.000",
+        "available_to_pick": "2187.000",
+        "inventory_positions": 41
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-FT-00001",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 27,
+          "physical_stock": "3111.000",
+          "reserved_stock": "0",
+          "restricted_stock": "2258.000",
+          "available_to_pick": "853.000"
+        },
+        {
+          "sku": "SYN-FT-00001",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 8,
+          "physical_stock": "901.000",
+          "reserved_stock": "0",
+          "restricted_stock": "248.000",
+          "available_to_pick": "653.000"
+        },
+        {
+          "sku": "SYN-FT-00001",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 6,
+          "physical_stock": "681.000",
+          "reserved_stock": "0",
+          "restricted_stock": "0",
+          "available_to_pick": "681.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-FT-00002",
+      "category": "FASTENERS",
+      "network": {
+        "physical_stock": "3601.000",
+        "reserved_stock": "0",
+        "restricted_stock": "1956.000",
+        "available_to_pick": "1645.000",
+        "inventory_positions": 33
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-FT-00002",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 1,
+          "physical_stock": "84.000",
+          "reserved_stock": "0",
+          "restricted_stock": "84.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-FT-00002",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 19,
+          "physical_stock": "2226.000",
+          "reserved_stock": "0",
+          "restricted_stock": "1800.000",
+          "available_to_pick": "426.000"
+        },
+        {
+          "sku": "SYN-FT-00002",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 13,
+          "physical_stock": "1291.000",
+          "reserved_stock": "0",
+          "restricted_stock": "72.000",
+          "available_to_pick": "1219.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-FT-00003",
+      "category": "FASTENERS",
+      "network": {
+        "physical_stock": "7851.000",
+        "reserved_stock": "0",
+        "restricted_stock": "3654.000",
+        "available_to_pick": "4197.000",
+        "inventory_positions": 17
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-FT-00003",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 8,
+          "physical_stock": "2563.000",
+          "reserved_stock": "0",
+          "restricted_stock": "404.000",
+          "available_to_pick": "2159.000"
+        },
+        {
+          "sku": "SYN-FT-00003",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 9,
+          "physical_stock": "5288.000",
+          "reserved_stock": "0",
+          "restricted_stock": "3250.000",
+          "available_to_pick": "2038.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-FT-00004",
+      "category": "FASTENERS",
+      "network": {
+        "physical_stock": "4796.000",
+        "reserved_stock": "0",
+        "restricted_stock": "1017.000",
+        "available_to_pick": "3779.000",
+        "inventory_positions": 51
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-FT-00004",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 25,
+          "physical_stock": "2418.000",
+          "reserved_stock": "0",
+          "restricted_stock": "400.000",
+          "available_to_pick": "2018.000"
+        },
+        {
+          "sku": "SYN-FT-00004",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 16,
+          "physical_stock": "1509.000",
+          "reserved_stock": "0",
+          "restricted_stock": "400.000",
+          "available_to_pick": "1109.000"
+        },
+        {
+          "sku": "SYN-FT-00004",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 10,
+          "physical_stock": "869.000",
+          "reserved_stock": "0",
+          "restricted_stock": "217.000",
+          "available_to_pick": "652.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-FT-00005",
+      "category": "FASTENERS",
+      "network": {
+        "physical_stock": "2574.000",
+        "reserved_stock": "0",
+        "restricted_stock": "0",
+        "available_to_pick": "2574.000",
+        "inventory_positions": 5
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-FT-00005",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 2,
+          "physical_stock": "838.000",
+          "reserved_stock": "0",
+          "restricted_stock": "0",
+          "available_to_pick": "838.000"
+        },
+        {
+          "sku": "SYN-FT-00005",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 3,
+          "physical_stock": "1736.000",
+          "reserved_stock": "0",
+          "restricted_stock": "0",
+          "available_to_pick": "1736.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-MC-00001",
+      "category": "MECHANICAL",
+      "network": {
+        "physical_stock": "815.000",
+        "reserved_stock": "0",
+        "restricted_stock": "370.000",
+        "available_to_pick": "445.000",
+        "inventory_positions": 8
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-MC-00001",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 4,
+          "physical_stock": "435.000",
+          "reserved_stock": "0",
+          "restricted_stock": "115.000",
+          "available_to_pick": "320.000"
+        },
+        {
+          "sku": "SYN-MC-00001",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 3,
+          "physical_stock": "310.000",
+          "reserved_stock": "0",
+          "restricted_stock": "185.000",
+          "available_to_pick": "125.000"
+        },
+        {
+          "sku": "SYN-MC-00001",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 1,
+          "physical_stock": "70.000",
+          "reserved_stock": "0",
+          "restricted_stock": "70.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-MC-00002",
+      "category": "MECHANICAL",
+      "network": {
+        "physical_stock": "788.000",
+        "reserved_stock": "0",
+        "restricted_stock": "758.000",
+        "available_to_pick": "30.000",
+        "inventory_positions": 11
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-MC-00002",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 8,
+          "physical_stock": "413.000",
+          "reserved_stock": "0",
+          "restricted_stock": "383.000",
+          "available_to_pick": "30.000"
+        },
+        {
+          "sku": "SYN-MC-00002",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 1,
+          "physical_stock": "170.000",
+          "reserved_stock": "0",
+          "restricted_stock": "170.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-MC-00002",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 2,
+          "physical_stock": "205.000",
+          "reserved_stock": "0",
+          "restricted_stock": "205.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-MC-00003",
+      "category": "MECHANICAL",
+      "network": {
+        "physical_stock": "977.068",
+        "reserved_stock": "0",
+        "restricted_stock": "673.000",
+        "available_to_pick": "304.068",
+        "inventory_positions": 16
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-MC-00003",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 5,
+          "physical_stock": "375.000",
+          "reserved_stock": "0",
+          "restricted_stock": "270.000",
+          "available_to_pick": "105.000"
+        },
+        {
+          "sku": "SYN-MC-00003",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 6,
+          "physical_stock": "381.740",
+          "reserved_stock": "0",
+          "restricted_stock": "265.000",
+          "available_to_pick": "116.740"
+        },
+        {
+          "sku": "SYN-MC-00003",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 5,
+          "physical_stock": "220.328",
+          "reserved_stock": "0",
+          "restricted_stock": "138.000",
+          "available_to_pick": "82.328"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-MC-00004",
+      "category": "MECHANICAL",
+      "network": {
+        "physical_stock": "1189.175",
+        "reserved_stock": "0",
+        "restricted_stock": "701.000",
+        "available_to_pick": "488.175",
+        "inventory_positions": 16
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-MC-00004",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 10,
+          "physical_stock": "791.000",
+          "reserved_stock": "0",
+          "restricted_stock": "511.000",
+          "available_to_pick": "280.000"
+        },
+        {
+          "sku": "SYN-MC-00004",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 3,
+          "physical_stock": "208.175",
+          "reserved_stock": "0",
+          "restricted_stock": "0",
+          "available_to_pick": "208.175"
+        },
+        {
+          "sku": "SYN-MC-00004",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 3,
+          "physical_stock": "190.000",
+          "reserved_stock": "0",
+          "restricted_stock": "190.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-MC-00005",
+      "category": "MECHANICAL",
+      "network": {
+        "physical_stock": "1110.943",
+        "reserved_stock": "0",
+        "restricted_stock": "615.000",
+        "available_to_pick": "495.943",
+        "inventory_positions": 15
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-MC-00005",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 12,
+          "physical_stock": "916.000",
+          "reserved_stock": "0",
+          "restricted_stock": "515.000",
+          "available_to_pick": "401.000"
+        },
+        {
+          "sku": "SYN-MC-00005",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 2,
+          "physical_stock": "129.943",
+          "reserved_stock": "0",
+          "restricted_stock": "35.000",
+          "available_to_pick": "94.943"
+        },
+        {
+          "sku": "SYN-MC-00005",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 1,
+          "physical_stock": "65.000",
+          "reserved_stock": "0",
+          "restricted_stock": "65.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SB-00001",
+      "category": "STEEL_SUPPORTS",
+      "network": {
+        "physical_stock": "358.000",
+        "reserved_stock": "0",
+        "restricted_stock": "308.000",
+        "available_to_pick": "50.000",
+        "inventory_positions": 4
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SB-00001",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 1,
+          "physical_stock": "50.000",
+          "reserved_stock": "0",
+          "restricted_stock": "0",
+          "available_to_pick": "50.000"
+        },
+        {
+          "sku": "SYN-SB-00001",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 3,
+          "physical_stock": "308.000",
+          "reserved_stock": "0",
+          "restricted_stock": "308.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SB-00002",
+      "category": "STEEL_SUPPORTS",
+      "network": {
+        "physical_stock": "474.000",
+        "reserved_stock": "0",
+        "restricted_stock": "374.000",
+        "available_to_pick": "100.000",
+        "inventory_positions": 8
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SB-00002",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 3,
+          "physical_stock": "258.000",
+          "reserved_stock": "0",
+          "restricted_stock": "258.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-SB-00002",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 4,
+          "physical_stock": "175.000",
+          "reserved_stock": "0",
+          "restricted_stock": "75.000",
+          "available_to_pick": "100.000"
+        },
+        {
+          "sku": "SYN-SB-00002",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 1,
+          "physical_stock": "41.000",
+          "reserved_stock": "0",
+          "restricted_stock": "41.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SB-00003",
+      "category": "STEEL_SUPPORTS",
+      "network": {
+        "physical_stock": "1670.000",
+        "reserved_stock": "0",
+        "restricted_stock": "1079.000",
+        "available_to_pick": "591.000",
+        "inventory_positions": 15
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SB-00003",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 2,
+          "physical_stock": "268.000",
+          "reserved_stock": "0",
+          "restricted_stock": "268.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-SB-00003",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 5,
+          "physical_stock": "579.000",
+          "reserved_stock": "0",
+          "restricted_stock": "201.000",
+          "available_to_pick": "378.000"
+        },
+        {
+          "sku": "SYN-SB-00003",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 8,
+          "physical_stock": "823.000",
+          "reserved_stock": "0",
+          "restricted_stock": "610.000",
+          "available_to_pick": "213.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SB-00004",
+      "category": "STEEL_SUPPORTS",
+      "network": {
+        "physical_stock": "960.000",
+        "reserved_stock": "0",
+        "restricted_stock": "580.000",
+        "available_to_pick": "380.000",
+        "inventory_positions": 12
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SB-00004",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 2,
+          "physical_stock": "63.000",
+          "reserved_stock": "0",
+          "restricted_stock": "63.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-SB-00004",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 7,
+          "physical_stock": "724.000",
+          "reserved_stock": "0",
+          "restricted_stock": "344.000",
+          "available_to_pick": "380.000"
+        },
+        {
+          "sku": "SYN-SB-00004",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 3,
+          "physical_stock": "173.000",
+          "reserved_stock": "0",
+          "restricted_stock": "173.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SB-00005",
+      "category": "STEEL_SUPPORTS",
+      "network": {
+        "physical_stock": "276.000",
+        "reserved_stock": "0",
+        "restricted_stock": "224.000",
+        "available_to_pick": "52.000",
+        "inventory_positions": 5
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SB-00005",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 1,
+          "physical_stock": "17.000",
+          "reserved_stock": "0",
+          "restricted_stock": "17.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-SB-00005",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 2,
+          "physical_stock": "156.000",
+          "reserved_stock": "0",
+          "restricted_stock": "104.000",
+          "available_to_pick": "52.000"
+        },
+        {
+          "sku": "SYN-SB-00005",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 2,
+          "physical_stock": "103.000",
+          "reserved_stock": "0",
+          "restricted_stock": "103.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SS-00001",
+      "category": "STRUCTURAL_STEEL",
+      "network": {
+        "physical_stock": "72.000",
+        "reserved_stock": "0",
+        "restricted_stock": "61.000",
+        "available_to_pick": "11.000",
+        "inventory_positions": 8
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SS-00001",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 1,
+          "physical_stock": "5.000",
+          "reserved_stock": "0",
+          "restricted_stock": "5.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-SS-00001",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 5,
+          "physical_stock": "59.000",
+          "reserved_stock": "0",
+          "restricted_stock": "50.000",
+          "available_to_pick": "9.000"
+        },
+        {
+          "sku": "SYN-SS-00001",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 2,
+          "physical_stock": "8.000",
+          "reserved_stock": "0",
+          "restricted_stock": "6.000",
+          "available_to_pick": "2.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SS-00002",
+      "category": "STRUCTURAL_STEEL",
+      "network": {
+        "physical_stock": "97.000",
+        "reserved_stock": "0",
+        "restricted_stock": "56.000",
+        "available_to_pick": "41.000",
+        "inventory_positions": 5
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SS-00002",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 3,
+          "physical_stock": "82.000",
+          "reserved_stock": "0",
+          "restricted_stock": "49.000",
+          "available_to_pick": "33.000"
+        },
+        {
+          "sku": "SYN-SS-00002",
+          "warehouse_code": "SYN-WH-002",
+          "warehouse_name": "Northfield Engineering Warehouse",
+          "inventory_positions": 1,
+          "physical_stock": "7.000",
+          "reserved_stock": "0",
+          "restricted_stock": "7.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-SS-00002",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 1,
+          "physical_stock": "8.000",
+          "reserved_stock": "0",
+          "restricted_stock": "0",
+          "available_to_pick": "8.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SS-00003",
+      "category": "STRUCTURAL_STEEL",
+      "network": {
+        "physical_stock": "46.000",
+        "reserved_stock": "0",
+        "restricted_stock": "46.000",
+        "available_to_pick": "0",
+        "inventory_positions": 3
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SS-00003",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 2,
+          "physical_stock": "20.000",
+          "reserved_stock": "0",
+          "restricted_stock": "20.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-SS-00003",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 1,
+          "physical_stock": "26.000",
+          "reserved_stock": "0",
+          "restricted_stock": "26.000",
+          "available_to_pick": "0"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SS-00004",
+      "category": "STRUCTURAL_STEEL",
+      "network": {
+        "physical_stock": "124.000",
+        "reserved_stock": "0",
+        "restricted_stock": "93.000",
+        "available_to_pick": "31.000",
+        "inventory_positions": 15
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SS-00004",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 7,
+          "physical_stock": "60.000",
+          "reserved_stock": "0",
+          "restricted_stock": "60.000",
+          "available_to_pick": "0"
+        },
+        {
+          "sku": "SYN-SS-00004",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 8,
+          "physical_stock": "64.000",
+          "reserved_stock": "0",
+          "restricted_stock": "33.000",
+          "available_to_pick": "31.000"
+        }
+      ]
+    },
+    {
+      "sku": "SYN-SS-00005",
+      "category": "STRUCTURAL_STEEL",
+      "network": {
+        "physical_stock": "190.000",
+        "reserved_stock": "0",
+        "restricted_stock": "177.000",
+        "available_to_pick": "13.000",
+        "inventory_positions": 10
+      },
+      "warehouses": [
+        {
+          "sku": "SYN-SS-00005",
+          "warehouse_code": "SYN-WH-001",
+          "warehouse_name": "Westbridge Logistics Centre",
+          "inventory_positions": 7,
+          "physical_stock": "144.000",
+          "reserved_stock": "0",
+          "restricted_stock": "131.000",
+          "available_to_pick": "13.000"
+        },
+        {
+          "sku": "SYN-SS-00005",
+          "warehouse_code": "SYN-WH-003",
+          "warehouse_name": "Severn Materials Distribution Centre",
+          "inventory_positions": 3,
+          "physical_stock": "46.000",
+          "reserved_stock": "0",
+          "restricted_stock": "46.000",
+          "available_to_pick": "0"
+        }
+      ]
+    }
+  ]
+}

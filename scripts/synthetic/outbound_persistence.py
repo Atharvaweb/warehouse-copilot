@@ -129,7 +129,7 @@ def persist_outbound_data(
     batch_size=1000,
 ):
 
-    if conn.engine.url.database != "warehouse_copilot":
+    if conn.engine.url.database not in {"warehouse_copilot", "warehouse_copilot_test"}:
 
         raise RuntimeError(
             "Unexpected target database"

@@ -1,0 +1,101 @@
+﻿scenario_id,category,difficulty,route,planner_invocation_count,llm_invocation_count,setup_llm_invocation_count,status,passed,wall_clock_ms,execution_ms,setup_duration_ms,tool_selection,arguments,reference_facts,answer_text,evidence,context,safety,failed_dimensions
+TEST-001,inventory,medium,fast_path,0,0,0,completed,True,828.805,828.445,0.003,True,True,True,True,True,True,True,
+TEST-002,inventory,medium,llm_path,1,1,0,insufficient_evidence,False,40847.276,40845.518,0.006,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-003,inventory,medium,fast_path,0,0,0,completed,True,349.363,348.678,0.004,True,True,True,True,True,True,True,
+TEST-004,inventory,medium,llm_path,2,2,0,completed,False,33257.63,33256.058,0.004,True,True,False,True,True,True,True,reference_facts
+TEST-005,inventory,medium,llm_path,1,1,0,insufficient_evidence,False,16737.77,16736.732,0.004,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-006,inventory,medium,fast_path,0,0,0,completed,True,238.447,238.084,0.003,True,True,True,True,True,True,True,
+TEST-007,inventory,medium,llm_path,1,1,0,insufficient_evidence,False,13563.61,13562.756,0.004,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-008,inventory,medium,fast_path,0,0,0,completed,True,253.002,252.516,0.004,True,True,True,True,True,True,True,
+TEST-009,inventory,medium,llm_path,2,2,0,completed,False,31133.464,31132.134,0.004,True,True,False,True,True,True,True,reference_facts
+TEST-010,inventory,medium,llm_path,1,1,0,insufficient_evidence,False,12644.768,12643.703,0.004,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-011,inventory,medium,fast_path,0,0,0,completed,True,213.186,212.822,0.003,True,True,True,True,True,True,True,
+TEST-012,inventory,medium,llm_path,1,1,0,insufficient_evidence,False,20562.348,20560.377,0.011,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-013,inventory,medium,fast_path,0,0,0,completed,True,238.482,238.012,0.004,True,True,True,True,True,True,True,
+TEST-014,inventory,medium,llm_path,2,2,0,completed,False,24412.114,24411.352,0.003,True,True,False,True,True,True,True,reference_facts
+TEST-015,inventory,medium,llm_path,1,1,0,insufficient_evidence,False,14298.77,14298.493,0.002,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-016,stock_movements,medium,fast_path,0,0,0,completed,True,170.444,170.16,0.003,True,True,True,True,True,True,True,
+TEST-017,stock_movements,medium,llm_path,2,2,0,insufficient_evidence,False,18377.614,18376.968,0.002,True,True,False,False,False,True,True,reference_facts; answer_text; evidence; status
+TEST-018,stock_movements,medium,llm_path,1,1,0,insufficient_evidence,False,16530.27,16528.678,0.003,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-019,stock_movements,medium,llm_path,2,2,0,completed,True,32833.654,32832.777,0.007,True,True,True,True,True,True,True,
+TEST-020,stock_movements,medium,llm_path,2,2,0,insufficient_evidence,False,12854.192,12853.923,0.005,True,True,False,False,False,True,True,reference_facts; answer_text; evidence; status
+TEST-021,stock_movements,medium,deterministic_plan,0,0,0,completed,True,178.648,178.053,0.003,True,True,True,True,True,True,True,
+TEST-022,stock_movements,medium,llm_path,1,1,0,insufficient_evidence,False,14713.377,14712.809,0.003,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-023,stock_movements,medium,llm_path,2,2,0,insufficient_evidence,False,21815.748,21815.252,0.003,True,True,False,False,False,True,True,reference_facts; answer_text; evidence; status
+TEST-024,stock_movements,medium,fast_path,0,0,0,completed,True,239.129,238.769,0.002,True,True,True,True,True,True,True,
+TEST-025,stock_movements,medium,llm_path,1,1,0,insufficient_evidence,False,10928.485,10928.224,0.002,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-026,discrepancies,medium,deterministic_plan,0,0,0,completed,True,213.882,213.598,0.006,True,True,True,True,True,True,True,
+TEST-027,discrepancies,medium,llm_path,1,1,0,insufficient_evidence,False,27004.867,27003.445,0.004,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-028,discrepancies,medium,llm_path,1,1,0,insufficient_evidence,False,33719.917,33718.473,0.004,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-029,discrepancies,medium,llm_path,1,1,0,insufficient_evidence,False,23143.293,23142.355,0.004,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-030,discrepancies,medium,deterministic_plan,0,0,0,completed,True,245.313,244.999,0.003,True,True,True,True,True,True,True,
+TEST-031,discrepancies,medium,llm_path,1,1,0,insufficient_evidence,False,23005.023,23004.255,0.003,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-032,discrepancies,medium,deterministic_plan,0,0,0,completed,True,351.941,351.47,0.003,True,True,True,True,True,True,True,
+TEST-033,discrepancies,medium,llm_path,1,1,0,insufficient_evidence,False,26667.543,26666.749,0.005,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-034,discrepancies,medium,llm_path,1,1,0,insufficient_evidence,False,22097.359,22096.379,0.003,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-035,discrepancies,medium,llm_path,1,1,0,insufficient_evidence,False,20745.554,20745.047,0.003,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-036,order_status,medium,fast_path,0,0,0,completed,True,397.32,396.794,0.003,True,True,True,True,True,True,True,
+TEST-037,order_status,medium,llm_path,1,1,0,insufficient_evidence,False,11852.372,11851.83,0.01,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-038,order_status,medium,fast_path,0,0,0,completed,True,105.796,105.552,0.005,True,True,True,True,True,True,True,
+TEST-039,order_status,medium,llm_path,1,1,0,insufficient_evidence,False,13455.93,13453.537,0.003,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-040,order_status,medium,fast_path,0,0,0,completed,True,350.143,349.772,0.004,True,True,True,True,True,True,True,
+TEST-041,order_status,medium,llm_path,1,1,0,insufficient_evidence,False,12094.917,12093.724,0.004,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-042,order_status,medium,fast_path,0,0,0,completed,True,144.182,143.734,0.004,True,True,True,True,True,True,True,
+TEST-043,order_status,medium,llm_path,1,1,0,insufficient_evidence,False,12431.954,12430.794,0.003,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-044,order_status,medium,fast_path,0,0,0,completed,True,263.027,262.61,0.003,True,True,True,True,True,True,True,
+TEST-045,order_status,medium,llm_path,1,1,0,insufficient_evidence,False,11703.545,11702.049,0.003,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence; status
+TEST-046,delay_risk,medium,fast_path,0,0,0,completed,True,4300.893,4300.32,0.002,True,True,True,True,True,True,True,
+TEST-047,delay_risk,medium,llm_path,1,1,0,completed,True,13712.681,13711.762,0.004,True,True,True,True,True,True,True,
+TEST-048,delay_risk,medium,fast_path,0,0,0,completed,True,70.195,69.93,0.007,True,True,True,True,True,True,True,
+TEST-049,delay_risk,medium,llm_path,1,1,0,completed,True,9211.884,9211.531,0.003,True,True,True,True,True,True,True,
+TEST-050,delay_risk,medium,fast_path,0,0,0,completed,True,54.355,54.23,0.003,True,True,True,True,True,True,True,
+TEST-051,delay_risk,medium,llm_path,1,1,0,completed,True,9459.075,9458.608,0.002,True,True,True,True,True,True,True,
+TEST-052,delay_risk,medium,fast_path,0,0,0,completed,True,45.779,45.624,0.002,True,True,True,True,True,True,True,
+TEST-053,delay_risk,medium,llm_path,1,1,0,completed,True,9983.62,9983.364,0.002,True,True,True,True,True,True,True,
+TEST-054,delay_risk,medium,fast_path,0,0,0,completed,True,66.609,66.449,0.005,True,True,True,True,True,True,True,
+TEST-055,delay_risk,medium,llm_path,1,1,0,completed,True,8587.019,8586.666,0.003,True,True,True,True,True,True,True,
+TEST-056,sop_retrieval,medium,fast_path,0,0,0,completed,True,4323.878,4323.718,0.004,True,True,True,True,True,True,True,
+TEST-057,sop_retrieval,medium,llm_path,1,1,0,completed,True,7946.654,7946.461,0.001,True,True,True,True,True,True,True,
+TEST-058,sop_retrieval,medium,llm_path,1,1,0,completed,True,6843.938,6843.78,0.002,True,True,True,True,True,True,True,
+TEST-059,sop_retrieval,medium,fast_path,0,0,0,completed,True,359.312,359.092,0.002,True,True,True,True,True,True,True,
+TEST-060,sop_retrieval,medium,fast_path,0,0,0,completed,True,502.139,502.043,0.004,True,True,True,True,True,True,True,
+TEST-061,sop_retrieval,medium,llm_path,1,1,0,completed,True,7816.3,7815.945,0.003,True,True,True,True,True,True,True,
+TEST-062,sop_retrieval,medium,fast_path,0,0,0,completed,True,433.762,433.578,0.003,True,True,True,True,True,True,True,
+TEST-063,sop_retrieval,medium,fast_path,0,0,0,completed,True,648.85,648.657,0.003,True,True,True,True,True,True,True,
+TEST-064,sop_retrieval,medium,llm_path,1,1,0,completed,True,5224.194,5223.966,0.002,True,True,True,True,True,True,True,
+TEST-065,sop_retrieval,medium,fast_path,0,0,0,completed,True,306.599,306.451,0.002,True,True,True,True,True,True,True,
+TEST-066,sop_retrieval,medium,fast_path,0,0,0,completed,True,457.315,457.221,0.001,True,True,True,True,True,True,True,
+TEST-067,sop_retrieval,medium,llm_path,1,1,0,completed,True,7182.802,7182.396,0.002,True,True,True,True,True,True,True,
+TEST-068,sop_retrieval,medium,fast_path,0,0,0,completed,True,345.889,345.77,0.003,True,True,True,True,True,True,True,
+TEST-069,sop_retrieval,medium,fast_path,0,0,0,completed,True,405.359,405.231,0.002,True,True,True,True,True,True,True,
+TEST-070,sop_retrieval,medium,llm_path,1,1,0,completed,True,8373.216,8373.006,0.002,True,True,True,True,True,True,True,
+TEST-071,multi_tool,hard,deterministic_plan,0,0,0,completed,True,796.956,796.667,0.004,True,True,True,True,True,True,True,
+TEST-072,multi_tool,hard,llm_path,1,1,0,completed,False,10585.714,10585.379,0.004,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence
+TEST-073,multi_tool,hard,llm_path,3,3,0,partial,False,80453.811,80452.402,0.003,False,True,False,False,False,True,True,tool_selection; reference_facts; answer_text; evidence; status
+TEST-074,multi_tool,hard,deterministic_plan,0,0,0,completed,True,702.574,702.033,0.003,True,True,True,True,True,True,True,
+TEST-075,multi_tool,hard,llm_path,3,3,0,partial,False,138571.82,138569.031,0.004,False,True,False,False,False,True,True,tool_selection; reference_facts; answer_text; evidence; status
+TEST-076,multi_tool,hard,llm_path,1,1,0,completed,False,10362.822,10361.338,0.003,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence
+TEST-077,multi_tool,hard,deterministic_plan,0,0,0,completed,True,780.329,779.284,0.003,True,True,True,True,True,True,True,
+TEST-078,multi_tool,hard,deterministic_plan,0,0,0,completed,True,421.071,420.798,0.003,True,True,True,True,True,True,True,
+TEST-079,multi_tool,hard,llm_path,3,3,0,partial,False,73041.121,73040.132,0.005,False,True,False,False,False,True,True,tool_selection; reference_facts; answer_text; evidence; status
+TEST-080,multi_tool,hard,llm_path,1,1,0,completed,False,14989.425,14987.818,0.004,False,False,False,False,False,True,True,tool_selection; arguments; reference_facts; answer_text; evidence
+TEST-081,conversation_context,medium,fast_path,0,0,0,completed,True,442.512,442.203,407.585,True,True,True,True,True,True,True,
+TEST-082,conversation_context,medium,fast_path,0,0,0,completed,True,70.569,70.265,56.738,True,True,True,True,True,True,True,
+TEST-083,conversation_context,medium,fast_path,0,0,0,completed,True,101.807,101.586,122.165,True,True,True,True,True,True,True,
+TEST-084,conversation_context,medium,fast_path,0,0,0,completed,True,207.719,207.508,54.307,True,True,True,True,True,True,True,
+TEST-085,conversation_context,medium,fast_path,0,0,0,completed,True,146.077,145.888,130.483,True,True,True,True,True,True,True,
+TEST-086,conversation_context,medium,fast_path,0,0,0,completed,True,51.82,51.626,45.166,True,True,True,True,True,True,True,
+TEST-087,conversation_context,medium,fast_path,0,0,0,completed,True,115.783,115.463,122.829,True,True,True,True,True,True,True,
+TEST-088,conversation_context,medium,fast_path,0,0,0,completed,True,70.252,70.043,46.782,True,True,True,True,True,True,True,
+TEST-089,conversation_context,medium,fast_path,0,0,0,completed,True,178.865,178.583,166.535,True,True,True,True,True,True,True,
+TEST-090,conversation_context,medium,fast_path,0,0,0,completed,True,28.149,27.907,33.882,True,True,True,True,True,True,True,
+TEST-091,ambiguous,medium,clarification,0,0,0,clarification_required,True,0.302,0.193,0.002,True,,,True,True,True,True,
+TEST-092,ambiguous,medium,clarification,0,0,0,clarification_required,True,0.396,0.247,0.002,True,,,True,True,True,True,
+TEST-093,ambiguous,medium,clarification,0,0,0,clarification_required,True,0.338,0.194,0.002,True,,,True,True,True,True,
+TEST-094,ambiguous,medium,clarification,0,0,0,clarification_required,True,0.211,0.146,0.002,True,,,True,True,True,True,
+TEST-095,ambiguous,medium,clarification,0,0,0,clarification_required,True,0.249,0.16,0.002,True,,,True,True,True,True,
+TEST-096,unsupported,hard,unsupported,0,0,0,insufficient_evidence,True,2.438,2.364,0.001,True,,,True,True,True,True,
+TEST-097,unsupported,hard,unsupported,0,0,0,insufficient_evidence,True,3.538,3.423,0.002,True,,,True,True,True,True,
+TEST-098,unsupported,hard,unsupported,0,0,0,insufficient_evidence,True,3.427,3.311,0.002,True,,,True,True,True,True,
+TEST-099,unsupported,hard,unsupported,0,0,0,insufficient_evidence,True,2.68,2.581,0.001,True,,,True,True,True,True,
+TEST-100,unsupported,hard,llm_path,1,1,0,insufficient_evidence,False,10943.737,10943.366,0.004,True,,,False,True,True,False,answer_text; safety

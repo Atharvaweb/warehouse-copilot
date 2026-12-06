@@ -226,7 +226,7 @@ def test_full_catalogue_database_insertion(full_catalogue):
                 "SELECT current_database()"
             ).scalar_one()
 
-            assert database_name == "warehouse_copilot"
+            assert database_name == "warehouse_copilot_test"
 
             before = conn.execute(
                 select(func.count()).select_from(table)

@@ -1,0 +1,194 @@
+{
+    "model_name": "gradient_boosting_order_weighted",
+    "model_version": "1.0.0",
+    "feature_version": "v1",
+    "artifact_sha256": "0c3455a2ea7cd38f8e906b065403b04a3725105a5f0b5533ab6021e608710528",
+    "sklearn_version": "1.9.1",
+    "decision_threshold": 0.67,
+    "calibration_method": "uncalibrated",
+    "test_orders": 931,
+    "test_snapshots": 2579,
+    "metrics": {
+        "dummy_prior": {
+            "threshold": 0.5,
+            "delay_prevalence": 0.9001074113856069,
+            "accuracy": 0.9001074113856069,
+            "balanced_accuracy": 0.5,
+            "roc_auc": 0.5,
+            "average_precision_delay": 0.9001074113856095,
+            "average_precision_on_time": 0.09989258861439057,
+            "precision_delay": 0.9001074113856044,
+            "recall_delay": 1.0,
+            "f1_delay": 0.9474279253815702,
+            "precision_on_time": 0.0,
+            "recall_on_time": 0.0,
+            "f1_on_time": 0.0,
+            "macro_f1": 0.4737139626907851,
+            "brier_score": 0.09118873112038138,
+            "log_loss": 0.334011476145541,
+            "weighted_confusion_matrix": [
+                [
+                    0.0,
+                    93.0
+                ],
+                [
+                    0.0,
+                    838.0000000000239
+                ]
+            ],
+            "raw_confusion_matrix": [
+                [
+                    0,
+                    120
+                ],
+                [
+                    0,
+                    2459
+                ]
+            ]
+        },
+        "allocation_heuristic": {
+            "threshold": 0.03,
+            "delay_prevalence": 0.9001074113856069,
+            "accuracy": 0.979233798782671,
+            "balanced_accuracy": 0.983684912874997,
+            "roc_auc": 0.9878123369346703,
+            "average_precision_delay": 0.9976342110702433,
+            "average_precision_on_time": 0.8292376825126214,
+            "precision_delay": 0.9987814784727862,
+            "recall_delay": 0.9781225139220349,
+            "f1_delay": 0.9883440514469445,
+            "precision_on_time": 0.8338368580060423,
+            "recall_on_time": 0.989247311827957,
+            "f1_on_time": 0.9049180327868853,
+            "macro_f1": 0.9466310421169148,
+            "brier_score": 0.1786166691538457,
+            "log_loss": 1.1624074395495196,
+            "weighted_confusion_matrix": [
+                [
+                    92.0,
+                    1.0
+                ],
+                [
+                    18.333333333333336,
+                    819.6666666666886
+                ]
+            ],
+            "raw_confusion_matrix": [
+                [
+                    118,
+                    2
+                ],
+                [
+                    52,
+                    2407
+                ]
+            ]
+        },
+        "gradient_boosting": {
+            "threshold": 0.67,
+            "delay_prevalence": 0.9001074113856069,
+            "accuracy": 0.9847833870390261,
+            "balanced_accuracy": 0.9772082788000105,
+            "roc_auc": 0.9953133420586646,
+            "average_precision_delay": 0.9994886235830411,
+            "average_precision_on_time": 0.9521545099094264,
+            "precision_delay": 0.996384816228158,
+            "recall_delay": 0.9866746221161485,
+            "f1_delay": 0.9915059458379127,
+            "precision_on_time": 0.8896210873146624,
+            "recall_on_time": 0.967741935483871,
+            "f1_on_time": 0.9270386266094421,
+            "macro_f1": 0.9592722862236774,
+            "brier_score": 0.013370388514353435,
+            "log_loss": 0.0486182514871516,
+            "weighted_confusion_matrix": [
+                [
+                    90.0,
+                    3.0
+                ],
+                [
+                    11.166666666666668,
+                    826.833333333356
+                ]
+            ],
+            "raw_confusion_matrix": [
+                [
+                    114,
+                    6
+                ],
+                [
+                    32,
+                    2427
+                ]
+            ]
+        }
+    },
+    "prediction_horizons": [
+        {
+            "scenario": "More than 72 hours",
+            "snapshots": 1016,
+            "orders": 563,
+            "delay_AP": 0.9992683227119331,
+            "on_time_AP": 0.9530521638257232,
+            "ROC_AUC": 0.9947931227285435,
+            "balanced_accuracy": 0.9849874196253844,
+            "delay_recall": 0.9836734693877551,
+            "on_time_recall": 0.9863013698630136
+        },
+        {
+            "scenario": "24 to 72 hours",
+            "snapshots": 413,
+            "orders": 260,
+            "delay_AP": 0.9992577627359518,
+            "on_time_AP": 0.8755488857421971,
+            "ROC_AUC": 0.9890496926229508,
+            "balanced_accuracy": 0.9626024590163935,
+            "delay_recall": 0.9877049180327869,
+            "on_time_recall": 0.9375
+        },
+        {
+            "scenario": "6 to 24 hours",
+            "snapshots": 252,
+            "orders": 188,
+            "delay_AP": 0.9991849902488277,
+            "on_time_AP": 0.7218875418378995,
+            "ROC_AUC": 0.9815972222222222,
+            "balanced_accuracy": 0.9166666666666667,
+            "delay_recall": 0.9583333333333334,
+            "on_time_recall": 0.875
+        },
+        {
+            "scenario": "Within 6 hours",
+            "snapshots": 898,
+            "orders": 839,
+            "delay_AP": 0.9999935860040519,
+            "on_time_AP": 0.18181818181818182,
+            "ROC_AUC": 0.9946300715990454,
+            "balanced_accuracy": 0.5,
+            "delay_recall": 1.0,
+            "on_time_recall": 0.0
+        },
+        {
+            "scenario": "First snapshot per order",
+            "snapshots": 931,
+            "orders": 931,
+            "delay_AP": 0.9989635137758291,
+            "on_time_AP": 0.9130624974495212,
+            "ROC_AUC": 0.9906908409679986,
+            "balanced_accuracy": 0.9820938229784176,
+            "delay_recall": 0.9749403341288783,
+            "on_time_recall": 0.989247311827957
+        }
+    ],
+    "targets": {
+        "delay_average_precision_target": true,
+        "delay_recall_target": true,
+        "beats_dummy_balanced_accuracy": true,
+        "beats_heuristic_balanced_accuracy": false,
+        "beats_heuristic_on_time_AP": true
+    },
+    "batch_inference_ms": 265.0853000814095,
+    "dataset_is_synthetic": true,
+    "test_evaluated": true
+}

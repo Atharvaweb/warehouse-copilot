@@ -2,10 +2,15 @@ import json
 import logging
 
 from uuid import uuid4
+from pydantic import ValidationError
 
 from langchain_core.messages import (
     SystemMessage,
     HumanMessage,
+)
+
+from backend.app.agents.intent import (
+    analyze_intent,
 )
 
 from backend.app.agents.arguments import (
@@ -181,16 +186,93 @@ def reason_request(
             "warnings": warnings,
         }
 
+    analysis = analyze_intent(
+        state["user_query"]
+    )
+
+    allowed_candidates = set(
+        analysis.candidate_tools
+    )
+
+    focused_planning = planner is None
+
+    planner_invocation_count = state.get(
+        "planner_invocation_count", 0
+    )
+
+    llm_invocation_count = state.get(
+        "llm_invocation_count", 0
+    )
+
+    entity_context = {
+
+        "skus":
+            analysis.entities.skus,
+
+        "call_off_numbers":
+            analysis.entities.call_off_numbers,
+
+        "discrepancy_references":
+            analysis.entities.discrepancy_references,
+
+        "warehouse_codes":
+            analysis.entities.warehouse_codes,
+
+        "document_ids":
+            analysis.entities.document_ids,
+
+        "movement_references":
+            analysis.entities.movement_references,
+    }
+
+    focused_instructions = (
+
+        "\n\nOperational planning constraints:\n"
+
+        f"Relevant tools: "
+        f"{', '.join(analysis.candidate_tools)}\n"
+
+        f"Explicit identifiers: "
+        f"{json.dumps(entity_context)}\n"
+
+        "Preserve the exact identifiers supplied "
+        "by the user. Do not invent identifiers, "
+        "warehouse restrictions or dates.\n"
+
+        "Omit optional arguments unless the "
+        "user explicitly requires them.\n"
+
+        "Do not use empty objects or strings "
+        "such as 'null' for optional arguments.\n"
+
+        "Select only tools necessary for the "
+        "requested investigation.\n"
+
+        "Do not repeat successful retrievals "
+        "without a specific unresolved requirement."
+    )
+
     try:
 
-        if planner is None:
+        if focused_planning:
 
-            planner = get_tool_calling_llm()
+            planner = get_tool_calling_llm(
+                analysis.candidate_tools
+            )
 
-        response = planner.invoke([
+        planning_messages = [
 
             SystemMessage(
-                content=PLANNER_PROMPT
+
+                content=(
+
+                    PLANNER_PROMPT
+                    + focused_instructions
+
+                    if focused_planning
+
+                    else PLANNER_PROMPT
+                )
             ),
 
             HumanMessage(
@@ -198,7 +280,17 @@ def reason_request(
                     state
                 )
             ),
-        ])
+        ]
+
+        planner_invocation_count += 1
+
+        if focused_planning:
+
+            llm_invocation_count += 1
+
+        response = planner.invoke(
+            planning_messages
+        )
 
     except Exception:
 
@@ -215,6 +307,12 @@ def reason_request(
             "status": "failed",
 
             "pending_tool_calls": [],
+
+            "planner_invocation_count":
+                planner_invocation_count,
+
+            "llm_invocation_count":
+                llm_invocation_count,
 
             "errors": errors,
         }
@@ -260,6 +358,20 @@ def reason_request(
 
             errors.append(
                 "Planner requested an unauthorised tool"
+            )
+
+            continue
+
+        if (
+
+            focused_planning
+
+            and name not in allowed_candidates
+        ):
+
+            errors.append(
+                "Planner requested a tool outside "
+                "the selected investigation scope"
             )
 
             continue
@@ -318,7 +430,70 @@ def reason_request(
                 call
             )
 
+        except ValidationError as exc:
+
+            validation_details = [
+
+                {
+                    "field": ".".join(
+                        str(part)
+                        for part in item["loc"]
+                    ),
+
+                    "type": item["type"],
+                }
+
+                for item in exc.errors(
+                    include_input=False,
+                    include_context=False,
+                    include_url=False,
+                )
+            ]
+
+            logger.warning(
+                "Planner argument validation failed "
+                "for %s: %s",
+                name,
+                validation_details,
+            )
+
+            errors.append(
+                f"Invalid arguments for {name}"
+            )
+
+            warnings.append(
+                f"Argument validation details for "
+                f"{name}: {validation_details}"
+            )
+
+            continue
+
+        except ValueError as exc:
+
+            logger.warning(
+                "Planner argument or scope "
+                "validation failed for %s",
+                name,
+            )
+
+            errors.append(
+                f"Invalid arguments for {name}"
+            )
+
+            warnings.append(
+                f"{name}: argument or scope "
+                "validation failed"
+            )
+
+            continue
+
         except Exception:
+
+            logger.exception(
+                "Unexpected argument processing "
+                "failure for %s",
+                name,
+            )
 
             errors.append(
                 f"Invalid arguments for {name}"
@@ -363,6 +538,12 @@ def reason_request(
         "pending_tool_calls": pending,
 
         "status": status,
+
+        "planner_invocation_count":
+            planner_invocation_count,
+
+        "llm_invocation_count":
+            llm_invocation_count,
 
         "errors": errors,
 
