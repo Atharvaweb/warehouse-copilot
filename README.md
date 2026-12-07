@@ -10,6 +10,34 @@ LangGraph orchestration within a conversational web interface.
 
 All warehouse data and operating procedures are synthetic.
 No confidential employer or commercial data is used.
+## Application Preview
+
+### Conversational AI Workspace
+
+Investigate warehouse operations through a unified,
+evidence-supported conversational interface.
+
+![Warehouse Copilot](docs/screenshots/conversation.png)
+
+### Operational Intelligence Dashboard
+
+Monitor warehouse KPIs, inventory conditions, operational
+discrepancies and order fulfilment performance.
+
+![Operational Dashboard](docs/screenshots/operations-dashboard-1.png)
+
+### Machine Learning — Order Delay Risk
+
+Investigate historical order delay risk using the
+integrated machine learning prediction pipeline.
+
+![Delay Risk Prediction](docs/screenshots/delay-risk-prediction.png)
+
+### Application Gallery
+
+Explore additional application features in the
+[Complete Application Gallery](docs/application-gallery.md).
+
 
 ## Project Highlights
 
@@ -540,7 +568,6 @@ benchmark coverage and validated container deployment.
 
 Atharva Santosh Chavan
 
-MSc Data Science — Nottingham Trent University
 
 Developed as an independent AI engineering portfolio
 project inspired by warehouse operational experience.
